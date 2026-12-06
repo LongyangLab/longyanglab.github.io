@@ -2,24 +2,24 @@
   date: '2026-10-21'
   source: https://mp.weixin.qq.com/s/IoQ0vRt639HUcprr-JZxQw
   title:
-    zh: 林龙扬在隼瞻科技 Axon Platform 发布会上介绍全栈存算一体技术
+    zh: 林龙扬老师在隼瞻科技 Axon Platform 发布会上介绍全栈存算一体技术
     en: Longyang Lin presents full-stack computing-in-memory at WingSemi’s Axon Platform launch
   blocks:
   - text:
-      zh: 10月20日，隼瞻科技在深圳发布面向 AI 应用的全定制算力平台 Axon Platform。南方科技大学深港微电子学院助理教授、隼瞻科技 AI 研究科学家林龙扬在发布会上作《Axon 的“算力引擎”：全栈存算一体技术》报告。
+      zh: 10月20日，隼瞻科技在深圳发布面向 AI 应用的全定制算力平台 Axon Platform。南方科技大学深港微电子学院助理教授、隼瞻科技 AI 研究科学家林龙扬老师在发布会上作《Axon 的“算力引擎”：全栈存算一体技术》报告。
       en: WingSemi launched Axon Platform, a customizable computing platform for AI applications, in Shenzhen
         on October 20. Longyang Lin, then an assistant professor at SUSTech’s School of Microelectronics and
         an AI research scientist at WingSemi, spoke about the platform’s computing-in-memory engine and the
         hardware and software that support it.
   - image: images/news/axon-platform-4.jpg
     alt:
-      zh: 林龙扬在 Axon Platform 发布会上介绍存算一体技术。
+      zh: 林龙扬老师在 Axon Platform 发布会上介绍存算一体技术。
       en: Longyang Lin discusses computing-in-memory at the Axon Platform launch.
     caption:
-      zh: 林龙扬在 Axon Platform 发布会上介绍存算一体技术。
+      zh: 林龙扬老师在 Axon Platform 发布会上介绍存算一体技术。
       en: Longyang Lin discusses computing-in-memory at the Axon Platform launch.
   - text:
-      zh: 林龙扬从板级、封装、存储宏到存储单元，介绍了逐步缩短数据在存储和计算之间传输距离的设计思路，并比较了数字与模拟、易失与非易失存算一体的不同方案。团队在 SRAM 和 MRAM 上验证了数字域存内计算宏，保持计算精度的同时，能效超过
+      zh: 林龙扬老师从板级、封装、存储宏到存储单元，介绍了逐步缩短数据在存储和计算之间传输距离的设计思路，并比较了数字与模拟、易失与非易失存算一体的不同方案。团队在 SRAM 和 MRAM 上验证了数字域存内计算宏，保持计算精度的同时，能效超过
         100 TOPS/W。
       en: Lin described how moving computation closer to stored data, from the board down to the package, memory
         macro and bit cell, affects bandwidth and energy efficiency. He compared digital and analog approaches
@@ -42,20 +42,20 @@
   date: '2026-10-15'
   source: https://mp.weixin.qq.com/s/q6pKlK67tYeo_aGSoN959Q
   title:
-    zh: 南科大微电子–隼瞻科技联合研究中心揭牌，林龙扬受聘为 AI 研究科学家
+    zh: 南科大微电子–隼瞻科技联合研究中心揭牌，林龙扬老师受聘为 AI 研究科学家
     en: SUSTech and WingSemi open joint research center and WingSemi appoints Longyang Lin as AI research scientist
   blocks:
   - text:
-      zh: 10月14日，南方科技大学深港微电子学院与隼瞻科技签署战略合作协议，并为南科大微电子–隼瞻科技联合研究中心揭牌。签约仪式上，隼瞻科技聘任学院助理教授、博士生导师林龙扬为 AI 研究科学家。
+      zh: 10月14日，南方科技大学深港微电子学院与隼瞻科技签署战略合作协议，并为南科大微电子–隼瞻科技联合研究中心揭牌。签约仪式上，隼瞻科技聘任学院助理教授、博士生导师林龙扬老师为 AI 研究科学家。
       en: On October 14, SUSTech’s School of Microelectronics and WingSemi signed a strategic cooperation agreement
         and inaugurated their joint research center. At the ceremony, WingSemi appointed Longyang Lin, then
         an assistant professor and doctoral supervisor at the school, as an AI research scientist.
   - image: images/news/wingsemi-joint-research-center-3.png
     alt:
-      zh: 隼瞻科技向林龙扬颁发聘书。
+      zh: 隼瞻科技向林龙扬老师颁发聘书。
       en: Longyang Lin receives his letter of appointment from WingSemi.
     caption:
-      zh: 隼瞻科技向林龙扬颁发聘书。
+      zh: 隼瞻科技向林龙扬老师颁发聘书。
       en: Longyang Lin receives his letter of appointment from WingSemi.
   - text:
       zh: 联合研究中心将围绕高性能 AI 处理器架构与编译器技术、存算一体技术开展研究，合作内容涵盖处理器架构设计、工具链开发、芯片实现与应用验证。
@@ -64,11 +64,11 @@
         in applications.
   - image: images/news/wingsemi-joint-research-center-2.jpg
     alt:
-      zh: 联合研究中心揭牌。左起为林龙扬、南科大深港微电子学院副院长潘权、隼瞻科技创始人兼 CEO 曾轶。
+      zh: 联合研究中心揭牌。左起为林龙扬老师、南科大深港微电子学院副院长潘权、隼瞻科技创始人兼 CEO 曾轶。
       en: At the unveiling, from left, are Longyang Lin, Quan Pan, vice dean of SUSTech’s School of Microelectronics,
         and Yi Zeng, WingSemi founder and CEO.
     caption:
-      zh: 联合研究中心揭牌。左起为林龙扬、南科大深港微电子学院副院长潘权、隼瞻科技创始人兼 CEO 曾轶。
+      zh: 联合研究中心揭牌。左起为林龙扬老师、南科大深港微电子学院副院长潘权、隼瞻科技创始人兼 CEO 曾轶。
       en: At the unveiling, from left, are Longyang Lin, Quan Pan, vice dean of SUSTech’s School of Microelectronics,
         and Yi Zeng, WingSemi founder and CEO.
   - text:
@@ -81,7 +81,7 @@
   date: '2026-08-20'
   source: https://newshub.sustech.edu.cn/html/202608/47813.html
   title:
-    zh: 林龙扬获第九届中国研究生创“芯”大赛优秀指导教师称号
+    zh: 林龙扬老师获第九届中国研究生创“芯”大赛优秀指导教师称号
     en: Longyang Lin receives Outstanding Advisor Award at China’s ninth graduate chip design competition
   blocks:
   - text:
@@ -106,13 +106,13 @@
   date: '2026-07-06'
   source: https://mp.weixin.qq.com/s/0D8toLGg0SdTOVJbRQQQyQ
   title:
-    zh: 林龙扬团队在 VLSI Symposium 2026 发表低温量子纠错芯片和具身智能芯片成果
+    zh: 林龙扬老师团队在 VLSI Symposium 2026 发表低温量子纠错芯片和具身智能芯片成果
     en: Lin group presents cryogenic quantum error correction and edge robot control chips at VLSI Symposium
       2026
   blocks:
   - text:
-      zh: 6月14日至18日，2026 IEEE/JSAP Symposium on VLSI Technology and Circuits 在美国檀香山举行。南方科技大学深港微电子学院林龙扬团队的两篇论文分别面向4
-        K低温量子纠错和机器人端侧视觉–语言–动作模型推理。林龙扬为两篇论文的通讯作者，南科大均为第一单位。
+      zh: 6月14日至18日，2026 IEEE/JSAP Symposium on VLSI Technology and Circuits 在美国檀香山举行。南方科技大学深港微电子学院林龙扬老师团队的两篇论文分别面向4
+        K低温量子纠错和机器人端侧视觉–语言–动作模型推理。林龙扬老师为两篇论文的通讯作者，南科大均为第一单位。
       en: At the 2026 IEEE/JSAP Symposium on VLSI Technology and Circuits in Honolulu on June 14–18, Longyang
         Lin’s group presented chips for quantum error correction at 4 K and for running vision-language-action
         models on robots. Lin was the corresponding author of both papers, with SUSTech as the first affiliation.
@@ -200,11 +200,11 @@
   date: '2026-03-22'
   source: https://mp.weixin.qq.com/s/N8Wt3sHan-XtIeShh42z7Q
   title:
-    zh: 林龙扬课题组在 ISSCC 2026 发表全模拟智能视觉芯片和抗辐射自修复图像传感器成果
+    zh: 林龙扬老师课题组在 ISSCC 2026 发表全模拟智能视觉芯片和抗辐射自修复图像传感器成果
     en: Lin group presents an all-analog vision SoC and a radiation-hardened self-healing imager at ISSCC 2026
   blocks:
   - text:
-      zh: 在旧金山举行的国际固态电路大会（ISSCC 2026）上，南方科技大学深港微电子学院林龙扬课题组发表两篇智能视觉芯片论文，分别研究边缘视觉推理中的信号转换能耗和太空成像中的辐射损伤与传输带宽。林龙扬为两篇论文的通讯作者，南科大深港微电子学院为第一通讯单位。
+      zh: 在旧金山举行的国际固态电路大会（ISSCC 2026）上，南方科技大学深港微电子学院林龙扬老师课题组发表两篇智能视觉芯片论文，分别研究边缘视觉推理中的信号转换能耗和太空成像中的辐射损伤与传输带宽。林龙扬老师为两篇论文的通讯作者，南科大深港微电子学院为第一通讯单位。
       en: At the 2026 IEEE International Solid-State Circuits Conference in San Francisco, Longyang Lin’s group
         presented two vision chips. One addresses the energy cost of signal conversion in edge inference. The
         other tackles radiation damage and downlink bandwidth in space imaging. Lin was the corresponding author
@@ -294,12 +294,12 @@
   date: '2026-01-23'
   source: https://mp.weixin.qq.com/s/OM95paVNTOmO4uIgfx1wMg
   title:
-    zh: 林龙扬团队的全数字式非易失存算一体 AI 芯片入选南科大 2025 年度十大科技进展
+    zh: 林龙扬老师团队的全数字式非易失存算一体 AI 芯片入选南科大 2025 年度十大科技进展
     en: The lab’s all-digital nonvolatile computing-in-memory AI chip named among SUSTech’s top ten advances
       of 2025
   blocks:
   - text:
-      zh: 南方科技大学公布2025年度十大科技进展。由工学院推荐、深港微电子学院林龙扬团队完成的“突破‘存储墙’瓶颈：高能效全数字式非易失存算一体AI芯片”入选。学校通过院系推荐、专家评审、师生网络投票和评审工作办公室审议，选出十项年度成果。
+      zh: 南方科技大学公布2025年度十大科技进展。由工学院推荐、深港微电子学院林龙扬老师团队完成的“突破‘存储墙’瓶颈：高能效全数字式非易失存算一体AI芯片”入选。学校通过院系推荐、专家评审、师生网络投票和评审工作办公室审议，选出十项年度成果。
       en: SUSTech named the all-digital, nonvolatile computing-in-memory AI chip developed by Longyang Lin’s
         team at the School of Microelectronics among its ten scientific and technological advances of 2025.
         The College of Engineering nominated the work. The selection included expert review, a campus-wide
@@ -327,13 +327,13 @@
   date: '2025-10-18'
   source: https://mp.weixin.qq.com/s/XUW8EKAg_wvF5H187rNlAw
   title:
-    zh: 林龙扬课题组在 Nature Electronics 发表全并行非易失数字存算一体芯片
+    zh: 林龙扬老师课题组在 Nature Electronics 发表全并行非易失数字存算一体芯片
     en: Longyang Lin’s group reports a fully parallel nonvolatile digital compute-in-memory chip in Nature
       Electronics
   blocks:
   - text:
-      zh: 林龙扬课题组联合西安交通大学等单位，基于40纳米CMOS及自旋转移矩磁阻存储器（STT-MRAM）工艺，设计并流片验证了一款64 kb非易失数字存算一体芯片。论文“A lossless and
-        fully parallel spintronic compute-in-memory macro for artificial intelligence chips”发表于 Nature Electronics。课题组2024级博士生李瑚淼为论文第一署名作者，林龙扬和西安交通大学闵泰为通讯作者，南方科技大学为第一单位和通讯单位。
+      zh: 林龙扬老师课题组联合西安交通大学等单位，基于40纳米CMOS及自旋转移矩磁阻存储器（STT-MRAM）工艺，设计并流片验证了一款64 kb非易失数字存算一体芯片。论文“A lossless and
+        fully parallel spintronic compute-in-memory macro for artificial intelligence chips”发表于 Nature Electronics。课题组2024级博士生李瑚淼为论文第一署名作者，林龙扬老师和西安交通大学闵泰为通讯作者，南方科技大学为第一单位和通讯单位。
       en: Longyang Lin’s group and collaborators at Xi’an Jiaotong University and other institutions fabricated
         and tested a 64 kb digital compute-in-memory macro using 40 nm CMOS and spin-transfer torque magnetic
         RAM (STT-MRAM). Their paper, “A lossless and fully parallel spintronic compute-in-memory macro for
@@ -375,11 +375,11 @@
   date: '2025-05-02'
   source: https://mp.weixin.qq.com/s/KRcLYcaXae3yVWiCFLH58w
   title:
-    zh: 林龙扬课题组两项芯片成果入选 VLSI Symposium 2025
+    zh: 林龙扬老师课题组两项芯片成果入选 VLSI Symposium 2025
     en: Two papers from Longyang Lin’s group accepted at the 2025 VLSI Symposium
   blocks:
   - text:
-      zh: 2025年VLSI Symposium公布录用结果，林龙扬课题组的亚纳瓦晶体振荡器和抗辐射神经形态图像传感器两项成果入选。会议定于6月8日至12日在日本京都召开。
+      zh: 2025年VLSI Symposium公布录用结果，林龙扬老师课题组的亚纳瓦晶体振荡器和抗辐射神经形态图像传感器两项成果入选。会议定于6月8日至12日在日本京都召开。
       en: The 2025 Symposium on VLSI Technology and Circuits accepted two papers from Longyang Lin’s group,
         on a subnanowatt crystal oscillator and a radiation-hardened neuromorphic imager. The symposium was
         scheduled for June 8–12 in Kyoto, Japan.
@@ -397,7 +397,7 @@
         °C to 125 °C. Xuye Wang, a master’s student, and Yingjie Zhu, a doctoral student, both from the 2023
         cohort, are the co-first authors.
   - text:
-      zh: 第二项成果面向空间机器人，将自愈脉冲像素与统一的脉冲神经网络集成于抗辐射神经形态图像传感器中。访问博士生程全为第一作者。林龙扬为两篇论文的通讯作者，南科大深港微电子学院为第一单位，相关工作均获国家自然科学基金支持。
+      zh: 第二项成果面向空间机器人，将自愈脉冲像素与统一的脉冲神经网络集成于抗辐射神经形态图像传感器中。访问博士生程全为第一作者。林龙扬老师为两篇论文的通讯作者，南科大深港微电子学院为第一单位，相关工作均获国家自然科学基金支持。
       en: The second paper presents a radiation-hardened neuromorphic imager for space robotics that combines
         self-healing spiking pixels with a unified spiking neural network. Visiting doctoral student Quan Cheng
         is the first author. Longyang Lin is the corresponding author of both papers. SUSTech’s School of Microelectronics
@@ -407,12 +407,12 @@
   date: '2025-05-01'
   source: https://mp.weixin.qq.com/s/5fFN-YAAQHo1LJ7bR2UKgw
   title:
-    zh: 林龙扬课题组在 CICC 2025 报告面向 CNN 与 Transformer 的可重构存算一体加速器
+    zh: 林龙扬老师课题组在 CICC 2025 报告面向 CNN 与 Transformer 的可重构存算一体加速器
     en: Longyang Lin’s group presents a reconfigurable compute-in-memory accelerator for CNNs and Transformers
       at CICC 2025
   blocks:
   - text:
-      zh: 4月13日至16日，林龙扬课题组在美国波士顿举行的IEEE专用集成电路会议（CICC）报告了一款22 nm可重构存算一体加速芯片。论文第一作者为2022级博士生王瑾，林龙扬为通讯作者，南方科技大学为第一单位。该成果同时入选ISSCC
+      zh: 4月13日至16日，林龙扬老师课题组在美国波士顿举行的IEEE专用集成电路会议（CICC）报告了一款22 nm可重构存算一体加速芯片。论文第一作者为2022级博士生王瑾，林龙扬老师为通讯作者，南方科技大学为第一单位。该成果同时入选ISSCC
         2025学生科研前瞻单元，并在会议期间进行了现场芯片演示。
       en: Longyang Lin’s group presented its 22 nm reconfigurable compute-in-memory (CIM) accelerator at the
         IEEE Custom Integrated Circuits Conference (CICC), held in Boston on April 13–16. Jin Wang, a doctoral
@@ -461,24 +461,24 @@
   date: '2024-12-25'
   source: https://mp.weixin.qq.com/s/ICk2AI5SHgFQlGo8YLfoZg
   title:
-    zh: 林龙扬主持深港微电子学院与新加坡国立大学“3+1+1”联合培养项目宣讲会
+    zh: 林龙扬老师主持深港微电子学院与新加坡国立大学“3+1+1”联合培养项目宣讲会
     en: Longyang Lin hosts briefing on the SUSTech–NUS 3+1+1 joint degree program
   blocks:
   - text:
-      zh: 12月24日中午，林龙扬主持深港微电子学院与新加坡国立大学（NUS）“3+1+1”本硕联合培养项目第二场宣讲会。该项目主要面向学院大三本科生。80余名本科生到场了解项目设置与申请要求，新加坡国立大学设计与工程学院副教授龚萧担任主讲。
+      zh: 12月24日中午，林龙扬老师主持深港微电子学院与新加坡国立大学（NUS）“3+1+1”本硕联合培养项目第二场宣讲会。该项目主要面向学院大三本科生。80余名本科生到场了解项目设置与申请要求，新加坡国立大学设计与工程学院副教授龚萧担任主讲。
       en: On December 24, Longyang Lin hosted the second information session on the 3+1+1 joint bachelor’s
         and master’s program between SUSTech’s School of Microelectronics and the National University of Singapore
         (NUS). More than 80 undergraduates attended. The program primarily serves third-year students in the
         school. Associate Professor Xiao Gong of the NUS College of Design and Engineering gave the presentation.
   - image: images/news/nus-2024-lin-opening.jpg
     alt:
-      zh: 林龙扬在宣讲会上致开场辞
+      zh: 林龙扬老师在宣讲会上致开场辞
       en: Longyang Lin gives the opening remarks
     caption:
-      zh: 林龙扬在宣讲会上致开场辞
+      zh: 林龙扬老师在宣讲会上致开场辞
       en: Longyang Lin gives the opening remarks
   - text:
-      zh: 林龙扬在开场致辞中谈到国际视野对微电子人才培养的重要性，并介绍了联合培养项目为学生继续深造及职业发展带来的机会。龚萧随后介绍了新加坡国立大学苏州研究院、项目的培养模式、学分要求和课程设置，以及学费和生活费用。他还介绍了NUS微电子、半导体物理和集成电路设计等方向的教学和研究条件。
+      zh: 林龙扬老师在开场致辞中谈到国际视野对微电子人才培养的重要性，并介绍了联合培养项目为学生继续深造及职业发展带来的机会。龚萧随后介绍了新加坡国立大学苏州研究院、项目的培养模式、学分要求和课程设置，以及学费和生活费用。他还介绍了NUS微电子、半导体物理和集成电路设计等方向的教学和研究条件。
       en: In his opening remarks, Lin discussed why an international perspective matters to microelectronics
         students and the opportunities the program offers for further study and employment. Gong introduced
         the NUS Suzhou Research Institute and explained the program structure, credit requirements, curriculum,
@@ -500,12 +500,12 @@
   date: '2024-08-18'
   source: https://mp.weixin.qq.com/s/6neLfPT7B7CjSIqQdWSjyA
   title:
-    zh: 林龙扬课题组的亚纳瓦晶体振荡器与4 K数字芯片分别入选 VLSI Symposium 和 ESSERC
+    zh: 林龙扬老师课题组的亚纳瓦晶体振荡器与4 K数字芯片分别入选 VLSI Symposium 和 ESSERC
     en: Longyang Lin’s group reports a subnanowatt crystal oscillator at VLSI Symposium and a 4 K digital chip
       at ESSERC
   blocks:
   - text:
-      zh: 林龙扬课题组在超低功耗和超低温集成电路设计方面取得两项进展。2023级博士生朱英杰为VLSI Symposium 2024晶体振荡器论文的第一作者，2022级硕士生吕浩然为ESSERC 2024超低温CMOS论文的第一作者。林龙扬为两篇论文的通讯作者，南方科技大学为第一单位。
+      zh: 林龙扬老师课题组在超低功耗和超低温集成电路设计方面取得两项进展。2023级博士生朱英杰为VLSI Symposium 2024晶体振荡器论文的第一作者，2022级硕士生吕浩然为ESSERC 2024超低温CMOS论文的第一作者。林龙扬老师为两篇论文的通讯作者，南方科技大学为第一单位。
       en: Two papers from Longyang Lin’s group address low-power timekeeping and cryogenic digital logic. Yingjie
         Zhu, a doctoral student from the 2023 cohort, is the first author of the crystal oscillator paper at
         the 2024 Symposium on VLSI Technology and Circuits. Haoran Lyu, a master’s student from the 2022 cohort,
@@ -541,11 +541,11 @@
   date: '2023-10-12'
   source: https://mp.weixin.qq.com/s/HkP-NCpWMw4NdWoHTWMhTw
   title:
-    zh: 林龙扬出任深港微电子学院与存厚科技联合实验室主任
+    zh: 林龙扬老师出任深港微电子学院与存厚科技联合实验室主任
     en: Longyang Lin named director of the joint laboratory with Shenzhen Cunhou Technology
   blocks:
   - text:
-      zh: 南方科技大学深港微电子学院与深圳市存厚科技有限公司签署合作协议，共建联合实验室。林龙扬助理教授出任实验室主任，其研究聚焦超低功耗集成电路和存算一体电路设计。李毅达助理教授担任实验室负责人，沈美博士、周菲迟博士和李嘉敏博士为核心成员。
+      zh: 南方科技大学深港微电子学院与深圳市存厚科技有限公司签署合作协议，共建联合实验室。林龙扬老师出任实验室主任，其研究聚焦超低功耗集成电路和存算一体电路设计。李毅达助理教授担任实验室负责人，沈美博士、周菲迟博士和李嘉敏博士为核心成员。
       en: Longyang Lin was named director of a joint laboratory established by the SUSTech School of Microelectronics
         and Shenzhen Cunhou Technology. Lin studies ultra-low-power integrated circuits and compute-in-memory
         circuit design. Yida Li leads the laboratory, whose core members include Mei Shen, Feichi Zhou and
@@ -570,17 +570,17 @@
   date: '2023-10-11'
   source: https://mp.weixin.qq.com/s/aNhUp94nd3aOXHo9srGBfg
   title:
-    zh: 林龙扬课题组在 JSSC 和 VLSI Symposium 报道三项芯片安全研究
+    zh: 林龙扬老师课题组在 JSSC 和 VLSI Symposium 报道三项芯片安全研究
     en: Longyang Lin’s group reports three studies on chip security in JSSC and at the VLSI Symposium
   blocks:
   - text:
-      zh: 林龙扬课题组与新加坡国立大学 Massimo Alioto 教授团队合作，针对激光电压探测和神经网络侧信道逆向工程提出三种片上防护方案。林龙扬为三篇论文的共同第一作者，并担任 JSSC 论文通讯作者。三项工作分别以新加坡国立大学和南方科技大学为第一、第二通讯单位。
+      zh: 林龙扬老师课题组与新加坡国立大学 Massimo Alioto 教授团队合作，针对激光电压探测和神经网络侧信道逆向工程提出三种片上防护方案。林龙扬老师为三篇论文的共同第一作者，并担任 JSSC 论文通讯作者。三项工作分别以新加坡国立大学和南方科技大学为第一、第二通讯单位。
       en: Longyang Lin’s group and Massimo Alioto’s team at the National University of Singapore (NUS) reported
         three chip-level defenses against laser voltage probing and side-channel reverse engineering of neural
         networks. Lin shared first authorship on all three papers and was a corresponding author of the JSSC
         paper. NUS and SUSTech were the first and second corresponding institutions on the three studies.
   - text:
-      zh: 在 IEEE Journal of Solid-State Circuits 发表的工作中，张慧和林龙扬等人利用标准数字逻辑单元中的寄生二极管构建光传感器，并在芯片中嵌入分布式检测器。传感器符合标准单元和布局布线规则，可接入现有商用自动化设计流程。28
+      zh: 在 IEEE Journal of Solid-State Circuits 发表的工作中，张慧和林龙扬老师等人利用标准数字逻辑单元中的寄生二极管构建光传感器，并在芯片中嵌入分布式检测器。传感器符合标准单元和布局布线规则，可接入现有商用自动化设计流程。28
         nm 测试芯片在标准制造与封装条件下实现了全区域、全天候检测，可覆盖带隙波长两侧的激光探测。
       en: In the IEEE Journal of Solid-State Circuits, Hui Zhang, Lin and colleagues reported optical sensors
         built from parasitic diodes in digital logic cells, coupled to distributed on-chip detectors. The sensors
@@ -595,7 +595,7 @@
       zh: 光传感检测方案的芯片照片及测试环境
       en: Test chip and measurement setup for optical detection of laser voltage probing.
   - text:
-      zh: 同年发表于 VLSI Symposium 的第一项工作由张慧和林龙扬共同第一署名。研究人员以关断晶体管作热传感器，按菱形阵列分布在芯片上。在 28 nm 芯片测试中，该方案实现 100% 区域覆盖，面积开销为
+      zh: 同年发表于 VLSI Symposium 的第一项工作由张慧和林龙扬老师共同第一署名。研究人员以关断晶体管作热传感器，按菱形阵列分布在芯片上。在 28 nm 芯片测试中，该方案实现 100% 区域覆盖，面积开销为
         58%，约为先前最佳方案的五分之二，额外功耗低于 0.1%。
       en: In the first VLSI Symposium paper, co-first authors Zhang and Lin used off-state transistors as thermal
         sensors in a diamond pattern across the die. On a 28 nm chip, the design achieved full-area coverage
@@ -609,7 +609,7 @@
       zh: 热传感检测芯片与测试设备
       en: Thermal detection chip and measurement equipment.
   - text:
-      zh: 另一篇 VLSI Symposium 论文由方强和林龙扬共同第一署名。团队将多级混排与基于机器学习的动态、静态功率补偿结合，保护神经网络权重，并支持电压调节。40 nm 芯片的测试表明，与此前最佳方案相比，在无额外延迟的条件下，额外功耗降至约三分之一，披露权重所需的最少跟踪次数提高了约
+      zh: 另一篇 VLSI Symposium 论文由方强和林龙扬老师共同第一署名。团队将多级混排与基于机器学习的动态、静态功率补偿结合，保护神经网络权重，并支持电压调节。40 nm 芯片的测试表明，与此前最佳方案相比，在无额外延迟的条件下，额外功耗降至约三分之一，披露权重所需的最少跟踪次数提高了约
         100 倍。
       en: In the second VLSI Symposium paper, co-first authors Qiang Fang and Lin combined multilevel shuffling
         with machine-learning-based dynamic and static power compensation to protect neural-network weights
@@ -627,11 +627,11 @@
   date: '2023-01-13'
   source: https://mp.weixin.qq.com/s/j5EoWKQ1PaVi9hjHj0rpgA
   title:
-    zh: 林龙扬加入深港微电子学院与犀灵视觉神经形态感存算芯片联合实验室
+    zh: 林龙扬老师加入深港微电子学院与犀灵视觉神经形态感存算芯片联合实验室
     en: Longyang Lin joins the SUSTech–Xiling Vision joint laboratory for neuromorphic chips
   blocks:
   - text:
-      zh: 林龙扬助理教授作为核心成员加入深港微电子学院与北京犀灵视觉科技有限公司共建的神经形态感存算芯片联合实验室。联合实验室由周菲迟副教授负责，李毅达助理教授、李嘉敏助理教授同为核心成员。
+      zh: 林龙扬老师作为核心成员加入深港微电子学院与北京犀灵视觉科技有限公司共建的神经形态感存算芯片联合实验室。联合实验室由周菲迟副教授负责，李毅达助理教授、李嘉敏助理教授同为核心成员。
       en: Longyang Lin joined the new joint laboratory for neuromorphic chips integrating sensing, memory and
         computing as a core member. The SUSTech School of Microelectronics and Beijing Xiling Vision Technology
         established the laboratory under the leadership of Feichi Zhou. Yida Li and Jiamin Li also serve as
@@ -655,11 +655,11 @@
   date: '2022-09-09'
   source: https://mp.weixin.qq.com/s/umBeEwclnRkRumJXxaVEkg
   title:
-    zh: 林龙扬获国家自然科学基金面上项目资助
+    zh: 林龙扬老师获国家自然科学基金面上项目资助
     en: Longyang Lin receives an NSFC General Program grant for energy-autonomous sensing and computing chips
   blocks:
   - text:
-      zh: 国家自然科学基金委员会公布 2022 年度部分项目评审结果，林龙扬负责的“基于全模拟域数据路径的能量自主智能感算芯片关键技术”获面上项目资助。
+      zh: 国家自然科学基金委员会公布 2022 年度部分项目评审结果，林龙扬老师负责的“基于全模拟域数据路径的能量自主智能感算芯片关键技术”获面上项目资助。
       en: The National Natural Science Foundation of China awarded Longyang Lin a General Program grant for
         his project on key technologies for energy-autonomous intelligent sensing and computing chips with
         an all-analog data path.
@@ -669,21 +669,21 @@
         grants and two Young Scientists Fund grants. Together, the six projects received RMB 2.78 million.
   - image: images/news/nsfc-2022-projects.png
     caption:
-      zh: 2022 年学院获批项目名单，林龙扬负责的面上项目列于第二行
+      zh: 2022 年学院获批项目名单，林龙扬老师负责的面上项目列于第二行
       en: The school’s 2022 list of funded projects. Lin’s General Program grant appears in the second row.
     alt:
-      zh: 2022 年学院获批项目名单，林龙扬负责的面上项目列于第二行
+      zh: 2022 年学院获批项目名单，林龙扬老师负责的面上项目列于第二行
       en: The school’s 2022 list of funded projects. Lin’s General Program grant appears in the second row.
 - id: isscc
   date: '2022-03-03'
   source: https://mp.weixin.qq.com/s/pheRMHVqRl8UduuaTF3HEQ
   title:
-    zh: 林龙扬课题组在 ISSCC 2022 报道芯片安全研究，并参与无人机超声成像芯片研制
+    zh: 林龙扬老师课题组在 ISSCC 2022 报道芯片安全研究，并参与无人机超声成像芯片研制
     en: Longyang Lin’s group reports a chip-security technique and contributes to an ultrasound imaging chip
       at ISSCC 2022
   blocks:
   - text:
-      zh: 林龙扬课题组与新加坡国立大学 Massimo Alioto 教授团队合作，在 2022 年 IEEE 国际固态电路会议（ISSCC）发表基于机器学习的芯片侧信道防护研究。方强和林龙扬为共同第一作者，南方科技大学深港微电子学院为共同联系单位。
+      zh: 林龙扬老师课题组与新加坡国立大学 Massimo Alioto 教授团队合作，在 2022 年 IEEE 国际固态电路会议（ISSCC）发表基于机器学习的芯片侧信道防护研究。方强和林龙扬老师为共同第一作者，南方科技大学深港微电子学院为共同联系单位。
       en: At the 2022 IEEE International Solid-State Circuits Conference (ISSCC), Longyang Lin’s group and
         Massimo Alioto’s team at the National University of Singapore presented a machine-learning technique
         for protecting cryptographic chips against side-channel attacks. Qiang Fang and Lin shared first authorship.
@@ -731,7 +731,7 @@
       zh: 40 nm 测试芯片及测试电路板
       en: The 40 nm test chip and its test board.
   - text:
-      zh: 林龙扬课题组还参与了新加坡国立大学 Jerald Yoo 副教授团队的 BatDrone 超声成像芯片研究，同样发表于本届 ISSCC。该系统面向 7 米距离的无人机应用，片上逐体素接收波束聚焦每秒可处理
+      zh: 林龙扬老师课题组还参与了新加坡国立大学 Jerald Yoo 副教授团队的 BatDrone 超声成像芯片研究，同样发表于本届 ISSCC。该系统面向 7 米距离的无人机应用，片上逐体素接收波束聚焦每秒可处理
         983 万个焦点，延迟为 7.76 微秒。
       en: Lin’s group also contributed to BatDrone, an ultrasound imaging chip developed with Jerald Yoo’s
         group at the National University of Singapore and presented at the same conference. Designed for drone
@@ -741,18 +741,18 @@
   date: '2021-12-01'
   source: https://mp.weixin.qq.com/s/7zN2smv4WrDF7CTT3OCH0g
   title:
-    zh: 积累沉淀，化解万难 | 专访深港微电子学院林龙扬助理教授
+    zh: 积累沉淀，化解万难 | 专访深港微电子学院林龙扬老师
     en: 'Building experience and overcoming challenges: an interview with Assistant Professor Longyang Lin'
   blocks:
   - image: images/news/interview-lin.jpg
     alt:
-      zh: 林龙扬在办公室
+      zh: 林龙扬老师在办公室
       en: Longyang Lin in his office
   - text:
       zh: '#编者按：'
       en: Editor’s note
   - text:
-      zh: 我们在一个傍晚采访了林龙扬教授，他热情地带我们进他的办公室，和上课时给人的感觉一样，他待学生如同朋友，平等地和我们交流，年龄的距离似乎瞬间消失了，给我们留下了深刻的印象。
+      zh: 我们在一个傍晚采访了林龙扬老师，他热情地带我们进他的办公室，和上课时给人的感觉一样，他待学生如同朋友，平等地和我们交流，年龄的距离似乎瞬间消失了，给我们留下了深刻的印象。
       en: We interviewed Professor Longyang Lin one evening. He welcomed us into his office. Just as he does
         in class, he spoke to us as equals, the way he would with friends. The age difference seemed to disappear
         in an instant. That stayed with us.
@@ -760,7 +760,7 @@
       zh: 走出国门，多种视角
       en: Studying abroad and seeing things from another perspective
   - text:
-      zh: 林龙扬教授本科就读于深圳大学和瑞典于默奥大学电子与电气工程系。在于默奥大学的一年，林老师感受到了许多和国内不同的地方，“我在瑞典读书的时候，和国内的教学还是有很大差别的。我们每个学期分成上下两个小学期，每个小学期只上两到三门课，但每门课学分比较多，课程时间跨度短，但课程少而精，基础打得很牢，相比之下在深大的学习过程之中更显得学的博而不精，在深大时要求同时上很多门课，同学们可能没有足够的时间彻底消化。瑞典的考试也很不一样，我们是给五个小时的时间，并且题量较少，可以翻阅资料，但是题目都是必须掌握相关知识并且经过充分思考才能做出来。在瑞典给我印象最深的一点就是我们和老师的关系都很好，大家都是平等坦诚地交流，像朋友一样，这对我的影响特别深刻，所以我也一直愿意和学生们平等交流。“
+      zh: 林龙扬老师本科就读于深圳大学和瑞典于默奥大学电子与电气工程系。在于默奥大学的一年，林老师感受到了许多和国内不同的地方，“我在瑞典读书的时候，和国内的教学还是有很大差别的。我们每个学期分成上下两个小学期，每个小学期只上两到三门课，但每门课学分比较多，课程时间跨度短，但课程少而精，基础打得很牢，相比之下在深大的学习过程之中更显得学的博而不精，在深大时要求同时上很多门课，同学们可能没有足够的时间彻底消化。瑞典的考试也很不一样，我们是给五个小时的时间，并且题量较少，可以翻阅资料，但是题目都是必须掌握相关知识并且经过充分思考才能做出来。在瑞典给我印象最深的一点就是我们和老师的关系都很好，大家都是平等坦诚地交流，像朋友一样，这对我的影响特别深刻，所以我也一直愿意和学生们平等交流。“
       en: Professor Lin studied electrical and electronic engineering at Shenzhen University and Umeå University
         in Sweden as an undergraduate. During his year at Umeå, he noticed many differences. “When I studied
         in Sweden, the teaching was quite different from what I knew in China. Each semester was split into
