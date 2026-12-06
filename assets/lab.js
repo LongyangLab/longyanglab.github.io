@@ -22,7 +22,7 @@ function startNewsCarousel(carousel) {
   function schedule() {
     clearInterval(timer);
     if (!paused && !document.hidden && !carousel.matches(":hover, :focus-within")) {
-      timer = setInterval(() => show(1), 6500);
+      timer = setInterval(() => show(1), 3000);
     }
   }
 
