@@ -1,0 +1,26 @@
+{% assign slide_count = 0 %}
+<div class="news-carousel" role="region" aria-label="{{ t.news }}">
+  <div class="news-slides">
+    {% for story in dated_news %}
+      {% assign photo = story.blocks | where: 'homepage', true | first %}
+      {% if photo %}
+        <a class="news-slide" href="news/index.html#story-{{ story.id }}"{% if slide_count > 0 %} inert{% endif %}>
+          <img src="{{ page.root }}{{ photo.image }}" alt="{{ photo.alt[page.locale] | escape }}"{% if slide_count == 0 %} fetchpriority="high"{% endif %}>
+          <div class="slide-caption">
+            <time datetime="{{ story.date }}">{{ story.date }}</time>
+            <strong>{{ story.title[page.locale] | escape }}</strong>
+          </div>
+        </a>
+        {% assign slide_count = slide_count | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% if slide_count > 1 %}
+    <div class="slide-controls" hidden>
+      <button type="button" data-previous aria-label="{{ t.previous_news }}">←</button>
+      <span class="slide-count">1 / {{ slide_count }}</span>
+      <button type="button" data-next aria-label="{{ t.next_news }}">→</button>
+      <button type="button" data-play data-pause-label="{{ t.pause_news }}" data-play-label="{{ t.play_news }}" aria-label="{{ t.pause_news }}">Ⅱ</button>
+    </div>
+  {% endif %}
+</div>

@@ -12,6 +12,7 @@
         an AI research scientist at WingSemi, spoke about the platform’s computing-in-memory engine and the
         hardware and software that support it.
   - image: images/news/axon-platform-4.jpg
+    homepage: true
     alt:
       zh: 林龙扬老师在 Axon Platform 发布会上介绍存算一体技术。
       en: Longyang Lin discusses computing-in-memory at the Axon Platform launch.
@@ -90,6 +91,7 @@
         China Graduate Chip Design Competition, hosted by SUSTech. Fellow SUSTech faculty member Mengyuan Hua
         also received the award. The university hosted the awards ceremony on August 16.
   - image: images/news/graduate-ic-competition-2026.jpg
+    homepage: true
     alt:
       zh: 第九届中国研究生创“芯”大赛会场内的参赛师生合影
       en: Group photograph in the auditorium at the ninth China Graduate Chip Design Competition
@@ -232,6 +234,7 @@
       zh: 全模拟智能视觉 SoC 的架构。
       en: Architecture of the all-analog vision SoC.
   - image: images/news/isscc-2026-3.png
+    homepage: true
     alt:
       zh: 55 nm 芯片照片及三种视觉任务的测试结果。
       en: The 55 nm die and results for the three vision tasks.
@@ -305,6 +308,7 @@
         The College of Engineering nominated the work. The selection included expert review, a campus-wide
         vote and a final review by the selection office.
   - image: images/news/sustech-top-ten-2025-2.jpg
+    homepage: true
     alt:
       zh: 南方科技大学 2025 年度十大科技进展。
       en: SUSTech’s top ten scientific and technological advances of 2025.

@@ -1,7 +1,54 @@
 const languageLink = document.getElementById("language");
 const isHome = document.body.dataset.page === "home";
 
+function startNewsCarousel(carousel) {
+  const slides = Array.from(carousel.querySelectorAll(".news-slide"));
+  const controls = carousel.querySelector(".slide-controls");
+  if (!controls) return;
+  const play = controls.querySelector("[data-play]");
+  const count = controls.querySelector(".slide-count");
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let paused = motion.matches;
+  let current = 0;
+  let timer;
+
+  function show(step) {
+    slides[current].inert = true;
+    current = (current + step + slides.length) % slides.length;
+    slides[current].inert = false;
+    count.textContent = (current + 1) + " / " + slides.length;
+  }
+
+  function schedule() {
+    clearInterval(timer);
+    if (!paused && !document.hidden && !carousel.matches(":hover, :focus-within")) {
+      timer = setInterval(() => show(1), 6500);
+    }
+  }
+
+  function setPaused(value) {
+    paused = value;
+    play.textContent = paused ? "▶" : "Ⅱ";
+    play.setAttribute("aria-label", paused ? play.dataset.playLabel : play.dataset.pauseLabel);
+    schedule();
+  }
+
+  controls.querySelector("[data-previous]").addEventListener("click", () => show(-1));
+  controls.querySelector("[data-next]").addEventListener("click", () => show(1));
+  play.addEventListener("click", () => setPaused(!paused));
+  carousel.addEventListener("mouseenter", schedule);
+  carousel.addEventListener("mouseleave", schedule);
+  carousel.addEventListener("focusin", schedule);
+  carousel.addEventListener("focusout", () => requestAnimationFrame(schedule));
+  document.addEventListener("visibilitychange", schedule);
+  motion.addEventListener("change", () => setPaused(motion.matches));
+  controls.hidden = false;
+  setPaused(paused);
+}
+
 if (isHome) {
+  const carousel = document.querySelector(".news-carousel");
+  if (carousel) startNewsCarousel(carousel);
   const sections = Array.from(document.querySelectorAll("main section[id]"));
   function updateLanguageLink() {
     const offset = parseFloat(getComputedStyle(sections[0]).scrollMarginTop) + 2;

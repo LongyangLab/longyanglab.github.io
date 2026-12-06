@@ -5,6 +5,10 @@ zh:
   team: 团队成员
   publications: 学术成果
   news: 新闻动态
+  previous_news: 上一条新闻
+  next_news: 下一条新闻
+  pause_news: 暂停轮播
+  play_news: 播放轮播
   all_people: 查看全体成员
   all_works: 查看全部成果
   all_news: 查看全部新闻
@@ -36,6 +40,10 @@ en:
   team: Team
   publications: Publications
   news: News
+  previous_news: Previous story
+  next_news: Next story
+  pause_news: Pause slideshow
+  play_news: Play slideshow
   all_people: Meet the team
   all_works: All publications
   all_news: All news

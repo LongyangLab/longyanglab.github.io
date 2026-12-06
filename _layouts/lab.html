@@ -76,10 +76,12 @@
     {% else %}
     <section class="hero" id="home">
       <div class="wrap hero-inner">
-        <p class="affiliation">{{ t.university }} <span>/</span> {{ t.school }}</p>
-        <h1>{{ t.name }}</h1>
-        <p class="lead">{{ t.intro }}</p>
-        <div class="die-pattern" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="affiliation">{{ t.university }} <span>/</span> {{ t.school }}</p>
+          <h1>{{ t.name }}</h1>
+          <p class="lead">{{ t.intro }}</p>
+        </div>
+        {% include lab-news-carousel.html %}
       </div>
     </section>
     <section class="wrap field-index" id="research">
