@@ -52,6 +52,7 @@
         and inaugurated their joint research center. At the ceremony, WingSemi appointed Longyang Lin, then
         an assistant professor and doctoral supervisor at the school, as an AI research scientist.
   - image: images/news/wingsemi-joint-research-center-3.png
+    homepage: true
     alt:
       zh: 隼瞻科技向林龙扬老师颁发聘书。
       en: Longyang Lin receives his letter of appointment from WingSemi.
@@ -64,7 +65,6 @@
         Joint projects will span architecture design, toolchain development, chip implementation and validation
         in applications.
   - image: images/news/wingsemi-joint-research-center-2.jpg
-    homepage: true
     alt:
       zh: 联合研究中心揭牌。左起为林龙扬老师、南科大深港微电子学院副院长潘权、隼瞻科技创始人兼 CEO 曾轶。
       en: At the unveiling, from left, are Longyang Lin, Quan Pan, vice dean of SUSTech’s School of Microelectronics,
