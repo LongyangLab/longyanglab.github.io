@@ -38,6 +38,9 @@
 <html lang="{{ page.lang }}">
 <head>
   <meta charset="utf-8">
+  {% if page.locale == 'zh' and page.section == nil %}
+  <meta name="google-site-verification" content="sJ1kkE8HZ792sYDDfRHJ7G0hzJ--D_3vPiWvAmrJE1U">
+  {% endif %}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.section %}{{ page_heading | escape }} · {{ t.name | escape }}{% else %}{{ t.home_title | escape }}{% endif %}</title>
   {% assign section_key = page.section | default: 'home' %}
