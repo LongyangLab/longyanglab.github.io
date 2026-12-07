@@ -161,7 +161,7 @@ nav [aria-current="page"] { font-weight: 700; text-decoration: underline; text-u
 
 .news-year { margin-block: 2rem .75rem; }
 main [data-toc-label] { scroll-margin-top: 100px; }
-.page-toc { position: fixed; z-index: 4; left: max(1rem, env(safe-area-inset-left)); bottom: max(1rem, env(safe-area-inset-bottom)); width: max-content; max-width: min(22rem, 90vw); color: var(--ink); background: #fcfcf8; border: 1px solid var(--line); border-radius: .5rem; box-shadow: 0 .25rem 1rem #12392e1a; font-size: var(--section-heading-size); }
+.page-toc { position: fixed; z-index: 4; left: max(1rem, env(safe-area-inset-left)); bottom: max(1rem, env(safe-area-inset-bottom)); width: max-content; max-width: min(22rem, 90vw); color: var(--ink); background: #fcfcf8; border: 1px solid var(--line); border-radius: .5rem; box-shadow: 0 .25rem 1rem #12392e1a; font-size: 24px; }
 .page-toc summary { padding: .6rem .85rem; line-height: 1.25; font-weight: 700; cursor: pointer; }
 .page-toc nav { padding: 0 .45rem .45rem; }
 .page-toc ul { list-style: none; margin: 0; padding: 0; overflow-y: auto; max-height: 50vh; overscroll-behavior: contain; }
