@@ -51,7 +51,7 @@
   <link rel="canonical" href="{{ current_path | absolute_url }}">
   <link rel="alternate" hreflang="zh-CN" href="{{ zh_path | absolute_url }}">
   <link rel="alternate" hreflang="en" href="{{ zh_path | prepend: '/en' | absolute_url }}">
-  <link rel="stylesheet" href="{{ page.root }}assets/lab.css">
+  <link rel="stylesheet" href="{{ page.root }}assets/lab.css?v={{ site.time | date: '%s' }}">
   <script defer src="{{ page.root }}assets/lab.js"></script>
 </head>
 <body data-page="{{ page.section | default: 'home' }}">
