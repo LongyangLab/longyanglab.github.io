@@ -25,6 +25,8 @@ groups:
       en: Earned a bachelor’s degree at SUSTech and studies co-optimization of AI algorithms and hardware in the School of
         Microelectronics.
     image: images/team/bo-mai.jpg
+    gallery:
+    - images/team/bo-mai-2.jpg
   - name:
       zh: 何俊杰
       en: Junjie He
@@ -105,54 +107,81 @@ groups:
     role:
       zh: 2026级硕士生
       en: Master’s student, 2026 cohort
+    image: images/team/zhijian-chen.jpg
+    gallery:
+    - images/team/zhijian-chen-2.jpg
   - name:
       zh: 袁珂
       en: Ke Yuan
     role:
       zh: 2026级硕士生
       en: Master’s student, 2026 cohort
+    image: images/team/ke-yuan.jpg
+    gallery:
+    - images/team/ke-yuan-2.jpg
   - name:
       zh: 林绍阳
       en: Shaoyang Lin
     role:
       zh: 2026级硕士生
       en: Master’s student, 2026 cohort
+    image: images/team/shaoyang-lin.jpg
+    gallery:
+    - images/team/shaoyang-lin-2.jpg
   - name:
       zh: 梁瑞健
       en: Ruijian Liang
     role:
       zh: 2026级硕士生
       en: Master’s student, 2026 cohort
+    image: images/team/ruijian-liang.jpg
+    gallery:
+    - images/team/ruijian-liang-2.jpg
   - name:
       zh: 朱国泰
       en: Guotai Zhu
     role:
       zh: 2026级硕士生
       en: Master’s student, 2026 cohort
+    image: images/team/guotai-zhu.jpg
+    gallery:
+    - images/team/guotai-zhu-2.jpg
   - name:
       zh: 梁小龙
       en: Xiaolong Liang
     role:
       zh: 2026级硕士生
       en: Master’s student, 2026 cohort
+    image: images/team/xiaolong-liang.jpg
+    gallery:
+    - images/team/xiaolong-liang-2.jpg
   - name:
       zh: 邹仲煊
       en: Zhongxuan Zou
     role:
       zh: 2026级硕士生
       en: Master’s student, 2026 cohort
+    image: images/team/zhongxuan-zou.jpg
+    gallery:
+    - images/team/zhongxuan-zou-2.jpg
   - name:
       zh: 李俊
       en: Jun Li
     role:
       zh: 2025级硕士生
       en: Master’s student, 2025 cohort
+    image: images/team/jun-li.jpg
+    gallery:
+    - images/team/jun-li-2.jpg
   - name:
       zh: 李昊龙
       en: Haolong Li
     role:
       zh: 2025级硕士生
       en: Master’s student, 2025 cohort
+    image: images/team/haolong-li.jpg
+    gallery:
+    - images/team/haolong-li-2.jpg
   - name:
       zh: 梁易达
       en: Yida Liang
@@ -177,12 +206,18 @@ groups:
     role:
       zh: 2025级硕士生
       en: Master’s student, 2025 cohort
+    image: images/team/xun-zhang.jpg
+    gallery:
+    - images/team/xun-zhang-2.jpg
   - name:
       zh: 黄文森
       en: Wensen Huang
     role:
       zh: 2025级硕士生
       en: Master’s student, 2025 cohort
+    image: images/team/wensen-huang.jpg
+    gallery:
+    - images/team/wensen-huang-2.jpg
   - name:
       zh: 张柳
       en: Liu Zhang
@@ -208,6 +243,8 @@ groups:
       zh: 2026级硕士生
       en: Master’s student, 2026 cohort
     image: images/team/jiazheng-nie.jpg
+    gallery:
+    - images/team/jiazheng-nie-2.jpg
   - name:
       zh: 陈宇龙
       en: Yulong Chen
@@ -248,24 +285,99 @@ groups:
     role:
       zh: 2023级本科生
       en: Undergraduate, 2023 cohort
+    image: images/team/siyu-zhou.jpg
+    gallery:
+    - images/team/siyu-zhou-2.jpg
   - name:
       zh: 丁仁杰
       en: Renjie Ding
     role:
       zh: 2023级本科生
       en: Undergraduate, 2023 cohort
+    image: images/team/renjie-ding.jpg
+    gallery:
+    - images/team/renjie-ding-2.jpg
   - name:
       zh: 魏璟
       en: Jing Wei
     role:
       zh: 2023级本科生
       en: Undergraduate, 2023 cohort
+    image: images/team/jing-wei.jpg
+    gallery:
+    - images/team/jing-wei-2.jpg
   - name:
       zh: 李世衡
       en: Shiheng Li
     role:
       zh: 2023级本科生
       en: Undergraduate, 2023 cohort
+    image: images/team/shiheng-li.jpg
+    gallery:
+    - images/team/shiheng-li-2.jpg
+  - name:
+      zh: 沈浩天
+      en: Haotian Shen
+    role:
+      zh: 2023级本科生
+      en: Undergraduate, 2023 cohort
+    image: images/team/haotian-shen.jpg
+    gallery:
+    - images/team/haotian-shen-2.jpg
+  - name:
+      zh: 林子熙
+      en: Zixi Lin
+    role:
+      zh: 2025级本科生
+      en: Undergraduate, 2025 cohort
+    image: images/team/zixi-lin.jpg
+    gallery:
+    - images/team/zixi-lin-2.jpg
+  - name:
+      zh: 刘天佑
+      en: Tianyou Liu
+    role:
+      zh: 2025级本科生
+      en: Undergraduate, 2025 cohort
+    image: images/team/tianyou-liu.jpg
+    gallery:
+    - images/team/tianyou-liu-2.jpg
+  - name:
+      zh: 崔钦钧
+      en: Qinjun Cui
+    role:
+      zh: 2025级本科生
+      en: Undergraduate, 2025 cohort
+    image: images/team/qinjun-cui.jpg
+    gallery:
+    - images/team/qinjun-cui-2.jpg
+  - name:
+      zh: 昝舟
+      en: Zhou Zan
+    role:
+      zh: 2025级本科生
+      en: Undergraduate, 2025 cohort
+    image: images/team/zhou-zan.jpg
+    gallery:
+    - images/team/zhou-zan-2.jpg
+  - name:
+      zh: 邱家豪
+      en: Jiahao Qiu
+    role:
+      zh: 2025级本科生
+      en: Undergraduate, 2025 cohort
+    image: images/team/jiahao-qiu.jpg
+    gallery:
+    - images/team/jiahao-qiu-2.jpg
+  - name:
+      zh: 卢璟珂
+      en: Jingke Lu
+    role:
+      zh: 2025级本科生
+      en: Undergraduate, 2025 cohort
+    image: images/team/jingke-lu.jpg
+    gallery:
+    - images/team/jingke-lu-2.jpg
 - title:
     zh: 行政
     en: Administrative staff
@@ -287,6 +399,7 @@ groups:
     role:
       zh: 2022级本科生
       en: Undergraduate, 2022 cohort
+    image: images/team/zhengze-zhu.jpg
   - name:
       zh: 姜沛宇
       en: Peiyu Jiang
