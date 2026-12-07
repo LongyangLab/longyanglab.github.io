@@ -39,9 +39,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.section %}{{ page_heading | escape }} · {% endif %}{{ t.name | escape }}</title>
-  <meta name="description" content="{% if direction %}{{ direction.intro[page.locale] | escape }}{% else %}{{ t.intro | escape }}{% endif %}">
-  <link rel="alternate" hreflang="{{ page.other_locale }}" href="{{ page.switch_path }}">
+  <title>{% if page.section %}{{ page_heading | escape }} · {{ t.name | escape }}{% else %}{{ t.home_title | escape }}{% endif %}</title>
+  {% assign section_key = page.section | default: 'home' %}
+  <meta name="description" content="{% if direction %}{{ direction.intro[page.locale] | escape }}{% else %}{{ t.descriptions[section_key] | escape }}{% endif %}">
+  {% assign current_path = page.url | remove: 'index.html' %}
+  {% assign zh_path = current_path %}
+  {% if page.locale == 'en' %}{% assign zh_path = current_path | remove_first: '/en' %}{% endif %}
+  <link rel="canonical" href="{{ current_path | absolute_url }}">
+  <link rel="alternate" hreflang="zh-CN" href="{{ zh_path | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ zh_path | prepend: '/en' | absolute_url }}">
   <link rel="stylesheet" href="{{ page.root }}assets/lab.css">
   <script defer src="{{ page.root }}assets/lab.js"></script>
 </head>

@@ -16,6 +16,12 @@ zh:
   record_link: 查看原文
   published: 原文发布日期
   name: 低功耗智能感算IC设计实验室
+  home_title: 低功耗智能感算IC设计实验室｜南方科技大学林龙扬课题组
+  descriptions:
+    home: 南方科技大学深港微电子学院林龙扬老师带领低功耗智能感算IC设计实验室，研究高能效人工智能芯片全栈设计、极端条件芯片设计和超低功耗芯片设计。了解团队成员、已流片芯片及发表论文。
+    people: 认识南方科技大学林龙扬课题组的在读学生、校友和历届成员，了解他们在智能感算与集成电路设计领域的研究方向。
+    publications: 浏览南方科技大学林龙扬课题组在 JSSC、ISSCC、VLSI Symposium 等期刊和会议发表的论文，涵盖存内计算、智能视觉、超低温电路和超低功耗芯片。
+    news: 南方科技大学低功耗智能感算IC设计实验室新闻，记录林龙扬老师及团队的芯片研究成果、学术会议报告、获奖和合作动态。
   university: 南方科技大学
   school: 深港微电子学院
   intro: 我们研究芯片如何在有限的能量下感知和处理信息，工作涵盖超低功耗数字电路、多传感器融合芯片和高能效人工智能处理器。
@@ -51,6 +57,12 @@ en:
   record_link: View publication
   published: Originally published
   name: Intelligent VLSI Circuits and Systems Design Lab
+  home_title: Intelligent VLSI Circuits and Systems Design Lab | Longyang Lin, SUSTech
+  descriptions:
+    home: Longyang Lin leads the Intelligent VLSI Circuits and Systems Design Lab at Southern University of Science and Technology (SUSTech). Explore energy-efficient AI processors, chips for extreme environments, and ultra-low-power circuits.
+    people: Meet the students and alumni of Longyang Lin’s lab at SUSTech and explore their research in intelligent sensing, computing, and integrated circuit design.
+    publications: Find papers from Longyang Lin’s SUSTech group in JSSC, ISSCC, and the VLSI Symposium on compute-in-memory, vision chips, cryogenic circuits, and ultra-low-power design.
+    news: News from Longyang Lin’s lab at SUSTech, including chip demonstrations, conference presentations, research awards, and collaborations.
   university: Southern University of Science and Technology
   school: School of Microelectronics
   intro: We study how chips can sense and process information on a limited energy budget. Our work spans ultra-low-power digital circuits, sensor fusion chips, and energy-efficient AI processors.
