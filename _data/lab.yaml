@@ -38,6 +38,16 @@ zh:
   scholar: 查看 Google Scholar
   contact: 联系我们
   inquiry: 如对课题组的研究感兴趣，欢迎通过邮件联系林龙扬老师。
+  recruitment:
+    heading: 招聘信息
+    intro: 林龙扬博士课题组常年招聘博士后、科研助理，招收博士生、硕士生、本科实习生，科研方向：
+    areas:
+      - 模拟IC设计（模拟前端设计，低功耗振荡器、电源管理、电压基准等模块设计）
+      - 数模混合IC设计（感、存、算一体，先进存储电路设计）
+      - 数字IC设计（数字标准单元、高能效硬件加速器）
+      - 架构设计（人工智能算法-电路协同优化）
+    apply: 课题组氛围融洽、经费充裕、流片机会丰富（可保证每年3~5次不同工艺节点流片），有意应聘者请将简历（格式PDF）发送至以下邮箱，以“招聘岗位_应聘者姓名”为题。
+    email_label: 联系方式：
   skip: 跳至正文
   menu: 主导航
 en:
@@ -79,5 +89,15 @@ en:
   scholar: View Google Scholar
   contact: Contact
   inquiry: For questions about the lab’s research, please email Dr. Longyang Lin.
+  recruitment:
+    heading: Open positions
+    intro: Dr. Longyang Lin’s group welcomes applications year-round from prospective postdoctoral researchers, research assistants, doctoral and master’s students, and undergraduate interns. Our research areas include the following.
+    areas:
+      - Analog IC design (analog front ends, low-power oscillators, power management circuits, and voltage references)
+      - Mixed-signal IC design (integrated sensing, memory, and computing, as well as advanced memory circuits)
+      - Digital IC design (digital standard cells and energy-efficient hardware accelerators)
+      - Architecture design (co-optimization of AI algorithms and circuits)
+    apply: The group offers a collaborative environment and ample research funding. We guarantee three to five chip tape-outs each year across different process nodes. To apply, email your CV as a PDF to the address below. Use “Position_Applicant Name” as the subject line.
+    email_label: 'Email:'
   skip: Skip to content
   menu: Main navigation
