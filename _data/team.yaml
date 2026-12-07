@@ -5,39 +5,6 @@ groups:
     en: Doctoral students
   members:
   - name:
-      zh: 刘金辉
-      en: Jinhui Liu
-    role:
-      zh: 2026级博士生
-      en: PhD student, 2026 cohort
-    bio:
-      zh: 研究方向：基于ROM的全片上LLM推理芯片设计。
-      en: Designs ROM-based chips for fully on-chip large language model inference.
-    image: images/team/jinhui-liu.jpg
-  - name:
-      zh: 麦博
-      en: Bo Mai
-    role:
-      zh: 2024级博士研究生
-      en: PhD student, 2024 cohort
-    bio:
-      zh: 本科毕业于南方科技大学，研究方向为AI算法与硬件协同优化。
-      en: Earned a bachelor’s degree at SUSTech and studies co-optimization of AI algorithms and hardware in the School of
-        Microelectronics.
-    image: images/team/bo-mai.jpg
-    gallery:
-    - images/team/bo-mai-2.jpg
-  - name:
-      zh: 何俊杰
-      en: Junjie He
-    role:
-      zh: 2026级博士生
-      en: PhD student, 2026 cohort
-    bio:
-      zh: 本科毕业于四川大学，研究方向为AI算法与硬件协同优化。
-      en: Earned a bachelor’s degree at Sichuan University and studies co-optimization of AI algorithms and hardware.
-    image: images/team/junjie-he.jpg
-  - name:
       zh: 王瑾
       en: Jin Wang
     role:
@@ -50,17 +17,29 @@ groups:
     gallery:
     - images/team/jin-wang-2.jpg
   - name:
-      zh: 王绪业
-      en: Xuye Wang
+      zh: 孔镇
+      en: Zhen Kong
     role:
-      zh: 2025级博士生
-      en: PhD student, 2025 cohort
+      zh: 2023级博士研究生
+      en: PhD student, 2023 cohort
     bio:
-      zh: 研究方向：低功耗DC-DC转换器设计及能量收集。
-      en: Studies low-power DC–DC converter design and energy harvesting.
-    image: images/team/xuye-wang.jpg
+      zh: 研究方向：存内计算电路设计、电源转换器电路设计。
+      en: Studies compute-in-memory circuits and power converter circuits.
+    email: 1143356997@qq.com
+    phone: '15821877529'
+    image: images/team/zhen-kong.jpg
+  - name:
+      zh: 麦博
+      en: Bo Mai
+    role:
+      zh: 2024级博士研究生
+      en: PhD student, 2024 cohort
+    image: images/team/bo-mai.jpg
     gallery:
-    - images/team/xuye-wang-2.jpg
+    - images/team/bo-mai-2.jpg
+    bio:
+      zh: 本科毕业于南方科技大学。研究方向：AI编译器、AI算法与硬件协同优化。兴趣爱好：羽毛球、台球、乒乓球等球类运动及健身。
+      en: Earned a bachelor's degree at SUSTech. Research interests include AI compilers and co-optimization of AI algorithms and hardware. Enjoys badminton, billiards, table tennis and fitness training.
   - name:
       zh: 李瑚淼
       en: Humiao Li
@@ -74,96 +53,71 @@ groups:
     gallery:
     - images/team/humiao-li-2.jpg
   - name:
-      zh: 孔镇
-      en: Zhen Kong
+      zh: 王绪业
+      en: Xuye Wang
     role:
-      zh: 2023级博士研究生
-      en: PhD student, 2023 cohort
+      zh: 2025级博士生
+      en: PhD student, 2025 cohort
     bio:
-      zh: 研究方向：存内计算电路设计、电源转换器电路设计。
-      en: Studies compute-in-memory circuits and power converter circuits.
-    email: 1143356997@qq.com
-    phone: '15821877529'
-    image: images/team/zhen-kong.jpg
+      zh: 研究方向：低功耗DC-DC转换器设计及能量收集。
+      en: Studies low-power DC–DC converter design and energy harvesting.
+    image: images/team/xuye-wang.jpg
+    gallery:
+    - images/team/xuye-wang-2.jpg
+  - name:
+      zh: 刘金辉
+      en: Jinhui Liu
+    role:
+      zh: 2026级博士生
+      en: PhD student, 2026 cohort
+    bio:
+      zh: 研究方向：基于ROM的全片上LLM推理芯片设计。
+      en: Designs ROM-based chips for fully on-chip large language model inference.
+    image: images/team/jinhui-liu.jpg
+  - name:
+      zh: 何俊杰
+      en: Junjie He
+    role:
+      zh: 2026级博士生
+      en: PhD student, 2026 cohort
+    bio:
+      zh: 本科毕业于四川大学，研究方向为AI算法与硬件协同优化。
+      en: Earned a bachelor’s degree at Sichuan University and studies co-optimization of AI algorithms and hardware.
+    image: images/team/junjie-he.jpg
 - title:
     zh: 硕士研究生
     en: Master’s students
   members:
   - name:
-      zh: 王宇昊
-      en: Yuhao Wang
+      zh: 张柳
+      en: Liu Zhang
     role:
-      zh: 2026级硕士生
-      en: Master’s student, 2026 cohort
+      zh: 2024级硕士生
+      en: Master’s student, 2024 cohort
+  - name:
+      zh: 陈宇龙
+      en: Yulong Chen
+    role:
+      zh: 2024级硕士研究生
+      en: Master’s student, 2024 cohort
     bio:
-      zh: 研究方向：NPU硬件。
-      en: Studies hardware for neural processing units.
-    image: images/team/yuhao-wang.jpg
+      zh: 本科毕业于广东工业大学，研究方向为面向超导量子计算的超低温（4 K）数字集成电路设计。
+      en: Earned a bachelor’s degree at Guangdong University of Technology. Studies digital ICs that operate at 4 K for superconducting
+        quantum computing.
+    image: images/team/yulong-chen.jpg
     gallery:
-    - images/team/yuhao-wang-2.jpg
+    - images/team/yulong-chen-2.jpg
   - name:
-      zh: 陈志健
-      en: Zhijian Chen
+      zh: 蒋滟玲
+      en: Yanling Jiang
     role:
-      zh: 2026级硕士生
-      en: Master’s student, 2026 cohort
-    image: images/team/zhijian-chen.jpg
-    gallery:
-    - images/team/zhijian-chen-2.jpg
-  - name:
-      zh: 袁珂
-      en: Ke Yuan
-    role:
-      zh: 2026级硕士生
-      en: Master’s student, 2026 cohort
-    image: images/team/ke-yuan.jpg
-    gallery:
-    - images/team/ke-yuan-2.jpg
-  - name:
-      zh: 林绍阳
-      en: Shaoyang Lin
-    role:
-      zh: 2026级硕士生
-      en: Master’s student, 2026 cohort
-    image: images/team/shaoyang-lin.jpg
-    gallery:
-    - images/team/shaoyang-lin-2.jpg
-  - name:
-      zh: 梁瑞健
-      en: Ruijian Liang
-    role:
-      zh: 2026级硕士生
-      en: Master’s student, 2026 cohort
-    image: images/team/ruijian-liang.jpg
-    gallery:
-    - images/team/ruijian-liang-2.jpg
-  - name:
-      zh: 朱国泰
-      en: Guotai Zhu
-    role:
-      zh: 2026级硕士生
-      en: Master’s student, 2026 cohort
-    image: images/team/guotai-zhu.jpg
-    gallery:
-    - images/team/guotai-zhu-2.jpg
-  - name:
-      zh: 梁小龙
-      en: Xiaolong Liang
-    role:
-      zh: 2026级硕士生
-      en: Master’s student, 2026 cohort
-    image: images/team/xiaolong-liang.jpg
-    gallery:
-    - images/team/xiaolong-liang-2.jpg
-  - name:
-      zh: 邹仲煊
-      en: Zhongxuan Zou
-    role:
-      zh: 2026级硕士生
-      en: Master’s student, 2026 cohort
-    image: images/team/zhongxuan-zou.jpg
-    gallery:
-    - images/team/zhongxuan-zou-2.jpg
+      zh: 2024级硕士研究生
+      en: Master’s student, 2024 cohort
+    bio:
+      zh: 本科毕业于北京交通大学，研究面向四层单元非易失性存储器的伊辛机低密度奇偶校验译码器。
+      en: Earned a bachelor’s degree at Beijing Jiaotong University. Studies Ising machine-based LDPC decoders for quad-level
+        cell nonvolatile memories.
+    image: images/team/yanling-jiang.jpg
   - name:
       zh: 李俊
       en: Jun Li
@@ -173,6 +127,9 @@ groups:
     image: images/team/jun-li.jpg
     gallery:
     - images/team/jun-li-2.jpg
+    bio:
+      zh: 研究方向：MRAM存算一体。
+      en: Research interests include MRAM-based compute-in-memory.
   - name:
       zh: 李昊龙
       en: Haolong Li
@@ -182,6 +139,9 @@ groups:
     image: images/team/haolong-li.jpg
     gallery:
     - images/team/haolong-li-2.jpg
+    bio:
+      zh: 研究方向：VLA模型算法与硬件协同优化，以及面向RTL的大模型微调和强化学习。
+      en: Research interests include algorithm–hardware co-optimization for vision-language-action (VLA) models, as well as large language model fine-tuning and reinforcement learning for RTL.
   - name:
       zh: 梁易达
       en: Yida Liang
@@ -209,6 +169,9 @@ groups:
     image: images/team/xun-zhang.jpg
     gallery:
     - images/team/xun-zhang-2.jpg
+    bio:
+      zh: 研究方向：铁电存算。
+      en: Research interests include ferroelectric compute-in-memory.
   - name:
       zh: 黄文森
       en: Wensen Huang
@@ -218,12 +181,109 @@ groups:
     image: images/team/wensen-huang.jpg
     gallery:
     - images/team/wensen-huang-2.jpg
+    bio:
+      zh: 研究方向：基于ROM的LLM全片上推理芯片设计。
+      en: Research interests include ROM-based chip design for fully on-chip large language model inference.
   - name:
-      zh: 张柳
-      en: Liu Zhang
+      zh: 王宇昊
+      en: Yuhao Wang
     role:
-      zh: 2024级硕士生
-      en: Master’s student, 2024 cohort
+      zh: 2026级硕士生
+      en: Master’s student, 2026 cohort
+    bio:
+      zh: 研究方向：NPU硬件。
+      en: Studies hardware for neural processing units.
+    image: images/team/yuhao-wang.jpg
+    gallery:
+    - images/team/yuhao-wang-2.jpg
+  - name:
+      zh: 陈志健
+      en: Zhijian Chen
+    role:
+      zh: 2026级硕士生
+      en: Master’s student, 2026 cohort
+    image: images/team/zhijian-chen.jpg
+    gallery:
+    - images/team/zhijian-chen-2.jpg
+    bio:
+      zh: 研究方向：低功耗智能感算。兴趣爱好：篮球、模型部署。
+      en: Research interests include low-power intelligent sensing and computing. Enjoys basketball and experimenting with model deployment.
+  - name:
+      zh: 袁珂
+      en: Ke Yuan
+    role:
+      zh: 2026级硕士生
+      en: Master’s student, 2026 cohort
+    image: images/team/ke-yuan.jpg
+    gallery:
+    - images/team/ke-yuan-2.jpg
+    bio:
+      zh: 研究方向：RRAM存算。
+      en: Research interests include RRAM-based compute-in-memory.
+  - name:
+      zh: 林绍阳
+      en: Shaoyang Lin
+    role:
+      zh: 2026级硕士生
+      en: Master’s student, 2026 cohort
+    image: images/team/shaoyang-lin.jpg
+    gallery:
+    - images/team/shaoyang-lin-2.jpg
+    bio:
+      zh: 研究方向：全模拟域推理芯片设计。
+      en: Research interests include fully analog inference chip design.
+  - name:
+      zh: 梁瑞健
+      en: Ruijian Liang
+    role:
+      zh: 2026级硕士生
+      en: Master’s student, 2026 cohort
+    image: images/team/ruijian-liang.jpg
+    gallery:
+    - images/team/ruijian-liang-2.jpg
+    bio:
+      zh: '主要研究高能效AI计算与具身智能，重点关注存算一体加速器的架构设计与编译优化，通过算子映射、数据复用和调度，在有限的片上存储与带宽下减少片外访存、提高推理能效。
+    
+        同时研究VLA模型的混合精度量化，关注低比特计算对动作预测精度和端侧推理效率的影响。在具身智能方向，利用大规模并行仿真开展强化学习与视觉策略蒸馏，结合真机标定研究Sim2Real，并参与仿真任务批量生成及用户遥操作轨迹的校验与清洗。'
+      en: 'Studies energy-efficient AI computing and embodied intelligence, focusing on compute-in-memory accelerator architectures and compiler optimization. His work uses operator mapping, data reuse and scheduling to reduce off-chip memory accesses and improve inference efficiency under limited on-chip storage and bandwidth.
+    
+        He also studies mixed-precision quantization for VLA models and the effects of low-bit computation on action prediction accuracy and edge inference efficiency. In embodied intelligence, he uses massively parallel simulation for reinforcement learning and visual policy distillation, studies Sim2Real with real-robot calibration, and contributes to batch generation of simulation tasks and validation and cleaning of teleoperation trajectories.'
+  - name:
+      zh: 朱国泰
+      en: Guotai Zhu
+    role:
+      zh: 2026级硕士生
+      en: Master’s student, 2026 cohort
+    image: images/team/guotai-zhu.jpg
+    gallery:
+    - images/team/guotai-zhu-2.jpg
+    bio:
+      zh: 研究方向：AI加速器。兴趣爱好：动漫、健身。
+      en: Research interests include AI accelerators. Enjoys anime and fitness training.
+  - name:
+      zh: 梁小龙
+      en: Xiaolong Liang
+    role:
+      zh: 2026级硕士生
+      en: Master’s student, 2026 cohort
+    image: images/team/xiaolong-liang.jpg
+    gallery:
+    - images/team/xiaolong-liang-2.jpg
+    bio:
+      zh: 研究方向：神经网络加速器、编译器及软硬件协同设计。
+      en: Research interests include neural network accelerators, compilers and hardware–software co-design.
+  - name:
+      zh: 邹仲煊
+      en: Zhongxuan Zou
+    role:
+      zh: 2026级硕士生
+      en: Master’s student, 2026 cohort
+    image: images/team/zhongxuan-zou.jpg
+    gallery:
+    - images/team/zhongxuan-zou-2.jpg
+    bio:
+      zh: 研究方向：面向量子计算的超低温数字集成电路设计。
+      en: Research interests include cryogenic digital integrated circuit design for quantum computing.
   - name:
       zh: 刘骁
       en: Xiao Liu
@@ -245,30 +305,9 @@ groups:
     image: images/team/jiazheng-nie.jpg
     gallery:
     - images/team/jiazheng-nie-2.jpg
-  - name:
-      zh: 陈宇龙
-      en: Yulong Chen
-    role:
-      zh: 2024级硕士研究生
-      en: Master’s student, 2024 cohort
     bio:
-      zh: 本科毕业于广东工业大学，研究方向为面向超导量子计算的超低温（4 K）数字集成电路设计。
-      en: Earned a bachelor’s degree at Guangdong University of Technology. Studies digital ICs that operate at 4 K for superconducting
-        quantum computing.
-    image: images/team/yulong-chen.jpg
-    gallery:
-    - images/team/yulong-chen-2.jpg
-  - name:
-      zh: 蒋滟玲
-      en: Yanling Jiang
-    role:
-      zh: 2024级硕士研究生
-      en: Master’s student, 2024 cohort
-    bio:
-      zh: 本科毕业于北京交通大学，研究面向四层单元非易失性存储器的伊辛机低密度奇偶校验译码器。
-      en: Earned a bachelor’s degree at Beijing Jiaotong University. Studies Ising machine-based LDPC decoders for quad-level
-        cell nonvolatile memories.
-    image: images/team/yanling-jiang.jpg
+      zh: 研究方向：NPU设计。兴趣爱好：电子游戏、乒乓球、听歌、唱歌，以及心理学和历史阅读。
+      en: Research interests include NPU design. Enjoys video games, table tennis, listening to music, singing, and reading about psychology and history.
 - title:
     zh: 本科生
     en: Undergraduates
@@ -288,6 +327,9 @@ groups:
     image: images/team/siyu-zhou.jpg
     gallery:
     - images/team/siyu-zhou-2.jpg
+    bio:
+      zh: 拟升学去向：清华大学深圳国际研究生院电子信息硕士。研究方向：AI for EDA、存算一体架构与近存计算芯片设计。
+      en: Plans to pursue a master's degree in Electronic Information at Tsinghua Shenzhen International Graduate School. Research interests include AI for EDA, compute-in-memory architectures and near-memory computing chip design.
   - name:
       zh: 丁仁杰
       en: Renjie Ding
@@ -297,6 +339,9 @@ groups:
     image: images/team/renjie-ding.jpg
     gallery:
     - images/team/renjie-ding-2.jpg
+    bio:
+      zh: 目前本科四年级，拟攻读博士。研究方向：存内计算。兴趣爱好：徒步。
+      en: A final-year undergraduate who plans to pursue a PhD. Research interests include in-memory computing. Enjoys hiking.
   - name:
       zh: 魏璟
       en: Jing Wei
@@ -306,6 +351,9 @@ groups:
     image: images/team/jing-wei.jpg
     gallery:
     - images/team/jing-wei-2.jpg
+    bio:
+      zh: 拟于2027年攻读研究生。研究方向：AI加速器与神经网络处理器（NPU），初步聚焦于处理单元（PE）层面的数据流与加速设计。兴趣爱好：摄影、油画、游泳、羽毛球，计划尝试登山或健身。
+      en: Plans to begin postgraduate studies in 2027. Research interests include AI accelerators and neural processing units (NPUs), initially focusing on dataflow and acceleration design at the processing element (PE) level. Enjoys photography, oil painting, swimming and badminton, and hopes to try hiking or fitness training.
   - name:
       zh: 李世衡
       en: Shiheng Li
@@ -315,6 +363,9 @@ groups:
     image: images/team/shiheng-li.jpg
     gallery:
     - images/team/shiheng-li-2.jpg
+    bio:
+      zh: 拟于2027年攻读硕士。研究方向：存算一体电路设计。
+      en: Plans to begin master's studies in 2027. Research interests include compute-in-memory circuit design.
   - name:
       zh: 沈浩天
       en: Haotian Shen
@@ -324,6 +375,9 @@ groups:
     image: images/team/haotian-shen.jpg
     gallery:
     - images/team/haotian-shen-2.jpg
+    bio:
+      zh: 目前本科四年级，拟保研至林龙扬课题组。毕业设计及研究方向：存算一体芯片数字端优化。
+      en: A final-year undergraduate planning to join Longyang Lin's group for postgraduate study through recommendation-based admission. His graduation project and research focus on optimizing the digital components of compute-in-memory chips.
   - name:
       zh: 林子熙
       en: Zixi Lin
@@ -342,6 +396,9 @@ groups:
     image: images/team/tianyou-liu.jpg
     gallery:
     - images/team/tianyou-liu-2.jpg
+    bio:
+      zh: 正在学习数字IC设计相关基础知识，具有软件工程、神经网络开发和模型训练基础。研究方向：AI编译器开发、NPU微处理器架构。关注世界模型、具身智能和AI前沿进展。
+      en: Currently learning the fundamentals of digital IC design, with experience in software engineering, neural network development and model training. Research interests include AI compiler development and NPU microprocessor architectures. Also follows world models, embodied intelligence and advances in AI.
   - name:
       zh: 崔钦钧
       en: Qinjun Cui
@@ -360,6 +417,9 @@ groups:
     image: images/team/zhou-zan.jpg
     gallery:
     - images/team/zhou-zan-2.jpg
+    bio:
+      zh: 研究兴趣：AI芯片设计及AI基础设施软件栈优化。曾获全国大学生数学建模竞赛全国一等奖，参与华为ICT挑战赛，关注昇腾算子性能优化、HPCG调优和大语言模型强化学习训练加速。兴趣爱好：球类运动、攀岩等户外运动、摄影及电子游戏，参与过校园活动摄影和流星雨拍摄。
+      en: Interested in AI chip design and optimization of AI infrastructure software stacks. Received a national first prize in the China Undergraduate Mathematical Contest in Modeling and participates in the Huawei ICT Competition, focusing on Ascend operator performance, HPCG optimization and acceleration of reinforcement learning training for large language models. Enjoys ball sports, climbing and other outdoor activities, photography and video games, and has photographed campus events and meteor showers.
   - name:
       zh: 邱家豪
       en: Jiahao Qiu
@@ -369,6 +429,9 @@ groups:
     image: images/team/jiahao-qiu.jpg
     gallery:
     - images/team/jiahao-qiu-2.jpg
+    bio:
+      zh: 研究方向：超低功耗数字集成电路设计。兴趣爱好：篮球、匹克球、流行乐。
+      en: Research interests include ultra-low-power digital integrated circuit design. Enjoys basketball, pickleball and pop music.
   - name:
       zh: 卢璟珂
       en: Jingke Lu
@@ -378,6 +441,9 @@ groups:
     image: images/team/jingke-lu.jpg
     gallery:
     - images/team/jingke-lu-2.jpg
+    bio:
+      zh: 微电子专业本科生，目前处于专业学习阶段。兴趣爱好：绘画、舞蹈、旅游，期待与大家交流学习。
+      en: An undergraduate majoring in microelectronics, currently building foundational knowledge in the field. Enjoys drawing, dancing and travel, and looks forward to learning and exchanging ideas with others.
 - title:
     zh: 行政
     en: Administrative staff
@@ -394,32 +460,43 @@ groups:
     en: Alumni and former members
   members:
   - name:
-      zh: 朱正泽
-      en: Zhengze Zhu
+      zh: 覃钰
+      en: Yu Qin
     role:
-      zh: 2022级本科生
-      en: Undergraduate, 2022 cohort
-    image: images/team/zhengze-zhu.jpg
-  - name:
-      zh: 姜沛宇
-      en: Peiyu Jiang
-    role:
-      zh: 2022级本科生
-      en: Undergraduate, 2022 cohort
+      zh: 2019级本科生，毕业去向：卡内基梅隆大学硕士
+      en: Undergraduate, 2019 cohort · master’s studies at Carnegie Mellon University
     bio:
       zh: 就读于深港微电子学院。
       en: Studied at the School of Microelectronics.
-    image: images/team/peiyu-jiang.jpg
   - name:
-      zh: 董纬荣
-      en: Weirong Dong
+      zh: 宋宇昊
+      en: Yuhao Song
     role:
-      zh: 科研助理
-      en: Research assistant
+      zh: 2019级本科生，毕业去向：意大利米兰理工大学硕士
+      en: Undergraduate, 2019 cohort · master’s studies at Politecnico di Milano
     bio:
-      zh: 科研方向：AI算法与硬件协同优化设计。
-      en: Studied co-optimization of AI algorithms and hardware.
-    image: images/team/weirong-dong.jpg
+      zh: 就读于深港微电子学院。
+      en: Studied at the School of Microelectronics.
+  - name:
+      zh: 余浩枫
+      en: Haofeng Yu
+    role:
+      zh: 2019级本科生，毕业去向：香港科技大学硕士
+      en: Undergraduate, 2019 cohort · master’s studies at the Hong Kong University of Science and Technology
+    bio:
+      zh: 就读于深港微电子学院。
+      en: Studied at the School of Microelectronics.
+    image: images/team/haofeng-yu.jpg
+  - name:
+      zh: 丘秉正
+      en: Bingzheng Qiu
+    role:
+      zh: 2019级本科生，毕业去向：芬兰阿尔托大学硕士
+      en: Undergraduate, 2019 cohort · master’s studies at Aalto University, Finland
+    bio:
+      zh: 旧站资料记载的毕业去向为芬兰赫尔辛基的阿尔托大学。
+      en: The lab’s profile lists Aalto University in the Helsinki area as the destination after graduation.
+    image: images/team/bingzheng-qiu.jpg
   - name:
       zh: 吴若晗
       en: Ruohan Wu
@@ -453,40 +530,55 @@ groups:
     gallery:
     - images/team/yuhang-sun-2.jpg
   - name:
-      zh: 周炜
-      en: Wei Zhou
+      zh: 朱英杰
+      en: Yingjie Zhu
     role:
-      zh: 科研助理
-      en: Research assistant
-    bio:
-      zh: 2021年9月至2022年6月在课题组担任科研助理。
-      en: Worked as a research assistant in the lab from September 2021 to June 2022.
-    image: images/team/wei-zhou.jpg
+      zh: 2021级硕士研究生，毕业去向：南方科技大学博士
+      en: Master’s student, 2021 cohort · doctoral studies at SUSTech
+    image: images/team/yingjie-zhu.jpg
   - name:
-      zh: 覃钰
-      en: Yu Qin
+      zh: 朱正泽
+      en: Zhengze Zhu
     role:
-      zh: 2019级本科生，毕业去向：卡内基梅隆大学硕士
-      en: Undergraduate, 2019 cohort · master’s studies at Carnegie Mellon University
+      zh: 2022级本科生
+      en: Undergraduate, 2022 cohort
+    image: images/team/zhengze-zhu.jpg
     bio:
-      zh: 就读于深港微电子学院。
-      en: Studied at the School of Microelectronics.
+      zh: 研究方向：脉冲神经网络加速器。
+      en: Research interests include spiking neural network accelerators.
   - name:
-      zh: 宋宇昊
-      en: Yuhao Song
+      zh: 姜沛宇
+      en: Peiyu Jiang
     role:
-      zh: 2019级本科生，毕业去向：意大利米兰理工大学硕士
-      en: Undergraduate, 2019 cohort · master’s studies at Politecnico di Milano
+      zh: 2022级本科生
+      en: Undergraduate, 2022 cohort
     bio:
       zh: 就读于深港微电子学院。
       en: Studied at the School of Microelectronics.
+    image: images/team/peiyu-jiang.jpg
   - name:
-      zh: 陈昕宇
-      en: Xinyu Chen
+      zh: 吕浩然
+      en: Haoran Lü
     role:
-      zh: 科研助理，现为KAIST（韩国高等科学技术研究院）硕士研究生
-      en: Research assistant · master’s studies at KAIST
-    image: images/team/xinyu-chen.jpg
+      zh: 2022级硕士研究生
+      en: Master’s student, 2022 cohort
+    bio:
+      zh: 研究方向：面向超导量子计算的超低温数字电路设计。
+      en: Studied cryogenic digital circuits for superconducting quantum computing.
+    email: 1663077656@qq.com
+    image: images/team/haoran-lu.jpg
+    gallery:
+    - images/team/haoran-lu-2.jpg
+  - name:
+      zh: 彭睿杰
+      en: Ruijie Peng
+    role:
+      zh: 2022级硕士研究生
+      en: Master’s student, 2022 cohort
+    bio:
+      zh: 研究方向：新型数字电路运算模块及数据路径设计。
+      en: Studied new arithmetic units and datapaths for digital circuits.
+    image: images/team/ruijie-peng.jpg
   - name:
       zh: 钱西慧
       en: Xihui Qian
@@ -510,29 +602,6 @@ groups:
     - images/team/zhengke-yang-4.jpg
     - images/team/zhengke-yang-5.jpg
   - name:
-      zh: 吕浩然
-      en: Haoran Lü
-    role:
-      zh: 2022级硕士研究生
-      en: Master’s student, 2022 cohort
-    bio:
-      zh: 研究方向：面向超导量子计算的超低温数字电路设计。
-      en: Studied cryogenic digital circuits for superconducting quantum computing.
-    email: 1663077656@qq.com
-    image: images/team/haoran-lu.jpg
-    gallery:
-    - images/team/haoran-lu-2.jpg
-  - name:
-      zh: 余浩枫
-      en: Haofeng Yu
-    role:
-      zh: 2019级本科生，毕业去向：香港科技大学硕士
-      en: Undergraduate, 2019 cohort · master’s studies at the Hong Kong University of Science and Technology
-    bio:
-      zh: 就读于深港微电子学院。
-      en: Studied at the School of Microelectronics.
-    image: images/team/haofeng-yu.jpg
-  - name:
       zh: 娄漠枭
       en: Moxiao Lou
     role:
@@ -543,29 +612,29 @@ groups:
       en: Studied SRAM-based compute-in-memory circuits.
     image: images/team/moxiao-lou.jpg
   - name:
-      zh: 彭睿杰
-      en: Ruijie Peng
+      zh: 董纬荣
+      en: Weirong Dong
     role:
-      zh: 2022级硕士研究生
-      en: Master’s student, 2022 cohort
+      zh: 科研助理
+      en: Research assistant
     bio:
-      zh: 研究方向：新型数字电路运算模块及数据路径设计。
-      en: Studied new arithmetic units and datapaths for digital circuits.
-    image: images/team/ruijie-peng.jpg
+      zh: 科研方向：AI算法与硬件协同优化设计。
+      en: Studied co-optimization of AI algorithms and hardware.
+    image: images/team/weirong-dong.jpg
   - name:
-      zh: 朱英杰
-      en: Yingjie Zhu
+      zh: 周炜
+      en: Wei Zhou
     role:
-      zh: 2021级硕士研究生，毕业去向：南方科技大学博士
-      en: Master’s student, 2021 cohort · doctoral studies at SUSTech
-    image: images/team/yingjie-zhu.jpg
-  - name:
-      zh: 丘秉正
-      en: Bingzheng Qiu
-    role:
-      zh: 2019级本科生，毕业去向：芬兰阿尔托大学硕士
-      en: Undergraduate, 2019 cohort · master’s studies at Aalto University, Finland
+      zh: 科研助理
+      en: Research assistant
     bio:
-      zh: 旧站资料记载的毕业去向为芬兰赫尔辛基的阿尔托大学。
-      en: The lab’s profile lists Aalto University in the Helsinki area as the destination after graduation.
-    image: images/team/bingzheng-qiu.jpg
+      zh: 2021年9月至2022年6月在课题组担任科研助理。
+      en: Worked as a research assistant in the lab from September 2021 to June 2022.
+    image: images/team/wei-zhou.jpg
+  - name:
+      zh: 陈昕宇
+      en: Xinyu Chen
+    role:
+      zh: 科研助理，现为KAIST（韩国高等科学技术研究院）硕士研究生
+      en: Research assistant · master’s studies at KAIST
+    image: images/team/xinyu-chen.jpg
