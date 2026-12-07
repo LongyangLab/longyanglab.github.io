@@ -1,5 +1,10 @@
 <div class="news-list">
   {% for story in dated_news %}
+    {% assign year = story.date | date: '%Y' %}
+    {% if year != previous_year %}
+      <h2 class="news-year" id="year-{{ year }}" data-toc-label="{{ year }}">{{ year }}</h2>
+      {% assign previous_year = year %}
+    {% endif %}
     {% if story.blocks.size == 0 %}
       <div class="news-item news-headline-only" id="story-{{ story.id }}"><time datetime="{{ story.date }}">{{ story.date }}</time><strong>{{ story.title[page.locale] | escape }}</strong></div>
       {% continue %}

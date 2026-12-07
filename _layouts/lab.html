@@ -70,6 +70,10 @@
       <a class="language" id="language" href="{{ page.switch_path }}" hreflang="{{ page.other_locale }}" lang="{{ page.other_locale }}">{{ page.switch_label }}</a>
     </div>
   </header>
+  <details id="page-toc" class="page-toc" hidden>
+    <summary>{{ t.contents }}</summary>
+    <nav aria-label="{{ t.contents }}"><ul></ul></nav>
+  </details>
   <main id="main">
     {% if direction %}
     <div class="field-page wrap">{% include lab-direction.html %}</div>
@@ -83,7 +87,7 @@
       {% endcase %}
     </div>
     {% else %}
-    <section class="hero" id="home">
+    <section class="hero" id="home" data-toc-label="{{ t.overview }}">
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <p class="affiliation">{{ t.university }} <span>/</span> {{ t.school }}</p>

@@ -1,5 +1,7 @@
 email: linly@sustech.edu.cn
 zh:
+  contents: 本页目录
+  overview: 概览
   corresponding_author: 通讯作者
   equal_author: 共同第一作者
   team: 团队成员
@@ -51,6 +53,8 @@ zh:
   skip: 跳至正文
   menu: 主导航
 en:
+  contents: On this page
+  overview: Overview
   corresponding_author: Corresponding author
   equal_author: Co-first author
   team: Team

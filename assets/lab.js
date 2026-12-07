@@ -1,6 +1,66 @@
 const languageLink = document.getElementById("language");
 const isHome = document.body.dataset.page === "home";
 
+function setupPageContents() {
+  const panel = document.getElementById("page-toc");
+  const targets = Array.from(document.querySelectorAll("main section[id], main [data-toc-label]"));
+  if (!panel || !targets.length) return;
+  const list = panel.querySelector("ul");
+  const wide = window.matchMedia("(min-width: 1200px)");
+  const links = targets.map(target => {
+    const link = document.createElement("a");
+    link.href = "#" + target.id;
+    link.textContent = target.dataset.tocLabel || target.querySelector("h2").textContent;
+    const item = document.createElement("li");
+    item.append(link);
+    list.append(item);
+    link.addEventListener("click", () => {
+      if (!wide.matches) {
+        panel.open = false;
+        target.tabIndex = -1;
+        target.focus({ preventScroll: true });
+      }
+    });
+    return link;
+  });
+
+  let active = -1;
+  function highlight() {
+    let index = 0;
+    const headerBottom = document.querySelector("header").getBoundingClientRect().bottom;
+    for (let i = 0; i < targets.length; i++) {
+      const offset = parseFloat(getComputedStyle(targets[i]).scrollMarginTop) || 0;
+      if (targets[i].getBoundingClientRect().top > Math.max(offset, headerBottom) + 3) break;
+      index = i;
+    }
+    if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+      const anchor = targets.findIndex(target => "#" + target.id === location.hash && target.getBoundingClientRect().top >= headerBottom - 1);
+      index = anchor >= 0 ? anchor : targets.length - 1;
+    }
+    if (active === index) return;
+    if (active >= 0) links[active].removeAttribute("aria-current");
+    links[index].setAttribute("aria-current", "location");
+    active = index;
+  }
+
+  panel.hidden = false;
+  panel.open = wide.matches;
+  wide.addEventListener("change", () => { panel.open = wide.matches; });
+  panel.addEventListener("keydown", event => {
+    if (event.key === "Escape" && panel.open) {
+      panel.open = false;
+      panel.querySelector("summary").focus();
+    }
+  });
+  window.addEventListener("scroll", highlight, { passive: true });
+  window.addEventListener("resize", highlight);
+  window.addEventListener("hashchange", highlight);
+  window.addEventListener("pageshow", highlight);
+  highlight();
+}
+
+setupPageContents();
+
 function startNewsCarousel(carousel) {
   const slides = Array.from(carousel.querySelectorAll(".news-slide"));
   const controls = carousel.querySelector(".slide-controls");
