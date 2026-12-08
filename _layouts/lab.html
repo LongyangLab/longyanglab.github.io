@@ -59,7 +59,7 @@
   {% if page.section %}{% assign local_root = "../" %}{% else %}{% assign local_root = "" %}{% endif %}
   <header>
     <div class="bar wrap">
-      <a class="wordmark" href="{{ local_root }}index.html#home" aria-label="{{ t.name }}"><img class="university-logo" src="{{ page.root }}assets/sustech-logo.png" alt="{{ t.university }}" width="260" height="70"><span class="lab-mark">/ VLSI</span></a>
+      <a class="wordmark" href="{{ local_root }}index.html#home" aria-label="{{ t.name }}"><i aria-hidden="true"></i> SUSTech <span>/ VLSI</span></a>
       <nav aria-label="{{ t.menu }}">
         <a href="{{ local_root }}index.html#research">{{ t.research }}</a>
         <a href="{{ local_root }}people/index.html"{% if page.section == "people" %} aria-current="page"{% endif %}>{{ t.team }}</a>
