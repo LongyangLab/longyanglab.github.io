@@ -196,6 +196,13 @@ main [data-toc-label] { scroll-margin-top: 100px; }
 .life-grid a { display: block; }
 .life-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: contain; background: #edf2eb; }
 .life-grid figcaption { padding: .65rem 0; font-size: 1rem; }
+.person { grid-template-columns: 240px minmax(0, 1fr); gap: clamp(1.5rem, 3vw, 2.5rem); }
+.directory-section .person { max-width: 100%; }
+.person > img { width: 240px; max-width: 100%; height: 285px; object-fit: cover; object-position: center 25%; border-radius: 24px; }
+@media (max-width: 650px) {
+ .person { grid-template-columns: 1fr; gap: 1.5rem; }
+ .person > img { width: 200px; max-width: 200px; height: 238px; border-radius: 22px; justify-self: center; }
+}
 @media (max-width: 1000px) {
  .bar { flex-wrap: wrap; justify-content: space-between; padding-block: .65rem; gap: .5rem; }
  .bar nav { order: 2; width: 100%; margin: 0; gap: .35rem 1rem; }
@@ -210,4 +217,20 @@ main [data-toc-label] { scroll-margin-top: 100px; }
  .member { gap: 1rem; }
  .bar nav { gap: .2rem .8rem; }
  .bar nav a { display: inline-flex; align-items: center; min-height: 36px; }
+}
+
+/* Readable navigation, biographies and aligned category counts. */
+body { font-size: 18px; line-height: 1.75; }
+.bar nav { font-size: 17px; }
+.affiliation { font-size: 18px; }
+.member-info > p, .member-info summary { font-size: 17px; }
+.member .body-copy, .person .pi-bio, .news-item article p { font-size: 18px; line-height: 1.8; }
+.journal, .works li p, .field-subtopics a, .news-item figcaption, .chip-figures figcaption { font-size: 17px; }
+.category-index a { align-items: center; line-height: 1.4; min-height: 44px; font-size: 17px; }
+.category-index small { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6em; height: 1.6em; padding-inline: .25em; border-radius: 1em; background: #e7eee6; font-size: 15px; line-height: 1; }
+@media (max-width: 650px) {
+ body { font-size: 17px; }
+ .bar nav { font-size: 16px; }
+ .member .body-copy, .person .pi-bio, .news-item article p { font-size: 17px; }
+ .category-index a { font-size: 16px; }
 }
