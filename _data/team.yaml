@@ -34,7 +34,7 @@ groups:
     role:
       zh: 2024级博士研究生
       en: PhD student, 2024 cohort
-    image: images/team/bo-mai.jpg
+    image: assets/portrait-bo-mai.webp
     gallery:
     - images/team/bo-mai-2.jpg
     bio:
@@ -49,7 +49,7 @@ groups:
     bio:
       zh: 研究方向：存储电路设计、存算一体电路设计。
       en: Studies memory circuit design and compute-in-memory circuits.
-    image: images/team/humiao-li.jpg
+    image: assets/portrait-humiao-li.webp
     gallery:
     - images/team/humiao-li-2.jpg
   - name:
@@ -73,7 +73,7 @@ groups:
     bio:
       zh: 研究方向：基于ROM的全片上LLM推理芯片设计。
       en: Designs ROM-based chips for fully on-chip large language model inference.
-    image: images/team/jinhui-liu.jpg
+    image: assets/portrait-jinhui-liu.webp
   - name:
       zh: 何俊杰
       en: Junjie He
@@ -91,7 +91,7 @@ groups:
   - name:
       zh: 张柳
       en: Liu Zhang
-    image: assets/liu-zhang.jpg
+    image: assets/portrait-liu-zhang.webp
     role:
       zh: 2024级硕士研究生
       en: Master’s student, 2024 cohort
@@ -123,7 +123,7 @@ groups:
     role:
       zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
-    image: images/team/jun-li.jpg
+    image: assets/portrait-jun-li.webp
     gallery:
     - images/team/jun-li-2.jpg
     bio:
@@ -135,7 +135,7 @@ groups:
     role:
       zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
-    image: images/team/haolong-li.jpg
+    image: assets/portrait-haolong-li.webp
     gallery:
     - images/team/haolong-li-2.jpg
     bio:
@@ -144,21 +144,21 @@ groups:
   - name:
       zh: 梁易达
       en: Yida Liang
-    image: assets/yida-liang.jpg
+    image: assets/portrait-yida-liang.webp
     role:
       zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
   - name:
       zh: 王均宜
       en: Junyi Wang
-    image: assets/junyi-wang.jpg
+    image: assets/portrait-junyi-wang.webp
     role:
       zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
   - name:
       zh: 张毓夫
       en: Yufu Zhang
-    image: assets/yufu-zhang.jpg
+    image: assets/portrait-yufu-zhang.webp
     role:
       zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
@@ -168,7 +168,7 @@ groups:
     role:
       zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
-    image: images/team/xun-zhang.jpg
+    image: assets/portrait-xun-zhang.webp
     gallery:
     - images/team/xun-zhang-2.jpg
     bio:
@@ -180,7 +180,7 @@ groups:
     role:
       zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
-    image: images/team/wensen-huang.jpg
+    image: assets/portrait-wensen-huang.webp
     gallery:
     - images/team/wensen-huang-2.jpg
     bio:
@@ -195,7 +195,7 @@ groups:
     bio:
       zh: 研究方向：NPU硬件。
       en: Studies hardware for neural processing units.
-    image: images/team/yuhao-wang.jpg
+    image: assets/portrait-yuhao-wang.webp
     gallery:
     - images/team/yuhao-wang-2.jpg
   - name:
@@ -204,7 +204,7 @@ groups:
     role:
       zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
-    image: images/team/zhijian-chen.jpg
+    image: assets/portrait-zhijian-chen.webp
     gallery:
     - images/team/zhijian-chen-2.jpg
     bio:
@@ -216,7 +216,7 @@ groups:
     role:
       zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
-    image: images/team/ke-yuan.jpg
+    image: assets/portrait-ke-yuan.webp
     gallery:
     - images/team/ke-yuan-2.jpg
     bio:
@@ -228,7 +228,7 @@ groups:
     role:
       zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
-    image: images/team/shaoyang-lin.jpg
+    image: assets/portrait-shaoyang-lin.webp
     gallery:
     - images/team/shaoyang-lin-2.jpg
     bio:
@@ -240,7 +240,7 @@ groups:
     role:
       zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
-    image: images/team/ruijian-liang.jpg
+    image: assets/portrait-ruijian-liang.webp
     gallery:
     - images/team/ruijian-liang-2.jpg
     bio:
@@ -256,7 +256,7 @@ groups:
     role:
       zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
-    image: images/team/guotai-zhu.jpg
+    image: assets/portrait-guotai-zhu.webp
     gallery:
     - images/team/guotai-zhu-2.jpg
     bio:
@@ -268,7 +268,7 @@ groups:
     role:
       zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
-    image: images/team/xiaolong-liang.jpg
+    image: assets/portrait-xiaolong-liang.webp
     gallery:
     - images/team/xiaolong-liang-2.jpg
     bio:
@@ -280,7 +280,7 @@ groups:
     role:
       zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
-    image: images/team/zhongxuan-zou.jpg
+    image: assets/portrait-zhongxuan-zou.webp
     gallery:
     - images/team/zhongxuan-zou-2.jpg
     bio:
@@ -295,7 +295,7 @@ groups:
     bio:
       zh: 研究方向：全模拟域存算系统设计。
       en: Studies fully analog compute-in-memory systems.
-    image: images/team/xiao-liu.jpg
+    image: assets/portrait-xiao-liu.webp
     gallery:
     - images/team/xiao-liu-2.jpg
   - name:
@@ -304,7 +304,7 @@ groups:
     role:
       zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
-    image: images/team/jiazheng-nie.jpg
+    image: assets/portrait-jiazheng-nie.webp
     gallery:
     - images/team/jiazheng-nie-2.jpg
     bio:
@@ -326,7 +326,7 @@ groups:
     role:
       zh: 2023级本科生
       en: Undergraduate, 2023 cohort
-    image: images/team/siyu-zhou.jpg
+    image: assets/portrait-siyu-zhou.webp
     gallery:
     - images/team/siyu-zhou-2.jpg
     bio:
@@ -338,7 +338,7 @@ groups:
     role:
       zh: 2023级本科生
       en: Undergraduate, 2023 cohort
-    image: images/team/renjie-ding.jpg
+    image: assets/portrait-renjie-ding.webp
     gallery:
     - images/team/renjie-ding-2.jpg
     bio:
@@ -350,7 +350,7 @@ groups:
     role:
       zh: 2023级本科生
       en: Undergraduate, 2023 cohort
-    image: images/team/jing-wei.jpg
+    image: assets/portrait-jing-wei.webp
     gallery:
     - images/team/jing-wei-2.jpg
     bio:
@@ -362,7 +362,7 @@ groups:
     role:
       zh: 2023级本科生
       en: Undergraduate, 2023 cohort
-    image: images/team/shiheng-li.jpg
+    image: assets/portrait-shiheng-li.webp
     gallery:
     - images/team/shiheng-li-2.jpg
     bio:
@@ -374,7 +374,7 @@ groups:
     role:
       zh: 2023级本科生
       en: Undergraduate, 2023 cohort
-    image: images/team/haotian-shen.jpg
+    image: assets/portrait-haotian-shen.webp
     gallery:
     - images/team/haotian-shen-2.jpg
     bio:
@@ -386,7 +386,7 @@ groups:
     role:
       zh: 2025级本科生
       en: Undergraduate, 2025 cohort
-    image: images/team/zixi-lin.jpg
+    image: assets/portrait-zixi-lin.webp
     gallery:
     - images/team/zixi-lin-2.jpg
   - name:
@@ -395,7 +395,7 @@ groups:
     role:
       zh: 2025级本科生
       en: Undergraduate, 2025 cohort
-    image: images/team/tianyou-liu.jpg
+    image: assets/portrait-tianyou-liu.webp
     gallery:
     - images/team/tianyou-liu-2.jpg
     bio:
@@ -407,7 +407,7 @@ groups:
     role:
       zh: 2025级本科生
       en: Undergraduate, 2025 cohort
-    image: images/team/qinjun-cui.jpg
+    image: assets/portrait-qinjun-cui.webp
     gallery:
     - images/team/qinjun-cui-2.jpg
   - name:
@@ -416,7 +416,7 @@ groups:
     role:
       zh: 2025级本科生
       en: Undergraduate, 2025 cohort
-    image: images/team/zhou-zan.jpg
+    image: assets/portrait-zhou-zan.webp
     gallery:
     - images/team/zhou-zan-2.jpg
     bio:
@@ -428,7 +428,7 @@ groups:
     role:
       zh: 2025级本科生
       en: Undergraduate, 2025 cohort
-    image: images/team/jiahao-qiu.jpg
+    image: assets/portrait-jiahao-qiu.webp
     gallery:
     - images/team/jiahao-qiu-2.jpg
     bio:
@@ -440,7 +440,7 @@ groups:
     role:
       zh: 2025级本科生
       en: Undergraduate, 2025 cohort
-    image: images/team/jingke-lu.jpg
+    image: assets/portrait-jingke-lu.webp
     gallery:
     - images/team/jingke-lu-2.jpg
     bio:
@@ -544,7 +544,7 @@ groups:
     role:
       zh: 2022级本科生；毕业去向：香港科技大学（广州）
       en: 'Undergraduate, 2022 cohort; Next destination: The Hong Kong University of Science and Technology (Guangzhou)'
-    image: images/team/zhengze-zhu.jpg
+    image: assets/portrait-zhengze-zhu.webp
     bio:
       zh: 研究方向：脉冲神经网络加速器。
       en: Research interests include spiking neural network accelerators.
