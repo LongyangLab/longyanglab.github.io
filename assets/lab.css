@@ -236,3 +236,10 @@ body { font-size: 18px; line-height: 1.75; }
 }
 
 #people .section { grid-template-columns: 1fr; gap: 1.6rem; }
+
+/* Balanced long-form copy and soft photographic edges. */
+.person .pi-bio, .member .body-copy, .news-item article p, .field-intro p { text-align: justify; text-justify: inter-ideograph; }
+:lang(en) .pi-bio, :lang(en) .body-copy, :lang(en) .news-item article p { hyphens: auto; }
+.member > img { border-radius: 16px; }
+.gallery-photo, .life-grid img, .news-slide img { border-radius: 16px; }
+.life-grid a { border-radius: 16px; overflow: hidden; }
