@@ -91,6 +91,7 @@ groups:
   - name:
       zh: 张柳
       en: Liu Zhang
+    image: assets/liu-zhang.jpg
     role:
       zh: 2024级硕士生
       en: Master’s student, 2024 cohort
@@ -145,18 +146,21 @@ groups:
   - name:
       zh: 梁易达
       en: Yida Liang
+    image: assets/yida-liang.jpg
     role:
       zh: 2025级硕士生
       en: Master’s student, 2025 cohort
   - name:
       zh: 王均宜
       en: Junyi Wang
+    image: assets/junyi-wang.jpg
     role:
       zh: 2025级硕士生
       en: Master’s student, 2025 cohort
   - name:
       zh: 张毓夫
       en: Yufu Zhang
+    image: assets/yufu-zhang.jpg
     role:
       zh: 2025级硕士生
       en: Master’s student, 2025 cohort
@@ -243,10 +247,10 @@ groups:
     - images/team/ruijian-liang-2.jpg
     bio:
       zh: '主要研究高能效AI计算与具身智能，重点关注存算一体加速器的架构设计与编译优化，通过算子映射、数据复用和调度，在有限的片上存储与带宽下减少片外访存、提高推理能效。
-    
+
         同时研究VLA模型的混合精度量化，关注低比特计算对动作预测精度和端侧推理效率的影响。在具身智能方向，利用大规模并行仿真开展强化学习与视觉策略蒸馏，结合真机标定研究Sim2Real，并参与仿真任务批量生成及用户遥操作轨迹的校验与清洗。'
       en: 'Studies energy-efficient AI computing and embodied intelligence, focusing on compute-in-memory accelerator architectures and compiler optimization. His work uses operator mapping, data reuse and scheduling to reduce off-chip memory accesses and improve inference efficiency under limited on-chip storage and bandwidth.
-    
+
         He also studies mixed-precision quantization for VLA models and the effects of low-bit computation on action prediction accuracy and edge inference efficiency. In embodied intelligence, he uses massively parallel simulation for reinforcement learning and visual policy distillation, studies Sim2Real with real-robot calibration, and contributes to batch generation of simulation tasks and validation and cleaning of teleoperation trajectories.'
   - name:
       zh: 朱国泰
