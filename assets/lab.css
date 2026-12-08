@@ -178,3 +178,36 @@ main [data-toc-label] { scroll-margin-top: 100px; }
   main [data-toc-label] { scroll-margin-top: 125px; }
 }
 @media print { .page-toc { display: none; } }
+
+/* University identity and responsive team directory. */
+.wordmark { gap: .7rem; flex-shrink: 0; }
+.university-logo { display: block; width: 260px; height: auto; max-width: 100%; }
+.lab-mark { font-size: .95rem; }
+.bar { gap: 1.2rem; }
+.bar nav { gap: 1rem; }
+.roster { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+.member { gap: 1.25rem; }
+.member > img { width: 120px; flex: 0 0 120px; height: 150px; }
+.member-info { flex: 1; }
+.member h3 { font-size: 1.25rem; }
+.member-info summary { min-height: 44px; padding-block: .4rem; }
+.life-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.5rem; }
+.life-grid figure { margin: 0; min-width: 0; }
+.life-grid a { display: block; }
+.life-grid img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: contain; background: #edf2eb; }
+.life-grid figcaption { padding: .65rem 0; font-size: 1rem; }
+@media (max-width: 1000px) {
+ .bar { flex-wrap: wrap; justify-content: space-between; padding-block: .65rem; gap: .5rem; }
+ .bar nav { order: 2; width: 100%; margin: 0; gap: .35rem 1rem; }
+ section[id], .archive :is(section,li,details)[id] { scroll-margin-top: 150px; }
+}
+@media (max-width: 650px) {
+ .university-logo { width: 205px; }
+ .wordmark { gap: .4rem; }
+ .lab-mark { display: none; }
+ .roster, .life-grid { grid-template-columns: 1fr; }
+ .member > img { width: 104px; flex-basis: 104px; height: 130px; }
+ .member { gap: 1rem; }
+ .bar nav { gap: .2rem .8rem; }
+ .bar nav a { display: inline-flex; align-items: center; min-height: 36px; }
+}
