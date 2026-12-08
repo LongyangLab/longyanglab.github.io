@@ -234,3 +234,5 @@ body { font-size: 18px; line-height: 1.75; }
  .member .body-copy, .person .pi-bio, .news-item article p { font-size: 17px; }
  .category-index a { font-size: 16px; }
 }
+
+#people .section { grid-template-columns: 1fr; gap: 1.6rem; }
