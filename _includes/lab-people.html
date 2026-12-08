@@ -13,7 +13,17 @@
       {% for member in group.members %}
         <li id="member-{{ group_number }}-{{ forloop.index }}" class="member">
           {% if member.image %}<img loading="lazy" src="{{ page.root }}{{ member.image | escape }}" alt="{{ member.name[page.locale] | escape }}">{% endif %}
-          <div class="member-info"><h3>{{ member.name[page.locale] | escape }}</h3><p>{{ member.role[page.locale] | escape }}</p>
+          {% assign member_role = member.role[page.locale] %}
+          {% assign destination_separator = '; Next destination: ' %}
+          {% assign destination_label = 'Next destination: ' %}
+          {% if page.locale == 'zh' %}
+            {% assign destination_separator = '；毕业去向：' %}
+            {% assign destination_label = '毕业去向：' %}
+          {% elsif member_role contains ' · ' %}
+            {% assign destination_separator = ' · ' %}
+          {% endif %}
+          {% assign role_parts = member_role | split: destination_separator %}
+          <div class="member-info"><h3>{{ member.name[page.locale] | escape }}</h3><p class="member-role"><span>{{ role_parts.first | escape }}</span>{% if role_parts.size > 1 %}<span class="member-destination">{{ destination_label }}{{ role_parts.last | escape }}</span>{% endif %}</p>
             {% if member.bio or member.gallery or member.email or member.phone %}
               <details><summary>{{ t.bio_link }}</summary>
                 {% if member.bio %}<p class="body-copy">{{ member.bio[page.locale] | escape | newline_to_br }}</p>{% endif %}
