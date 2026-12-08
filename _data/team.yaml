@@ -56,7 +56,7 @@ groups:
       zh: 王绪业
       en: Xuye Wang
     role:
-      zh: 2025级博士生
+      zh: 2025级博士研究生
       en: PhD student, 2025 cohort
     bio:
       zh: 研究方向：低功耗DC-DC转换器设计及能量收集。
@@ -68,7 +68,7 @@ groups:
       zh: 刘金辉
       en: Jinhui Liu
     role:
-      zh: 2026级博士生
+      zh: 2026级博士研究生
       en: PhD student, 2026 cohort
     bio:
       zh: 研究方向：基于ROM的全片上LLM推理芯片设计。
@@ -78,7 +78,7 @@ groups:
       zh: 何俊杰
       en: Junjie He
     role:
-      zh: 2026级博士生
+      zh: 2026级博士研究生
       en: PhD student, 2026 cohort
     bio:
       zh: 本科毕业于四川大学，研究方向为AI算法与硬件协同优化。
@@ -93,7 +93,7 @@ groups:
       en: Liu Zhang
     image: assets/liu-zhang.jpg
     role:
-      zh: 2024级硕士生
+      zh: 2024级硕士研究生
       en: Master’s student, 2024 cohort
   - name:
       zh: 陈宇龙
@@ -103,8 +103,7 @@ groups:
       en: Master’s student, 2024 cohort
     bio:
       zh: 本科毕业于广东工业大学，研究方向为面向超导量子计算的超低温（4 K）数字集成电路设计。
-      en: Earned a bachelor’s degree at Guangdong University of Technology. Studies digital ICs that operate at 4 K for superconducting
-        quantum computing.
+      en: Earned a bachelor’s degree at Guangdong University of Technology. Studies digital ICs that operate at 4 K for superconducting quantum computing.
     image: images/team/yulong-chen.jpg
     gallery:
     - images/team/yulong-chen-2.jpg
@@ -116,14 +115,13 @@ groups:
       en: Master’s student, 2024 cohort
     bio:
       zh: 本科毕业于北京交通大学，研究面向四层单元非易失性存储器的伊辛机低密度奇偶校验译码器。
-      en: Earned a bachelor’s degree at Beijing Jiaotong University. Studies Ising machine-based LDPC decoders for quad-level
-        cell nonvolatile memories.
+      en: Earned a bachelor’s degree at Beijing Jiaotong University. Studies Ising machine-based LDPC decoders for quad-level cell nonvolatile memories.
     image: images/team/yanling-jiang.jpg
   - name:
       zh: 李俊
       en: Jun Li
     role:
-      zh: 2025级硕士生
+      zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
     image: images/team/jun-li.jpg
     gallery:
@@ -135,7 +133,7 @@ groups:
       zh: 李昊龙
       en: Haolong Li
     role:
-      zh: 2025级硕士生
+      zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
     image: images/team/haolong-li.jpg
     gallery:
@@ -148,27 +146,27 @@ groups:
       en: Yida Liang
     image: assets/yida-liang.jpg
     role:
-      zh: 2025级硕士生
+      zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
   - name:
       zh: 王均宜
       en: Junyi Wang
     image: assets/junyi-wang.jpg
     role:
-      zh: 2025级硕士生
+      zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
   - name:
       zh: 张毓夫
       en: Yufu Zhang
     image: assets/yufu-zhang.jpg
     role:
-      zh: 2025级硕士生
+      zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
   - name:
       zh: 张洵
       en: Xun Zhang
     role:
-      zh: 2025级硕士生
+      zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
     image: images/team/xun-zhang.jpg
     gallery:
@@ -180,7 +178,7 @@ groups:
       zh: 黄文森
       en: Wensen Huang
     role:
-      zh: 2025级硕士生
+      zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
     image: images/team/wensen-huang.jpg
     gallery:
@@ -192,7 +190,7 @@ groups:
       zh: 王宇昊
       en: Yuhao Wang
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     bio:
       zh: 研究方向：NPU硬件。
@@ -204,7 +202,7 @@ groups:
       zh: 陈志健
       en: Zhijian Chen
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     image: images/team/zhijian-chen.jpg
     gallery:
@@ -216,7 +214,7 @@ groups:
       zh: 袁珂
       en: Ke Yuan
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     image: images/team/ke-yuan.jpg
     gallery:
@@ -228,7 +226,7 @@ groups:
       zh: 林绍阳
       en: Shaoyang Lin
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     image: images/team/shaoyang-lin.jpg
     gallery:
@@ -240,7 +238,7 @@ groups:
       zh: 梁瑞健
       en: Ruijian Liang
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     image: images/team/ruijian-liang.jpg
     gallery:
@@ -256,7 +254,7 @@ groups:
       zh: 朱国泰
       en: Guotai Zhu
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     image: images/team/guotai-zhu.jpg
     gallery:
@@ -268,7 +266,7 @@ groups:
       zh: 梁小龙
       en: Xiaolong Liang
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     image: images/team/xiaolong-liang.jpg
     gallery:
@@ -280,7 +278,7 @@ groups:
       zh: 邹仲煊
       en: Zhongxuan Zou
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     image: images/team/zhongxuan-zou.jpg
     gallery:
@@ -292,7 +290,7 @@ groups:
       zh: 刘骁
       en: Xiao Liu
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     bio:
       zh: 研究方向：全模拟域存算系统设计。
@@ -304,7 +302,7 @@ groups:
       zh: 聂家政
       en: Jiazheng Nie
     role:
-      zh: 2026级硕士生
+      zh: 2026级硕士研究生
       en: Master’s student, 2026 cohort
     image: images/team/jiazheng-nie.jpg
     gallery:
@@ -344,8 +342,8 @@ groups:
     gallery:
     - images/team/renjie-ding-2.jpg
     bio:
-      zh: 目前本科四年级，拟攻读博士。研究方向：存内计算。兴趣爱好：徒步。
-      en: A final-year undergraduate who plans to pursue a PhD. Research interests include in-memory computing. Enjoys hiking.
+      zh: 目前本科四年级，拟赴中国科学院微电子研究所攻读博士。研究方向：存内计算。兴趣爱好：徒步。
+      en: A final-year undergraduate who plans to pursue a PhD at the Institute of Microelectronics, Chinese Academy of Sciences. Research interests include in-memory computing. Enjoys hiking.
   - name:
       zh: 魏璟
       en: Jing Wei
@@ -467,7 +465,7 @@ groups:
       zh: 覃钰
       en: Yu Qin
     role:
-      zh: 2019级本科生，毕业去向：卡内基梅隆大学硕士
+      zh: 2019级本科生；毕业去向：卡内基梅隆大学（硕士研究生）
       en: Undergraduate, 2019 cohort · master’s studies at Carnegie Mellon University
     bio:
       zh: 就读于深港微电子学院。
@@ -476,7 +474,7 @@ groups:
       zh: 宋宇昊
       en: Yuhao Song
     role:
-      zh: 2019级本科生，毕业去向：意大利米兰理工大学硕士
+      zh: 2019级本科生；毕业去向：意大利米兰理工大学（硕士研究生）
       en: Undergraduate, 2019 cohort · master’s studies at Politecnico di Milano
     bio:
       zh: 就读于深港微电子学院。
@@ -485,7 +483,7 @@ groups:
       zh: 余浩枫
       en: Haofeng Yu
     role:
-      zh: 2019级本科生，毕业去向：香港科技大学硕士
+      zh: 2019级本科生；毕业去向：香港科技大学（硕士研究生）
       en: Undergraduate, 2019 cohort · master’s studies at the Hong Kong University of Science and Technology
     bio:
       zh: 就读于深港微电子学院。
@@ -495,7 +493,7 @@ groups:
       zh: 丘秉正
       en: Bingzheng Qiu
     role:
-      zh: 2019级本科生，毕业去向：芬兰阿尔托大学硕士
+      zh: 2019级本科生；毕业去向：芬兰阿尔托大学（硕士研究生）
       en: Undergraduate, 2019 cohort · master’s studies at Aalto University, Finland
     bio:
       zh: 旧站资料记载的毕业去向为芬兰赫尔辛基的阿尔托大学。
@@ -505,7 +503,7 @@ groups:
       zh: 吴若晗
       en: Ruohan Wu
     role:
-      zh: 2020级本科生，毕业去向：南方科技大学硕士
+      zh: 2020级本科生；毕业去向：南方科技大学（硕士研究生）
       en: Undergraduate, 2020 cohort · master’s studies at SUSTech
     bio:
       zh: 研究方向：DC-DC转换器设计。
@@ -515,7 +513,7 @@ groups:
       zh: 郑志钰
       en: Zhiyu Zheng
     role:
-      zh: 2020级本科生，毕业去向：美国南加州大学硕士
+      zh: 2020级本科生；毕业去向：美国南加州大学（硕士研究生）
       en: Undergraduate, 2020 cohort · master’s studies at the University of Southern California
     bio:
       zh: 科研方向：AI加速器设计。
@@ -525,7 +523,7 @@ groups:
       zh: 孙宇航
       en: Yuhang Sun
     role:
-      zh: 2020级本科生，毕业去向：荷兰代尔夫特理工大学硕士
+      zh: 2020级本科生；毕业去向：荷兰代尔夫特理工大学（硕士研究生）
       en: Undergraduate, 2020 cohort · master’s studies at Delft University of Technology
     bio:
       zh: 研究方向：DC-DC转换器设计。
@@ -537,15 +535,15 @@ groups:
       zh: 朱英杰
       en: Yingjie Zhu
     role:
-      zh: 2021级硕士研究生，毕业去向：南方科技大学博士
+      zh: 2021级硕士研究生；毕业去向：南方科技大学（博士研究生）
       en: Master’s student, 2021 cohort · doctoral studies at SUSTech
     image: images/team/yingjie-zhu.jpg
   - name:
       zh: 朱正泽
       en: Zhengze Zhu
     role:
-      zh: 2022级本科生
-      en: Undergraduate, 2022 cohort
+      zh: 2022级本科生；毕业去向：香港科技大学（广州）
+      en: 'Undergraduate, 2022 cohort; Next destination: The Hong Kong University of Science and Technology (Guangzhou)'
     image: images/team/zhengze-zhu.jpg
     bio:
       zh: 研究方向：脉冲神经网络加速器。
@@ -554,8 +552,8 @@ groups:
       zh: 姜沛宇
       en: Peiyu Jiang
     role:
-      zh: 2022级本科生
-      en: Undergraduate, 2022 cohort
+      zh: 2022级本科生；毕业去向：中国科学院微电子研究所
+      en: 'Undergraduate, 2022 cohort; Next destination: Institute of Microelectronics, Chinese Academy of Sciences'
     bio:
       zh: 就读于深港微电子学院。
       en: Studied at the School of Microelectronics.
@@ -564,8 +562,8 @@ groups:
       zh: 吕浩然
       en: Haoran Lü
     role:
-      zh: 2022级硕士研究生
-      en: Master’s student, 2022 cohort
+      zh: 2022级硕士研究生；毕业去向：京都大学（博士研究生）
+      en: 'Master’s student, 2022 cohort; Next destination: Kyoto University (PhD studies)'
     bio:
       zh: 研究方向：面向超导量子计算的超低温数字电路设计。
       en: Studied cryogenic digital circuits for superconducting quantum computing.
@@ -577,8 +575,8 @@ groups:
       zh: 彭睿杰
       en: Ruijie Peng
     role:
-      zh: 2022级硕士研究生
-      en: Master’s student, 2022 cohort
+      zh: 2022级硕士研究生；毕业去向：NVIDIA
+      en: 'Master’s student, 2022 cohort; Next destination: NVIDIA'
     bio:
       zh: 研究方向：新型数字电路运算模块及数据路径设计。
       en: Studied new arithmetic units and datapaths for digital circuits.
@@ -587,15 +585,15 @@ groups:
       zh: 钱西慧
       en: Xihui Qian
     role:
-      zh: 2023级硕士研究生
-      en: Master’s student, 2023 cohort
+      zh: 2023级硕士研究生；毕业去向：美团
+      en: 'Master’s student, 2023 cohort; Next destination: Meituan'
     image: images/team/xihui-qian.jpg
   - name:
       zh: 杨郑轲
       en: Zhengke Yang
     role:
-      zh: 2023级硕士研究生
-      en: Master’s student, 2023 cohort
+      zh: 2023级硕士研究生；毕业去向：京都大学（博士研究生）
+      en: 'Master’s student, 2023 cohort; Next destination: Kyoto University (PhD studies)'
     bio:
       zh: 研究方向：人工智能芯片设计。
       en: Studied AI chip design.
@@ -609,8 +607,8 @@ groups:
       zh: 娄漠枭
       en: Moxiao Lou
     role:
-      zh: 2023级硕士研究生
-      en: Master’s student, 2023 cohort
+      zh: 2023级硕士研究生；毕业去向：字节跳动
+      en: 'Master’s student, 2023 cohort; Next destination: ByteDance'
     bio:
       zh: 研究方向：SRAM存算电路设计。
       en: Studied SRAM-based compute-in-memory circuits.
@@ -619,8 +617,8 @@ groups:
       zh: 董纬荣
       en: Weirong Dong
     role:
-      zh: 科研助理
-      en: Research assistant
+      zh: 科研助理；毕业去向：京都大学（博士研究生）
+      en: 'Research assistant; Next destination: Kyoto University (PhD studies)'
     bio:
       zh: 科研方向：AI算法与硬件协同优化设计。
       en: Studied co-optimization of AI algorithms and hardware.

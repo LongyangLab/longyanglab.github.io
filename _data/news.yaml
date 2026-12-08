@@ -2,8 +2,8 @@
   date: '2026-10-21'
   source: https://mp.weixin.qq.com/s/IoQ0vRt639HUcprr-JZxQw
   title:
-    zh: 林龙扬老师在隼瞻科技 Axon Platform 发布会上介绍全栈存算一体技术
-    en: Longyang Lin presents full-stack computing-in-memory at WingSemi’s Axon Platform launch
+    zh: 学术交流｜林龙扬老师在隼瞻科技 Axon Platform 发布会上介绍全栈存算一体技术
+    en: Academic exchange | Longyang Lin presents full-stack computing-in-memory at WingSemi’s Axon Platform launch
   blocks:
   - text:
       zh: 10月20日，隼瞻科技在深圳发布面向 AI 应用的全定制算力平台 Axon Platform。南方科技大学深港微电子学院助理教授、隼瞻科技 AI 研究科学家林龙扬老师在发布会上作《Axon 的“算力引擎”：全栈存算一体技术》报告。
@@ -43,8 +43,8 @@
   date: '2026-10-15'
   source: https://mp.weixin.qq.com/s/q6pKlK67tYeo_aGSoN959Q
   title:
-    zh: 南科大微电子–隼瞻科技联合研究中心揭牌，林龙扬老师受聘为 AI 研究科学家
-    en: SUSTech and WingSemi open joint research center and WingSemi appoints Longyang Lin as AI research scientist
+    zh: 产学合作｜南科大微电子–隼瞻科技联合研究中心揭牌，林龙扬老师受聘为 AI 研究科学家
+    en: Industry collaboration | SUSTech and WingSemi open joint research center and WingSemi appoints Longyang Lin as AI research scientist
   blocks:
   - text:
       zh: 10月14日，南方科技大学深港微电子学院与隼瞻科技签署战略合作协议，并为南科大微电子–隼瞻科技联合研究中心揭牌。签约仪式上，隼瞻科技聘任学院助理教授、博士生导师林龙扬老师为 AI 研究科学家。
@@ -83,8 +83,8 @@
   date: '2026-08-20'
   source: https://newshub.sustech.edu.cn/html/202608/47813.html
   title:
-    zh: 林龙扬老师获第九届中国研究生创“芯”大赛优秀指导教师称号
-    en: Longyang Lin receives Outstanding Advisor Award at China’s ninth graduate chip design competition
+    zh: 荣誉奖励｜林龙扬老师获第九届中国研究生创“芯”大赛优秀指导教师称号
+    en: Honors and awards | Longyang Lin receives Outstanding Advisor Award at China’s ninth graduate chip design competition
   blocks:
   - text:
       zh: 在南方科技大学举办的“华为杯”第九届中国研究生创“芯”大赛全国总决赛上，林龙扬老师获评优秀指导教师。南科大化梦媛老师也获此项荣誉。8月16日，大赛在南科大举行颁奖仪式。
@@ -109,9 +109,8 @@
   date: '2026-07-06'
   source: https://mp.weixin.qq.com/s/0D8toLGg0SdTOVJbRQQQyQ
   title:
-    zh: 林龙扬老师团队在 VLSI Symposium 2026 发表低温量子纠错芯片和具身智能芯片成果
-    en: Lin group presents cryogenic quantum error correction and edge robot control chips at VLSI Symposium
-      2026
+    zh: 科研成果｜课题组在 VLSI Symposium 2026 发表低温量子纠错芯片和具身智能芯片成果
+    en: Research | Our group presents cryogenic quantum error correction and edge robot control chips at VLSI Symposium 2026
   blocks:
   - text:
       zh: 6月14日至18日，2026 IEEE/JSAP Symposium on VLSI Technology and Circuits 在美国檀香山举行。南方科技大学深港微电子学院林龙扬老师团队的两篇论文分别面向4
@@ -123,7 +122,7 @@
       zh: 低温全 MWPM 表面码解码芯片
       en: A cryogenic full-MWPM surface code decoder
   - text:
-      zh: 南科大与日本高知工科大学合作完成的表面码解码芯片论文入选大会 Highlight。访问学生吕浩然（南科大2025届硕士毕业生）与硕士生陈宇龙为共同第一作者。将解码器移至4 K，可缩短量子比特读出与室温处理器之间的数据传输路径。团队选择了精度较高的最小权完美匹配（MWPM）算法，解决其实时实现中的权重存储和搜索开销。
+      zh: 南科大与日本高知工科大学合作完成的表面码解码芯片论文入选大会 Highlight。访问学生吕浩然（南科大2025届硕士毕业生）与硕士研究生陈宇龙为共同第一作者。将解码器移至4 K，可缩短量子比特读出与室温处理器之间的数据传输路径。团队选择了精度较高的最小权完美匹配（MWPM）算法，解决其实时实现中的权重存储和搜索开销。
       en: The symposium selected the decoder paper, a collaboration with Kochi University of Technology in
         Japan, as a Highlight. Visiting student Haoran Lyu, a 2025 SUSTech master’s graduate, and master’s
         student Yulong Chen were co-first authors. Decoding at 4 K reduces the distance between qubit readout
@@ -155,7 +154,7 @@
       zh: 面向机器人控制的可扩展视觉–语言–动作边缘处理器
       en: A scalable vision-language-action edge processor for robot control
   - text:
-      zh: 第二项工作由南科大与北京犀灵视觉、合肥睿科微电子合作完成，博士生王瑾和硕士生杨郑轲为共同第一作者。视觉–语言–动作（VLA）模型需要从图像和语言指令连续生成机器人控制动作。相邻动作步骤之间的大量视觉信息保持静止，重复计算会拖慢视觉语言模型，动作生成模型则受限于片外存储访问。
+      zh: 第二项工作由南科大与北京犀灵视觉、合肥睿科微电子合作完成，博士研究生王瑾和硕士研究生杨郑轲为共同第一作者。视觉–语言–动作（VLA）模型需要从图像和语言指令连续生成机器人控制动作。相邻动作步骤之间的大量视觉信息保持静止，重复计算会拖慢视觉语言模型，动作生成模型则受限于片外存储访问。
       en: The second paper was a collaboration with Beijing Xiling Vision and Hefei Ruike Microelectronics.
         Doctoral student Jin Wang and master’s student Zhengke Yang were co-first authors. A vision-language-action
         (VLA) model must continuously translate images and language instructions into robot actions. Processing
@@ -203,8 +202,8 @@
   date: '2026-03-22'
   source: https://mp.weixin.qq.com/s/N8Wt3sHan-XtIeShh42z7Q
   title:
-    zh: 林龙扬老师课题组在 ISSCC 2026 发表全模拟智能视觉芯片和抗辐射自修复图像传感器成果
-    en: Lin group presents an all-analog vision SoC and a radiation-hardened self-healing imager at ISSCC 2026
+    zh: 科研成果｜课题组在 ISSCC 2026 发表全模拟智能视觉芯片和抗辐射自修复图像传感器成果
+    en: Research | Our group presents an all-analog vision SoC and a radiation-hardened self-healing imager at ISSCC 2026
   blocks:
   - text:
       zh: 在旧金山举行的国际固态电路大会（ISSCC 2026）上，南方科技大学深港微电子学院林龙扬老师课题组发表两篇智能视觉芯片论文，分别研究边缘视觉推理中的信号转换能耗和太空成像中的辐射损伤与传输带宽。林龙扬老师为两篇论文的通讯作者，南科大深港微电子学院为第一通讯单位。
@@ -298,9 +297,8 @@
   date: '2026-01-23'
   source: https://mp.weixin.qq.com/s/OM95paVNTOmO4uIgfx1wMg
   title:
-    zh: 林龙扬老师团队的全数字式非易失存算一体 AI 芯片入选南科大 2025 年度十大科技进展
-    en: The lab’s all-digital nonvolatile computing-in-memory AI chip named among SUSTech’s top ten advances
-      of 2025
+    zh: 荣誉奖励｜课题组的全数字式非易失存算一体 AI 芯片入选南科大 2025 年度十大科技进展
+    en: Honors and awards | Our group’s all-digital nonvolatile computing-in-memory AI chip named among SUSTech’s top ten advances of 2025
   blocks:
   - text:
       zh: 南方科技大学公布2025年度十大科技进展。由工学院推荐、深港微电子学院林龙扬老师团队完成的“突破‘存储墙’瓶颈：高能效全数字式非易失存算一体AI芯片”入选。学校通过院系推荐、专家评审、师生网络投票和评审工作办公室审议，选出十项年度成果。
@@ -332,13 +330,12 @@
   date: '2025-10-18'
   source: https://mp.weixin.qq.com/s/XUW8EKAg_wvF5H187rNlAw
   title:
-    zh: 林龙扬老师课题组在 Nature Electronics 发表全并行非易失数字存算一体芯片
-    en: Longyang Lin’s group reports a fully parallel nonvolatile digital compute-in-memory chip in Nature
-      Electronics
+    zh: 科研成果｜课题组在 Nature Electronics 发表全并行非易失数字存算一体芯片
+    en: Research | Our group reports a fully parallel nonvolatile digital compute-in-memory chip in Nature Electronics
   blocks:
   - text:
       zh: 林龙扬老师课题组联合西安交通大学等单位，基于40纳米CMOS及自旋转移矩磁阻存储器（STT-MRAM）工艺，设计并流片验证了一款64 kb非易失数字存算一体芯片。论文“A lossless and
-        fully parallel spintronic compute-in-memory macro for artificial intelligence chips”发表于 Nature Electronics。课题组2024级博士生李瑚淼为论文第一署名作者，林龙扬老师和西安交通大学闵泰为通讯作者，南方科技大学为第一单位和通讯单位。
+        fully parallel spintronic compute-in-memory macro for artificial intelligence chips”发表于 Nature Electronics。课题组2024级博士研究生李瑚淼为论文第一署名作者，林龙扬老师和西安交通大学闵泰为通讯作者，南方科技大学为第一单位和通讯单位。
       en: Longyang Lin’s group and collaborators at Xi’an Jiaotong University and other institutions fabricated
         and tested a 64 kb digital compute-in-memory macro using 40 nm CMOS and spin-transfer torque magnetic
         RAM (STT-MRAM). Their paper, “A lossless and fully parallel spintronic compute-in-memory macro for
@@ -380,8 +377,8 @@
   date: '2025-05-02'
   source: https://mp.weixin.qq.com/s/KRcLYcaXae3yVWiCFLH58w
   title:
-    zh: 林龙扬老师课题组两项芯片成果入选 VLSI Symposium 2025
-    en: Two papers from Longyang Lin’s group accepted at the 2025 VLSI Symposium
+    zh: 科研成果｜课题组两项芯片成果入选 VLSI Symposium 2025
+    en: Research | Two papers from Our group accepted at the 2025 VLSI Symposium
   blocks:
   - text:
       zh: 2025年VLSI Symposium公布录用结果，林龙扬老师课题组的亚纳瓦晶体振荡器和抗辐射神经形态图像传感器两项成果入选。会议定于6月8日至12日在日本京都召开。
@@ -396,13 +393,13 @@
       zh: 2025年VLSI Symposium京都会议信息
       en: Announcement of the 2025 VLSI Symposium in Kyoto
   - text:
-      zh: 第一项成果采用22 nm FDSOI工艺，结合自适应脉冲注入与幅度调节，在0.3 V供电下实现425 pW、32 kHz晶体振荡器，工作温度覆盖−40 °C至125 °C。2023级硕士生王绪业和2023级博士生朱英杰为共同第一作者。
+      zh: 第一项成果采用22 nm FDSOI工艺，结合自适应脉冲注入与幅度调节，在0.3 V供电下实现425 pW、32 kHz晶体振荡器，工作温度覆盖−40 °C至125 °C。2023级硕士研究生王绪业和2023级博士研究生朱英杰为共同第一作者。
       en: The first paper describes a 425 pW, 32 kHz crystal oscillator fabricated in 22 nm FDSOI. Adaptive
         pulse injection and amplitude regulation enable operation at 0.3 V over a temperature range of −40
         °C to 125 °C. Xuye Wang, a master’s student, and Yingjie Zhu, a doctoral student, both from the 2023
         cohort, are the co-first authors.
   - text:
-      zh: 第二项成果面向空间机器人，将自愈脉冲像素与统一的脉冲神经网络集成于抗辐射神经形态图像传感器中。访问博士生程全为第一作者。林龙扬老师为两篇论文的通讯作者，南科大深港微电子学院为第一单位，相关工作均获国家自然科学基金支持。
+      zh: 第二项成果面向空间机器人，将自愈脉冲像素与统一的脉冲神经网络集成于抗辐射神经形态图像传感器中。访问博士研究生程全为第一作者。林龙扬老师为两篇论文的通讯作者，南科大深港微电子学院为第一单位，相关工作均获国家自然科学基金支持。
       en: The second paper presents a radiation-hardened neuromorphic imager for space robotics that combines
         self-healing spiking pixels with a unified spiking neural network. Visiting doctoral student Quan Cheng
         is the first author. Longyang Lin is the corresponding author of both papers. SUSTech’s School of Microelectronics
@@ -412,12 +409,11 @@
   date: '2025-05-01'
   source: https://mp.weixin.qq.com/s/5fFN-YAAQHo1LJ7bR2UKgw
   title:
-    zh: 林龙扬老师课题组在 CICC 2025 报告面向 CNN 与 Transformer 的可重构存算一体加速器
-    en: Longyang Lin’s group presents a reconfigurable compute-in-memory accelerator for CNNs and Transformers
-      at CICC 2025
+    zh: 科研成果｜课题组在 CICC 2025 报告面向 CNN 与 Transformer 的可重构存算一体加速器
+    en: Research | Our group presents a reconfigurable compute-in-memory accelerator for CNNs and Transformers at CICC 2025
   blocks:
   - text:
-      zh: 4月13日至16日，林龙扬老师课题组在美国波士顿举行的IEEE专用集成电路会议（CICC）报告了一款22 nm可重构存算一体加速芯片。论文第一作者为2022级博士生王瑾，林龙扬老师为通讯作者，南方科技大学为第一单位。该成果同时入选ISSCC
+      zh: 4月13日至16日，林龙扬老师课题组在美国波士顿举行的IEEE专用集成电路会议（CICC）报告了一款22 nm可重构存算一体加速芯片。论文第一作者为2022级博士研究生王瑾，林龙扬老师为通讯作者，南方科技大学为第一单位。该成果同时入选ISSCC
         2025学生科研前瞻单元，并在会议期间进行了现场芯片演示。
       en: Longyang Lin’s group presented its 22 nm reconfigurable compute-in-memory (CIM) accelerator at the
         IEEE Custom Integrated Circuits Conference (CICC), held in Boston on April 13–16. Jin Wang, a doctoral
@@ -466,8 +462,8 @@
   date: '2024-12-25'
   source: https://mp.weixin.qq.com/s/ICk2AI5SHgFQlGo8YLfoZg
   title:
-    zh: 林龙扬老师主持深港微电子学院与新加坡国立大学“3+1+1”联合培养项目宣讲会
-    en: Longyang Lin hosts briefing on the SUSTech–NUS 3+1+1 joint degree program
+    zh: 学术交流｜林龙扬老师主持深港微电子学院与新加坡国立大学“3+1+1”联合培养项目宣讲会
+    en: Academic exchange | Longyang Lin hosts briefing on the SUSTech–NUS 3+1+1 joint degree program
   blocks:
   - text:
       zh: 12月24日中午，林龙扬老师主持深港微电子学院与新加坡国立大学（NUS）“3+1+1”本硕联合培养项目第二场宣讲会。该项目主要面向学院大三本科生。80余名本科生到场了解项目设置与申请要求，新加坡国立大学设计与工程学院副教授龚萧担任主讲。
@@ -505,12 +501,11 @@
   date: '2024-08-18'
   source: https://mp.weixin.qq.com/s/6neLfPT7B7CjSIqQdWSjyA
   title:
-    zh: 林龙扬老师课题组的亚纳瓦晶体振荡器与4 K数字芯片分别入选 VLSI Symposium 和 ESSERC
-    en: Longyang Lin’s group reports a subnanowatt crystal oscillator at VLSI Symposium and a 4 K digital chip
-      at ESSERC
+    zh: 科研成果｜课题组的亚纳瓦晶体振荡器与 4 K数字芯片分别入选 VLSI Symposium 和 ESSERC
+    en: Research | Our group reports a subnanowatt crystal oscillator at VLSI Symposium and a 4 K digital chip at ESSERC
   blocks:
   - text:
-      zh: 林龙扬老师课题组在超低功耗和超低温集成电路设计方面取得两项进展。2023级博士生朱英杰为VLSI Symposium 2024晶体振荡器论文的第一作者，2022级硕士生吕浩然为ESSERC 2024超低温CMOS论文的第一作者。林龙扬老师为两篇论文的通讯作者，南方科技大学为第一单位。
+      zh: 林龙扬老师课题组在超低功耗和超低温集成电路设计方面取得两项进展。2023级博士研究生朱英杰为VLSI Symposium 2024晶体振荡器论文的第一作者，2022级硕士研究生吕浩然为ESSERC 2024超低温CMOS论文的第一作者。林龙扬老师为两篇论文的通讯作者，南方科技大学为第一单位。
       en: Two papers from Longyang Lin’s group address low-power timekeeping and cryogenic digital logic. Yingjie
         Zhu, a doctoral student from the 2023 cohort, is the first author of the crystal oscillator paper at
         the 2024 Symposium on VLSI Technology and Circuits. Haoran Lyu, a master’s student from the 2022 cohort,
@@ -546,8 +541,8 @@
   date: '2023-10-12'
   source: https://mp.weixin.qq.com/s/HkP-NCpWMw4NdWoHTWMhTw
   title:
-    zh: 林龙扬老师出任深港微电子学院与存厚科技联合实验室主任
-    en: Longyang Lin named director of the joint laboratory with Shenzhen Cunhou Technology
+    zh: 产学合作｜林龙扬老师出任深港微电子学院与存厚科技联合实验室主任
+    en: Industry collaboration | Longyang Lin named director of the joint laboratory with Shenzhen Cunhou Technology
   blocks:
   - text:
       zh: 南方科技大学深港微电子学院与深圳市存厚科技有限公司签署合作协议，共建联合实验室。林龙扬老师出任实验室主任，其研究聚焦超低功耗集成电路和存算一体电路设计。李毅达助理教授担任实验室负责人，沈美博士、周菲迟博士和李嘉敏博士为核心成员。
@@ -575,8 +570,8 @@
   date: '2023-10-11'
   source: https://mp.weixin.qq.com/s/aNhUp94nd3aOXHo9srGBfg
   title:
-    zh: 林龙扬老师课题组在 JSSC 和 VLSI Symposium 报道三项芯片安全研究
-    en: Longyang Lin’s group reports three studies on chip security in JSSC and at the VLSI Symposium
+    zh: 科研成果｜课题组在 JSSC 和 VLSI Symposium 报道三项芯片安全研究
+    en: Research | Our group reports three studies on chip security in JSSC and at the VLSI Symposium
   blocks:
   - text:
       zh: 林龙扬老师课题组与新加坡国立大学 Massimo Alioto 教授团队合作，针对激光电压探测和神经网络侧信道逆向工程提出三种片上防护方案。林龙扬老师为三篇论文的共同第一作者，并担任 JSSC 论文通讯作者。三项工作分别以新加坡国立大学和南方科技大学为第一、第二通讯单位。
@@ -632,8 +627,8 @@
   date: '2023-01-13'
   source: https://mp.weixin.qq.com/s/j5EoWKQ1PaVi9hjHj0rpgA
   title:
-    zh: 林龙扬老师加入深港微电子学院与犀灵视觉神经形态感存算芯片联合实验室
-    en: Longyang Lin joins the SUSTech–Xiling Vision joint laboratory for neuromorphic chips
+    zh: 产学合作｜林龙扬老师加入深港微电子学院与犀灵视觉神经形态感存算芯片联合实验室
+    en: Industry collaboration | Longyang Lin joins the SUSTech–Xiling Vision joint laboratory for neuromorphic chips
   blocks:
   - text:
       zh: 林龙扬老师作为核心成员加入深港微电子学院与北京犀灵视觉科技有限公司共建的神经形态感存算芯片联合实验室。联合实验室由周菲迟副教授负责，李毅达助理教授、李嘉敏助理教授同为核心成员。
@@ -660,8 +655,8 @@
   date: '2022-09-09'
   source: https://mp.weixin.qq.com/s/umBeEwclnRkRumJXxaVEkg
   title:
-    zh: 林龙扬老师获国家自然科学基金面上项目资助
-    en: Longyang Lin receives an NSFC General Program grant for energy-autonomous sensing and computing chips
+    zh: 项目资助｜林龙扬老师获国家自然科学基金面上项目资助
+    en: Research funding | Longyang Lin receives an NSFC General Program grant for energy-autonomous sensing and computing chips
   blocks:
   - text:
       zh: 国家自然科学基金委员会公布 2022 年度部分项目评审结果，林龙扬老师负责的“基于全模拟域数据路径的能量自主智能感算芯片关键技术”获面上项目资助。
@@ -683,9 +678,8 @@
   date: '2022-03-03'
   source: https://mp.weixin.qq.com/s/pheRMHVqRl8UduuaTF3HEQ
   title:
-    zh: 林龙扬老师课题组在 ISSCC 2022 报道芯片安全研究，并参与无人机超声成像芯片研制
-    en: Longyang Lin’s group reports a chip-security technique and contributes to an ultrasound imaging chip
-      at ISSCC 2022
+    zh: 科研成果｜课题组在 ISSCC 2022 报道芯片安全研究，并参与无人机超声成像芯片研制
+    en: Research | Our group reports a chip-security technique and contributes to an ultrasound imaging chip at ISSCC 2022
   blocks:
   - text:
       zh: 林龙扬老师课题组与新加坡国立大学 Massimo Alioto 教授团队合作，在 2022 年 IEEE 国际固态电路会议（ISSCC）发表基于机器学习的芯片侧信道防护研究。方强和林龙扬老师为共同第一作者，南方科技大学深港微电子学院为共同联系单位。
@@ -746,8 +740,8 @@
   date: '2021-12-01'
   source: https://mp.weixin.qq.com/s/7zN2smv4WrDF7CTT3OCH0g
   title:
-    zh: 积累沉淀，化解万难 | 专访深港微电子学院林龙扬老师
-    en: 'Building experience and overcoming challenges: an interview with Assistant Professor Longyang Lin'
+    zh: 人物访谈｜专访林龙扬老师：积累沉淀，化解万难
+    en: 'Interview | Building experience and overcoming challenges: an interview with Assistant Professor Longyang Lin'
   blocks:
   - image: images/news/interview-lin.jpg
     alt:
