@@ -1,4 +1,4 @@
-<ul class="category-index" aria-label="{{ t.team }}"><li><a href="#pi">{{ t.people }}</a></li>{% for group in site.data.team.groups %}<li><a href="#group-{{ forloop.index }}">{{ group.title[page.locale] | escape }} <small>{{ group.members.size }}</small></a></li>{% endfor %}</ul>
+<ul class="category-index" aria-label="{{ t.team }}"><li><a href="#pi">{{ t.people }}</a></li>{% for group in site.data.team.groups %}<li><a href="#group-{{ forloop.index }}">{{ group.title[page.locale] | escape }} <small>{{ group.members.size }}</small></a></li>{% endfor %}<li><a href="#lab-life">{% if page.locale == "zh" %}生活动态{% else %}Lab life{% endif %}</a></li></ul>
 <section class="directory-section" id="pi">
   <h2>{{ t.people }}</h2>
   <div class="person"><img src="{{ page.root }}images/longyang-lin.jpg" alt="{{ t.pi }}" width="332" height="350">
@@ -28,3 +28,15 @@
     </ul>
   </section>
 {% endfor %}
+
+<section class="directory-section lab-life" id="lab-life">
+<h2>{% if page.locale == "zh" %}生活动态{% else %}Lab life{% endif %}</h2>
+<div class="life-grid">
+<figure><a href="{{ page.root }}assets/life-vlsi-2026.jpg" target="_blank" rel="noopener"><img src="{{ page.root }}assets/life-vlsi-2026.jpg" alt="{% if page.locale == "zh" %}2026 VLSI参会交流{% else %}VLSI 2026 conference trip{% endif %}" loading="lazy" width="800" height="600"></a><figcaption>{% if page.locale == "zh" %}2026 VLSI参会交流{% else %}VLSI 2026 conference trip{% endif %}</figcaption></figure>
+<figure><a href="{{ page.root }}assets/life-vlsi-2025.jpg" target="_blank" rel="noopener"><img src="{{ page.root }}assets/life-vlsi-2025.jpg" alt="{% if page.locale == "zh" %}2025 VLSI参会交流{% else %}VLSI 2025 conference trip{% endif %}" loading="lazy" width="800" height="600"></a><figcaption>{% if page.locale == "zh" %}2025 VLSI参会交流{% else %}VLSI 2025 conference trip{% endif %}</figcaption></figure>
+<figure><a href="{{ page.root }}assets/life-team-gathering.jpg" target="_blank" rel="noopener"><img src="{{ page.root }}assets/life-team-gathering.jpg" alt="{% if page.locale == "zh" %}课题组团建合影{% else %}Lab team gathering{% endif %}" loading="lazy" width="800" height="600"></a><figcaption>{% if page.locale == "zh" %}课题组团建合影{% else %}Lab team gathering{% endif %}</figcaption></figure>
+<figure><a href="{{ page.root }}assets/life-team-outing.jpg" target="_blank" rel="noopener"><img src="{{ page.root }}assets/life-team-outing.jpg" alt="{% if page.locale == "zh" %}课题组集体活动{% else %}Lab outing{% endif %}" loading="lazy" width="800" height="600"></a><figcaption>{% if page.locale == "zh" %}课题组集体活动{% else %}Lab outing{% endif %}</figcaption></figure>
+<figure><a href="{{ page.root }}assets/life-team-dinner.jpg" target="_blank" rel="noopener"><img src="{{ page.root }}assets/life-team-dinner.jpg" alt="{% if page.locale == "zh" %}课题组聚餐{% else %}Lab dinner{% endif %}" loading="lazy" width="800" height="600"></a><figcaption>{% if page.locale == "zh" %}课题组聚餐{% else %}Lab dinner{% endif %}</figcaption></figure>
+<figure><a href="{{ page.root }}assets/life-team-dinner-2.jpg" target="_blank" rel="noopener"><img src="{{ page.root }}assets/life-team-dinner-2.jpg" alt="{% if page.locale == "zh" %}相聚时光{% else %}Around the table{% endif %}" loading="lazy" width="800" height="600"></a><figcaption>{% if page.locale == "zh" %}相聚时光{% else %}Around the table{% endif %}</figcaption></figure>
+</div>
+</section>
