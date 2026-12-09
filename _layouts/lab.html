@@ -42,15 +42,66 @@
   <meta name="google-site-verification" content="sJ1kkE8HZ792sYDDfRHJ7G0hzJ--D_3vPiWvAmrJE1U">
   {% endif %}
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.section %}{{ page_heading | escape }} · {{ t.name | escape }}{% else %}{{ t.home_title | escape }}{% endif %}</title>
+  {% capture seo_title %}{% if page.section %}{{ page_heading }}｜{{ t.group_name }}｜{{ t.university }}{% else %}{{ t.home_title }}{% endif %}{% endcapture %}
+  <title>{{ seo_title | strip | escape }}</title>
   {% assign section_key = page.section | default: 'home' %}
-  <meta name="description" content="{% if direction %}{{ direction.intro[page.locale] | escape }}{% else %}{{ t.descriptions[section_key] | escape }}{% endif %}">
+  {% capture seo_description %}{% if direction %}{{ direction.intro[page.locale] }}{% else %}{{ t.descriptions[section_key] }}{% endif %}{% endcapture %}
+  <meta name="description" content="{{ seo_description | strip | escape }}">
   {% assign current_path = page.url | remove: 'index.html' %}
   {% assign zh_path = current_path %}
   {% if page.locale == 'en' %}{% assign zh_path = current_path | remove_first: '/en' %}{% endif %}
   <link rel="canonical" href="{{ current_path | absolute_url }}">
   <link rel="alternate" hreflang="zh-CN" href="{{ zh_path | absolute_url }}">
   <link rel="alternate" hreflang="en" href="{{ zh_path | prepend: '/en' | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ zh_path | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ t.group_name | escape }}">
+  <meta property="og:title" content="{{ seo_title | strip | escape }}">
+  <meta property="og:description" content="{{ seo_description | strip | escape }}">
+  <meta property="og:url" content="{{ current_path | absolute_url }}">
+  {% if page.section == nil %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://longyanglab.github.io/#website",
+        "url": "https://longyanglab.github.io/",
+        "name": "林龙扬课题组",
+        "alternateName": ["南方科技大学林龙扬课题组", "Longyang Lin Lab", "低功耗智能感算IC设计实验室"],
+        "inLanguage": ["zh-CN", "en"],
+        "publisher": {"@id": "https://longyanglab.github.io/#lab"}
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://longyanglab.github.io/#lab",
+        "name": "林龙扬课题组",
+        "alternateName": ["Longyang Lin Lab", "低功耗智能感算IC设计实验室", "Intelligent VLSI Circuits and Systems Design Lab"],
+        "url": "https://longyanglab.github.io/",
+        "description": {{ site.data.lab.zh.descriptions.home | jsonify }},
+        "email": {{ site.data.lab.email | jsonify }},
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "南方科技大学深港微电子学院",
+          "parentOrganization": {"@type": "CollegeOrUniversity", "name": "南方科技大学", "alternateName": "Southern University of Science and Technology", "url": "https://www.sustech.edu.cn/"}
+        },
+        "member": {"@id": "https://longyanglab.github.io/#longyang-lin"}
+      },
+      {
+        "@type": "Person",
+        "@id": "https://longyanglab.github.io/#longyang-lin",
+        "name": "林龙扬",
+        "alternateName": "Longyang Lin",
+        "url": "https://longyanglab.github.io/people/#pi",
+        "image": "https://longyanglab.github.io/images/longyang-lin.jpg",
+        "sameAs": ["https://faculty.sustech.edu.cn/linly/", "https://www.sustech.edu.cn/zh/faculties/longyang-lin.html"],
+        "memberOf": {"@id": "https://longyanglab.github.io/#lab"}
+      }
+    ]
+  }
+  </script>
+  {% endif %}
   <link rel="stylesheet" href="{{ page.root }}assets/lab.css?v={{ site.time | date: '%s' }}">
   <script defer src="{{ page.root }}assets/lab.js"></script>
 </head>
@@ -90,7 +141,7 @@
     <section class="hero" id="home" data-toc-label="{{ t.overview }}">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="affiliation">{{ t.university }} <span>/</span> {{ t.school }}</p>
+          <p class="affiliation"><strong>{{ t.group_name }}</strong><br>{{ t.university }} <span>/</span> {{ t.school }}</p>
           <h1>{{ t.name }}</h1>
           <p class="lead">{{ t.intro }}</p>
         </div>
@@ -103,7 +154,7 @@
         {% for field in site.data.directions %}
           {% assign cover_chip = site.data[field.gallery] | first %}
           <li><a class="field-overview" href="{{ field.slug }}/index.html">
-            {% if cover_chip %}<div class="field-photo"><img loading="lazy" src="{{ page.root }}{{ cover_chip.figures.first.image | escape }}" alt=""></div>{% endif %}
+            {% if cover_chip %}<div class="field-photo"><img loading="lazy" src="{{ page.root }}{{ cover_chip.figures.first.image | escape }}" alt="{{ cover_chip.figures.first.caption[page.locale] | default: field.title[page.locale] | escape }}"></div>{% endif %}
             <span>{{ field.title[page.locale] | escape }}</span><b aria-hidden="true">↗</b>
           </a>
           <ul class="field-subtopics">{% for topic in field.subtopics %}
@@ -151,6 +202,6 @@
     </div></section>
     {% endif %}
   </main>
-  <footer class="wrap">{{ t.name }} <span>{{ t.university }}</span></footer>
+  <footer class="wrap"><a href="{{ local_root }}index.html">{{ t.group_name }}</a> <span>{{ t.university }}</span></footer>
 </body>
 </html>
