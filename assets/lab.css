@@ -30,15 +30,15 @@ h1 { max-width: 760px; font-size: clamp(2.5rem, 5.4vw, 5rem); line-height: 1.1; 
 .news-slides { display: grid; grid-template-columns: minmax(0, 1fr); }
 .news-slide { grid-area: 1 / 1; display: grid; grid-template-rows: auto 1fr; min-width: 0; text-decoration: none; }
 .news-slide[inert] { visibility: hidden; opacity: 0; }
-.news-slide img { display: block; width: 100%; height: auto; aspect-ratio: 392 / 167; object-fit: cover; background: #f5f9f7; }
+.news-slide img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #f5f9f7; }
 .news-slide img.diagram { object-fit: contain; padding: .7rem; background: white; border-bottom: 1px solid var(--line); }
-.slide-caption { padding: 1rem clamp(1rem, 2vw, 1.5rem); }
+.slide-caption { padding: .85rem clamp(1rem, 1.65vw, 1.35rem) .9rem; }
 .slide-meta { display: flex; align-items: center; gap: .8rem; color: #08624e; font-size: .9rem; font-weight: 650; }
 .slide-meta time { padding-left: .8rem; border-left: 1px solid #bdd1c9; font-size: .88rem; font-weight: 450; line-height: 1.1; }
 .slide-arrow { margin-left: auto; font-size: 1.25rem; line-height: 1; }
-.slide-caption strong { display: block; margin-top: .35rem; font-size: clamp(1.12rem, 1.63vw, 1.36rem); line-height: 1.45; text-wrap: pretty; }
+.slide-caption strong { display: block; margin-top: .35rem; font-size: clamp(1.12rem, 1.56vw, 1.32rem); line-height: 1.4; text-wrap: balance; }
 .news-slide:hover { text-decoration: none; color: #07604e; }
-.slide-controls:not([hidden]) { display: flex; align-items: center; padding-block: .3rem; margin-inline: clamp(1rem, 2vw, 1.5rem); border-top: 1px solid var(--line); }
+.slide-controls:not([hidden]) { display: flex; align-items: center; padding-block: .1rem; margin-inline: clamp(1rem, 1.65vw, 1.35rem); border-top: 1px solid var(--line); }
 .slide-count { color: var(--muted); font-size: .92rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .slide-controls button { background: transparent; color: var(--ink); border: 0; width: 44px; height: 44px; padding: 0; cursor: pointer; font-size: 1.25rem; border-radius: 50%; }
 .slide-controls [data-play] { font-size: .98rem; }
@@ -271,13 +271,25 @@ body { font-size: 18px; line-height: 1.75; }
 }
 .venue-journal { background: #dcf5ea; color: #075945; }
 .venue-conference { background: #e5efff; color: #224f9c; }
-.publication-years a { min-height: 36px; padding: .25rem .95rem; font-size: 1rem; font-weight: 600; }
+.publication-years a { min-height: 36px; padding: .25rem .75rem; font-size: 1rem; font-weight: 600; }
 .publication-years a:is(:hover, :focus-visible) { color: white; background: var(--ink); }
 .bibliography span[id] { scroll-margin-top: 130px; }
 @media (max-width: 830px) { .publication-years a { min-height: 44px; } }
 
-.paper-total, .early-totals span { font-weight: 450; font-size: .9rem; font-variant-numeric: tabular-nums; white-space: nowrap; opacity: .82; letter-spacing: 0; }
-.directory-section h2 .paper-total { display: inline-block; margin-left: .35rem; font-size: 1rem; vertical-align: middle; }
+.paper-total, .early-totals span {
+  display: inline-grid; place-items: center; min-width: 1.55rem; height: 1.4rem; padding-inline: .32rem;
+  border-radius: .4rem; background: #edf3f0; color: #39594f; font-size: .875rem; line-height: 1;
+  font-weight: 550; font-variant-numeric: tabular-nums; letter-spacing: 0;
+}
+.directory-section h2 .paper-total { margin-left: .2rem; vertical-align: middle; min-width: 2rem; height: 1.7rem; font-size: 1rem; }
+@media (max-width: 530px) {
+  .publication-years { gap: .4rem; }
+  .publication-years a { padding-inline: .58rem; gap: .3rem; }
+}
+.news-item figure img + img { margin-top: 1.2rem; }
+.news-item article .news-credit { margin-top: 0; font-size: 1rem; color: var(--muted); }
+.news-links { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+.news-item figure img { background: white; }
 .early-totals { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; margin-bottom: .65rem; }
 .early-totals a { font-weight: 600; text-decoration: none; }
 .early-totals a:hover { text-decoration: underline; }
