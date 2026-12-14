@@ -1,18 +1,17 @@
 <p class="publication-key"><span><sup>#</sup> {{ t.corresponding_author }}</span> · <span><sup>*</sup> {{ t.equal_author }}</span> · <a href="https://scholar.google.com.hk/citations?hl={{ page.lang }}&amp;user=hCgyjCoAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar ↗</a></p>
-{% assign categories = "" %}
-{% capture directory %}
-{% for group in site.data.publications %}
-  {% assign count = 0 %}
-  {% for entry in group.entries %}{% if visible_entries contains entry %}{% assign count = count | plus: 1 %}{% endif %}{% endfor %}
-  {% if count == 0 %}{% continue %}{% endif %}
-  {% capture category %}<li><a href="#{{ group.id }}">{{ group.label[page.locale] | escape }} <small>{{ count }}</small></a></li>{% endcapture %}
-  {% assign categories = categories | append: category %}
-  <section id="{{ group.id }}" class="directory-section">
-    <h2>{{ group.label[page.locale] | escape }}</h2>
+{% assign years = visible_entries | group_by: "year" | sort: "name" | reverse %}
+<ul class="category-index" aria-label="{% if page.locale == 'zh' %}按年份浏览{% else %}Browse by year{% endif %}">
+  {% for year in years %}
+    <li><a href="#year-{{ year.name }}">{{ year.name }} <small>{{ year.items.size }}</small></a></li>
+  {% endfor %}
+</ul>
+{% for year in years %}
+  <section id="year-{{ year.name }}" class="directory-section">
+    <h2>{{ year.name }}</h2>
     <ol class="bibliography">
-      {% for entry in group.entries %}
-        {% unless visible_entries contains entry %}{% continue %}{% endunless %}
-        <li id="{% if entry.anchor %}{{ entry.anchor | escape }}{% else %}{{ group.id }}-{{ forloop.index }}{% endif %}">
+      {% assign ordered = year.items | sort: 'scholar_rank', 'last' %}
+      {% for entry in ordered %}
+        <li id="{{ entry.anchor | escape }}">
           <p class="citation" lang="en">{% include lab-citation.html %}</p>
           {% if entry.link %}<a class="reference-link" href="{{ entry.link | escape }}">{{ t.record_link }} ↗</a>{% endif %}
         </li>
@@ -20,6 +19,3 @@
     </ol>
   </section>
 {% endfor %}
-{% endcapture %}
-<ul class="category-index">{{ categories }}</ul>
-{{ directory }}

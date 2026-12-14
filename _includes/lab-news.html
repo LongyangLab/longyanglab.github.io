@@ -18,6 +18,10 @@
             {% if block.caption[page.locale] %}<figcaption>{{ block.caption[page.locale] | escape }}</figcaption>{% endif %}</figure>
           {% elsif block.text %}<p>{{ block.text[page.locale] | escape | newline_to_br }}</p>{% endif %}
         {% endfor %}
+        {% if story.paper_url %}
+          <p><a href="{{ story.paper_url | escape }}">{% if page.locale == 'zh' %}论文原文{% else %}Read the paper{% endif %} ↗</a>
+          · <a href="{{ story.source | escape }}">{% if page.locale == 'zh' %}相关报道{% else %}Media coverage{% endif %} ↗</a></p>
+        {% endif %}
       </article>
     </details>
   {% endfor %}
