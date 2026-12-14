@@ -1,3 +1,25 @@
+- id: jssc-vision-2026
+  date: '2026-12-10'
+  source: https://www.eet-china.com/mp/a545434.html
+  paper_url: https://doi.org/10.1109/JSSC.2026.3737258
+  title:
+    zh: 科研成果｜课题组全模拟智能视觉芯片研究发表于 JSSC 的 ISSCC 特刊
+    en: Research | The lab’s fully analog vision chip appears in the JSSC special issue on ISSCC
+  blocks:
+  - text:
+      zh: 课题组在 ISSCC 2026 报告的智能视觉芯片研究，受邀扩展为期刊论文，发表于 IEEE Journal of Solid-State Circuits 2026 年 11 月特刊。课题组 2026 届硕士毕业生杨郑轲为第一作者，林龙扬老师为通讯作者。
+      en: The team extended its ISSCC 2026 paper on an intelligent vision chip for the November 2026 special issue of the IEEE Journal of Solid-State Circuits. Zhengke Yang, who earned his master’s degree in 2026, is the first author. Longyang Lin is the corresponding author.
+  - image: images/chips/ai/vision-soc-die.webp
+    homepage: true
+    alt:
+      zh: 全模拟视觉芯片显微照片，标出了像素阵列和 RRAM 存算阵列。
+      en: Micrograph of the vision chip showing the pixel array and RRAM compute-in-memory array.
+    caption:
+      zh: 采用 55 nm CMOS 工艺制造的全模拟智能视觉芯片
+      en: The fully analog vision chip fabricated in 55 nm CMOS
+  - text:
+      zh: 这颗芯片将图像传感器与 2 Mb 多级阻变存储器（RRAM）集成在一起。从图像采集到多层神经网络推理，信号一直在模拟域传递，只在输出最终结果时进行数字化。团队在同一颗芯片上验证了特征提取、图像分类和目标检测，实测系统峰值能效达到 345.54 TOPS/W。
+      en: The chip combines an image sensor with 2 Mb of multilevel resistive memory (RRAM). Signals stay in the analog domain through image capture and multilayer inference, with only the final output converted to digital form. The team demonstrated feature extraction, image classification and object detection on the chip and measured a peak system efficiency of 345.54 TOPS/W.
 - id: axon-platform
   date: '2026-10-21'
   source: https://mp.weixin.qq.com/s/IoQ0vRt639HUcprr-JZxQw
