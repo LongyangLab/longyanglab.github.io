@@ -13,7 +13,7 @@
               <time datetime="{{ story.date }}">{{ story.date }}</time>
               <span class="slide-arrow" aria-hidden="true">↗</span>
             </div>
-            <strong>{{ heading.last | escape }}</strong>
+            <strong>{{ heading.last | escape | replace: 'AI 视觉芯片', '<span class="topic-name">AI 视觉芯片</span>' }}</strong>
           </div>
         </a>
         {% assign slide_count = slide_count | plus: 1 %}
