@@ -12,16 +12,20 @@
     <details class="news-item" id="story-{{ story.id }}">
       <summary{% if story.previous_id %} id="story-{{ story.previous_id }}"{% endif %}><time datetime="{{ story.date }}">{{ story.date }}</time><strong>{{ story.title[page.locale] | escape }}</strong></summary>
       <article>
-        {% if story.paper_url and story.source %}<p><a href="{{ story.source | escape }}">{% if page.locale == 'zh' %}阅读微信公众号全文{% else %}Full article on WeChat (Chinese){% endif %} ↗</a></p>{% endif %}
+        {% if story.editorial_url %}<p class="news-credit"><a href="{{ story.source | escape }}">{% if page.locale == 'zh' %}南方科技大学深港微电子学院 · 微信公众号原文{% else %}School of Microelectronics, SUSTech · Original article in Chinese{% endif %} ↗</a></p>{% endif %}
         {% if story.original_date %}<p class="journal">{{ t.published }} <time datetime="{{ story.original_date }}">{{ story.original_date }}</time></p>{% endif %}
         {% for block in story.blocks %}
           {% if block.image %}<figure><img src="{{ page.root }}{{ block.image | escape }}" loading="lazy" alt="{{ block.alt[page.locale] | escape }}">
+            {% if block.second_image %}<img src="{{ page.root }}{{ block.second_image | escape }}" loading="lazy" alt="{{ block.second_alt[page.locale] | escape }}">{% endif %}
             {% if block.caption[page.locale] %}<figcaption>{{ block.caption[page.locale] | escape }}</figcaption>{% endif %}</figure>
           {% elsif block.text %}<p>{{ block.text[page.locale] | escape | newline_to_br }}</p>{% endif %}
         {% endfor %}
         {% if story.paper_url %}
-          <p><a href="{{ story.paper_url | escape }}">{% if page.locale == 'zh' %}论文原文{% else %}Read the paper{% endif %} ↗</a>
-          {% if story.coverage %}· <a href="{{ story.coverage | escape }}">{% if page.locale == 'zh' %}相关报道{% else %}Media coverage{% endif %} ↗</a>{% endif %}</p>
+          <p class="news-links">
+            <a href="{{ story.paper_url | escape }}">{% if page.locale == 'zh' %}论文原文{% else %}Read the paper{% endif %} ↗</a>
+            {% if story.editorial_url %}<a href="{{ story.editorial_url | escape }}">{% if page.locale == 'zh' %}特刊编辑导读{% else %}Special issue editorial{% endif %} ↗</a>{% endif %}
+            {% if story.coverage %}<a href="{{ story.coverage | escape }}">{% if page.locale == 'zh' %}相关报道{% else %}Media coverage{% endif %} ↗</a>{% endif %}
+          </p>
         {% endif %}
       </article>
     </details>
