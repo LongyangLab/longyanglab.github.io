@@ -144,10 +144,13 @@ groups:
   - name:
       zh: 梁易达
       en: Yida Liang
-    image: assets/portrait-yida-liang.webp
+    image: assets/portrait-yida-liang.jpg
     role:
       zh: 2025级硕士研究生
       en: Master’s student, 2025 cohort
+    bio:
+      zh: 研究方向：高可靠高密度多值 RRAM 存内计算（RRAM-CIM）电路与架构设计、存储可靠性纠错编码（ECC）及跨层协同优化。
+      en: Research interests include circuit and architecture design for reliable, high-density multilevel RRAM compute-in-memory (RRAM-CIM), error-correcting codes (ECC) for memory reliability, and cross-layer co-optimization.
   - name:
       zh: 王均宜
       en: Junyi Wang
