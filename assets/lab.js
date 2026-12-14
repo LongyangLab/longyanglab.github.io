@@ -72,17 +72,34 @@ function startNewsCarousel(carousel) {
   let current = 0;
   let timer;
 
+  const pages = document.createElement("div");
+  pages.className = "slide-pages";
+  controls.prepend(pages);
+  const markers = slides.map((slide, index) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.setAttribute("aria-label", slide.querySelector("strong").textContent);
+    button.setAttribute("aria-current", String(index === current));
+    button.addEventListener("click", () => show(index - current));
+    pages.append(button);
+    return button;
+  });
   function show(step) {
+    if (!step) return;
+    markers[current].setAttribute("aria-current", "false");
     slides[current].inert = true;
     current = (current + step + slides.length) % slides.length;
     slides[current].inert = false;
+    markers[current].setAttribute("aria-current", "true");
     count.textContent = (current + 1) + " / " + slides.length;
+    schedule();
   }
 
   function schedule() {
-    clearInterval(timer);
-    if (!paused && !document.hidden && !carousel.matches(":hover, :focus-within")) {
-      timer = setInterval(() => show(1), 2000);
+    clearTimeout(timer);
+    if (!paused && !document.hidden && !carousel.querySelector(".news-slide:focus") &&
+        !(window.matchMedia("(hover: hover)").matches && carousel.matches(":hover"))) {
+      timer = setTimeout(() => show(1), 7000);
     }
   }
 
@@ -146,4 +163,17 @@ if (isHome) {
   }
   window.addEventListener("hashchange", restoreEntry);
   restoreEntry();
+}
+
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const reveal = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      reveal.unobserve(entry.target);
+      if (!entry.target.closest(":target")) entry.target.classList.add("enter-section");
+    }
+  });
+  document.querySelectorAll('body[data-page="home"] main section:not(.hero), .archive .directory-section > h2, .news-year').forEach(element => {
+    if (element.getBoundingClientRect().top >= window.innerHeight) reveal.observe(element);
+  });
 }
