@@ -29,18 +29,6 @@ groups:
     phone: '15821877529'
     image: images/team/zhen-kong.jpg
   - name:
-      zh: 麦博
-      en: Bo Mai
-    role:
-      zh: 2024级博士研究生
-      en: PhD student, 2024 cohort
-    image: assets/portrait-bo-mai.webp
-    gallery:
-    - images/team/bo-mai-2.jpg
-    bio:
-      zh: 本科毕业于南方科技大学。研究方向：AI编译器、AI算法与硬件协同优化。兴趣爱好：羽毛球、台球、乒乓球等球类运动及健身。
-      en: Earned a bachelor's degree at SUSTech. Research interests include AI compilers and co-optimization of AI algorithms and hardware. Enjoys badminton, billiards, table tennis and fitness training.
-  - name:
       zh: 李瑚淼
       en: Humiao Li
     role:
@@ -52,6 +40,18 @@ groups:
     image: assets/portrait-humiao-li.webp
     gallery:
     - images/team/humiao-li-2.jpg
+  - name:
+      zh: 麦博
+      en: Bo Mai
+    role:
+      zh: 2024级博士研究生
+      en: PhD student, 2024 cohort
+    image: assets/portrait-bo-mai.webp
+    gallery:
+    - images/team/bo-mai-2.jpg
+    bio:
+      zh: 本科毕业于南方科技大学。研究方向：AI编译器、AI算法与硬件协同优化。兴趣爱好：羽毛球、台球、乒乓球等球类运动及健身。
+      en: Earned a bachelor's degree at SUSTech. Research interests include AI compilers and co-optimization of AI algorithms and hardware. Enjoys badminton, billiards, table tennis and fitness training.
   - name:
       zh: 王绪业
       en: Xuye Wang
