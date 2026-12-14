@@ -1,11 +1,15 @@
 - id: jssc-vision-2026
   date: '2026-12-10'
   source: https://mp.weixin.qq.com/s/FbyG8Vy6a6GL3sYhfJZHaw
+  cover: assets/vision-news-cover.png
+  cover_alt:
+    zh: 南方科技大学深港微电子学院科研新闻
+    en: Research news from the School of Microelectronics at SUSTech
   coverage: https://www.eet-china.com/mp/a545434.html
   paper_url: https://doi.org/10.1109/JSSC.2026.3737258
   title:
-    zh: 科研成果｜课题组全模拟智能视觉芯片研究发表于 JSSC 的 ISSCC 特刊
-    en: Research | The lab’s fully analog vision chip appears in the JSSC special issue on ISSCC
+    zh: 科研聚焦｜南科大林龙扬团队在 AI 视觉芯片领域取得重要进展
+    en: Research | Longyang Lin’s team at SUSTech advances AI vision chips
   blocks:
   - text:
       zh: 课题组在 ISSCC 2026 报告的智能视觉芯片研究，受邀扩展为期刊论文，发表于 IEEE Journal of Solid-State Circuits 2026 年 11 月特刊。课题组 2026 届硕士毕业生杨郑轲为第一作者，林龙扬老师为通讯作者。
@@ -222,6 +226,7 @@
         and Hybrid Processing-Near Memory for 6.7-ms Perception-to-Action Latency in Robot Control,” 2026 IEEE/JSAP
         Symposium on VLSI Technology and Circuits, Honolulu, HI, USA, 2026.
 - id: isscc-2026
+  diagram: true
   date: '2026-03-22'
   source: https://mp.weixin.qq.com/s/N8Wt3sHan-XtIeShh42z7Q
   title:

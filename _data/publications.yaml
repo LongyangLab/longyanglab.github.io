@@ -2597,9 +2597,10 @@
     - name: M Alioto
     title: System and method for detecting a laser voltage probing attack on a chip
     venue: ''
-    detail: US Patent App. 19/491,293, 2026
+    detail: US Patent App. 19/491,293, 2026 (US 2026/0267972 A1)
     year: 2026
-    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:AXPGKjj_ei8C
+    link: https://patents.justia.com/patent/20260267972
+    scholar_link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:AXPGKjj_ei8C
     anchor: scholar-AXPGKjj_ei8C
     scholar_rank: 3
   - authors:
@@ -2609,9 +2610,10 @@
     - name: M Alioto
     title: Method and system for counteracting side channel attacks
     venue: ''
-    detail: US Patent App. 19/491,362, 2026
+    detail: US Patent App. 19/491,362, 2026 (US 2026/0268028 A1)
     year: 2026
-    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:Mojj43d5GZwC
+    link: https://patents.justia.com/patent/20260268028
+    scholar_link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:Mojj43d5GZwC
     anchor: scholar-Mojj43d5GZwC
     scholar_rank: 4
   - authors:
@@ -2621,9 +2623,10 @@
     - name: M Alioto
     title: Device for Counteracting Side-Channel Attacks
     venue: ''
-    detail: US Patent App. 18/839,304, 2026
+    detail: US Patent 12,671,568 B2, 2026 (application 18/839,304, published as US 2026/0019229 A1)
     year: 2026
-    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:WbkHhVStYXYC
+    link: https://patents.google.com/patent/US20260019229A1/en
+    scholar_link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:WbkHhVStYXYC
     anchor: scholar-WbkHhVStYXYC
     scholar_rank: 29
   - authors:
@@ -2633,9 +2636,10 @@
     - name: M Alioto
     title: Detector scheme for detecting laser voltage probing attacks
     venue: ''
-    detail: US Patent App. 18/873,185, 2025
+    detail: US Patent App. 18/873,185, 2025 (US 2025/0314527 A1)
     year: 2025
-    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:EUQCXRtRnyEC
+    link: https://patents.google.com/patent/US20250314527A1/en
+    scholar_link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:EUQCXRtRnyEC
     anchor: scholar-EUQCXRtRnyEC
     scholar_rank: 50
   - authors:
@@ -2645,9 +2649,10 @@
     - name: M Alioto
     title: Multi-mode standard cell logic and self-startup for battery-indifferent or pure energy harvesting systems
     venue: ''
-    detail: US Patent App. 17/516,233, 2022
-    year: 2022
-    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:fPk4N6BV_jEC
+    detail: US Patent 11,799,483 B2, 2023 (application 17/516,233, published as US 2022/0052693 A1)
+    year: 2023
+    link: https://patents.google.com/patent/US11799483B2/en
+    scholar_link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:fPk4N6BV_jEC
     anchor: scholar-fPk4N6BV_jEC
     scholar_rank: 114
   - authors:
@@ -2657,23 +2662,14 @@
     - name: M Alioto
     title: Multi-mode standard cell logic and self-startup for battery-indifferent or pure energy harvesting systems
     venue: ''
-    detail: US Patent 11,196,422, 2021
+    detail: US Patent 11,196,422 B2, 2021 (published as US 2020/0395940 A1)
+    previous_anchor: patents-1
     year: 2021
-    link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:KlAtU1dfN6UC
+    link: https://patents.google.com/patent/US11196422B2/en
+    scholar_link: https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&oe=GB&user=hCgyjCoAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=hCgyjCoAAAAJ:KlAtU1dfN6UC
     anchor: scholar-KlAtU1dfN6UC
     scholar_rank: 115
-  - citation: L. Lin, S. Jain, M. Alioto, “Multi-mode standard cell logic and self-startup for battery-indifferent or pure
-      energy harvesting systems”, pending U.S. Patent 2020/0395940 A1, Dec. 17, 2020.
-    authors:
-    - name: L. Lin
-      pi: true
-    - name: S. Jain
-    - name: M. Alioto
-    title: Multi-mode standard cell logic and self-startup for battery-indifferent or pure energy harvesting systems
-    venue: ''
-    detail: pending U.S. Patent 2020/0395940 A1, Dec. 17, 2020
-    year: 2020
-    anchor: patents-1
+
 - id: preprints
   label:
     zh: 预印本
