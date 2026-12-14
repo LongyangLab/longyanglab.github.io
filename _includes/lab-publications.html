@@ -19,7 +19,7 @@
 {% for period in periods %}
   {% assign year_num = period.name | plus: 0 %}
   {% capture label %}{% if year_num == 2020 %}{% if page.locale == 'zh' %}2020 年及以前{% else %}2020 &amp; Before{% endif %}{% else %}{{ period.name }}{% endif %}{% endcapture %}
-  {% capture total %}<span class="paper-total">{{ period.items.size }}{% if page.locale == 'zh' %} 篇{% elsif period.items.size == 1 %} paper{% else %} papers{% endif %}</span>{% endcapture %}
+  {% capture total %}<span class="paper-total">{{ period.items.size }}</span>{% endcapture %}
   {% capture item %}<li><a href="#year-{{ period.name }}">{{ label }} {{ total }}</a></li>{% endcapture %}
   {% assign nav = nav | append: item %}
   <section id="year-{{ period.name }}" data-toc-label="{{ label }}" class="directory-section">
@@ -28,7 +28,7 @@
       <div class="early-totals">
         {% for year in years %}
           {% assign y = year.name | plus: 0 %}
-          {% if y <= 2020 %}<a href="#year-{{ year.name }}">{{ year.name }} <span>{{ year.items.size }}{% if page.locale == 'zh' %} 篇{% elsif year.items.size == 1 %} paper{% else %} papers{% endif %}</span></a>{% endif %}
+          {% if y <= 2020 %}<a href="#year-{{ year.name }}">{{ year.name }} <span>{{ year.items.size }}</span></a>{% endif %}
         {% endfor %}
       </div>
     {% endif %}
@@ -69,7 +69,7 @@
 {% endcapture %}
 <ul class="category-index publication-years" aria-label="{% if page.locale == 'zh' %}按年份浏览{% else %}Browse by year{% endif %}">{{ nav }}
   {% if books.entries.size > 0 %}<li><a href="#books">{{ books.label[page.locale] }}</a></li>{% endif %}
-  {% if patents.entries.size > 0 %}<li><a href="#patents">{% if page.locale == 'zh' %}专利{% else %}Patents{% endif %}</a></li>{% endif %}
+  {% if patents.entries.size > 0 %}<li><a href="#patents">{{ patents.label[page.locale] }}</a></li>{% endif %}
 </ul>
 {{ listings }}
 {% assign extras = "books,patents" | split: "," %}
@@ -77,7 +77,7 @@
   {% assign group = site.data.publications | where: "id", id | first %}
   {% if group.entries.size > 0 %}
     <section id="{{ id }}" class="directory-section">
-      <h2>{% if id == 'patents' %}{% if page.locale == 'zh' %}专利与专利申请{% else %}Patents and patent applications{% endif %}{% else %}{{ group.label[page.locale] }}{% endif %}</h2>
+      <h2>{{ group.label[page.locale] }}</h2>
       <ol class="bibliography">
         {% for entry in group.entries %}
           <li id="{{ entry.anchor | escape }}">
