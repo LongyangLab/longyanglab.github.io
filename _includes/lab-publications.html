@@ -1,21 +1,41 @@
 <p class="publication-key"><span><sup>#</sup> {{ t.corresponding_author }}</span> · <span><sup>*</sup> {{ t.equal_author }}</span> · <a href="https://scholar.google.com.hk/citations?hl={{ page.lang }}&amp;user=hCgyjCoAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar ↗</a></p>
+<div class="venue-key">
+  <span class="venue-conference">{% if page.locale == 'zh' %}会议论文{% else %}Conference{% endif %}</span>
+  <span class="venue-journal">{% if page.locale == 'zh' %}期刊论文{% else %}Journal{% endif %}</span>
+</div>
+{% assign journals = site.data.publications | where: 'id', 'journals' | first %}
+{% assign conferences = site.data.publications | where: 'id', 'conferences' | first %}
 {% assign years = visible_entries | group_by: "year" | sort: "name" | reverse %}
-<ul class="category-index" aria-label="{% if page.locale == 'zh' %}按年份浏览{% else %}Browse by year{% endif %}">
-  {% for year in years %}
-    <li><a href="#year-{{ year.name }}">{{ year.name }} <small>{{ year.items.size }}</small></a></li>
-  {% endfor %}
-</ul>
+{% assign chronological = "" | split: "," %}
 {% for year in years %}
-  <section id="year-{{ year.name }}" class="directory-section">
-    <h2>{{ year.name }}</h2>
+  {% assign ordered = year.items | sort: 'scholar_rank', 'last' %}
+  {% assign chronological = chronological | concat: ordered %}
+{% endfor %}
+{% assign periods = chronological | group_by_exp: "paper", "paper.year | at_least: 2020" %}
+{% assign nav = "" %}
+{% capture listings %}
+{% for period in periods %}
+  {% assign year_num = period.name | plus: 0 %}
+  {% capture label %}{% if year_num == 2020 %}{% if page.locale == 'zh' %}2020 年及以前{% else %}2020 &amp; Before{% endif %}{% else %}{{ period.name }}{% endif %}{% endcapture %}
+  {% capture item %}<li><a href="#year-{{ period.name }}">{{ label }}</a></li>{% endcapture %}
+  {% assign nav = nav | append: item %}
+  <section id="year-{{ period.name }}" class="directory-section">
+    <h2>{{ label }}</h2>
     <ol class="bibliography">
-      {% assign ordered = year.items | sort: 'scholar_rank', 'last' %}
-      {% for entry in ordered %}
+      {% for entry in period.items %}
+        {% assign kind = '' %}
+        {% if journals.entries contains entry %}{% assign kind = 'journal' %}
+        {% elsif conferences.entries contains entry %}{% assign kind = 'conference' %}{% endif %}
         <li id="{{ entry.anchor | escape }}">
-          <p class="citation" lang="en">{% include lab-citation.html %}</p>
+          {% if entry.year < 2020 and entry.year != previous_pub_year %}<span id="year-{{ entry.year }}"></span>{% endif %}
+          {% assign previous_pub_year = entry.year %}
+          <p class="citation" lang="en">{% include lab-citation.html kind=kind %}</p>
           {% if entry.link %}<a class="reference-link" href="{{ entry.link | escape }}">{{ t.record_link }} ↗</a>{% endif %}
         </li>
       {% endfor %}
     </ol>
   </section>
 {% endfor %}
+{% endcapture %}
+<ul class="category-index publication-years" aria-label="{% if page.locale == 'zh' %}按年份浏览{% else %}Browse by year{% endif %}">{{ nav }}</ul>
+{{ listings }}
