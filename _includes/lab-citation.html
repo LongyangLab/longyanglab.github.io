@@ -5,7 +5,7 @@
     {%- if author.equal %}<sup title="{{ t.equal_author }}">*</sup>{% endif -%}
     {%- if author.corresponding or forloop.last and inferred_entries contains entry %}<sup title="{{ t.corresponding_author }}">#</sup>{% endif -%}
   {%- endfor -%},
-  “{{ entry.title | escape }}”{% if entry.venue != empty and entry.venue %}, <strong{% if include.kind and include.kind != empty %} class="venue-{{ include.kind }}" title="{% if include.kind == 'journal' %}Journal{% else %}Conference{% endif %}"{% endif %}>{{ entry.venue | escape }}</strong>{% endif %}{% if entry.detail != empty and entry.detail %}, {{ entry.detail | escape }}{% endif %}.
+  “{{ entry.title | escape }}”{% if entry.venue != empty and entry.venue %}, {{ entry.venue | escape_once }}{% endif %}{% if entry.detail != empty and entry.detail %}, {{ entry.detail | escape }}{% endif %}.
 {%- else -%}
   {{ entry.citation | escape }}
 {%- endif -%}

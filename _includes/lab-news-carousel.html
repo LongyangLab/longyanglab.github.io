@@ -4,11 +4,16 @@
     {% for story in dated_news %}
       {% assign photo = story.blocks | where: 'homepage', true | first %}
       {% if photo %}
+        {% assign heading = story.title[page.locale] | replace: '｜', ' | ' | split: ' | ' %}
         <a class="news-slide" href="news/index.html#story-{{ story.id }}"{% if slide_count > 0 %} inert{% endif %}>
-          <img src="{{ page.root }}{{ photo.image }}" alt="{{ photo.alt[page.locale] | escape }}"{% if slide_count == 0 %} fetchpriority="high"{% endif %}>
+          <img{% if story.diagram %} class="diagram"{% endif %} src="{{ page.root }}{{ story.cover | default: photo.image }}" alt="{{ story.cover_alt[page.locale] | default: photo.alt[page.locale] | escape }}"{% if slide_count == 0 %} fetchpriority="high"{% endif %}>
           <div class="slide-caption">
-            <time datetime="{{ story.date }}">{{ story.date }}</time>
-            <strong>{{ story.title[page.locale] | escape }}</strong>
+            <div class="slide-meta">
+              <span>{% if heading.size > 1 %}{{ heading.first | escape }}{% else %}{{ t.news }}{% endif %}</span>
+              <time datetime="{{ story.date }}">{{ story.date }}</time>
+              <span class="slide-arrow" aria-hidden="true">↗</span>
+            </div>
+            <strong>{{ heading.last | escape }}</strong>
           </div>
         </a>
         {% assign slide_count = slide_count | plus: 1 %}

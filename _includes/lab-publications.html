@@ -5,7 +5,9 @@
 </div>
 {% assign journals = site.data.publications | where: 'id', 'journals' | first %}
 {% assign conferences = site.data.publications | where: 'id', 'conferences' | first %}
-{% assign years = visible_entries | group_by: "year" | sort: "name" | reverse %}
+{% assign patents = site.data.publications | where: "id", "patents" | first %}
+{% assign books = site.data.publications | where: "id", "books" | first %}
+{% assign years = recent_papers | group_by: "year" | sort: "name" | reverse %}
 {% assign chronological = "" | split: "," %}
 {% for year in years %}
   {% assign ordered = year.items | sort: 'scholar_rank', 'last' %}
@@ -17,19 +19,47 @@
 {% for period in periods %}
   {% assign year_num = period.name | plus: 0 %}
   {% capture label %}{% if year_num == 2020 %}{% if page.locale == 'zh' %}2020 年及以前{% else %}2020 &amp; Before{% endif %}{% else %}{{ period.name }}{% endif %}{% endcapture %}
-  {% capture item %}<li><a href="#year-{{ period.name }}">{{ label }}</a></li>{% endcapture %}
+  {% capture total %}<span class="paper-total">{{ period.items.size }}{% if page.locale == 'zh' %} 篇{% elsif period.items.size == 1 %} paper{% else %} papers{% endif %}</span>{% endcapture %}
+  {% capture item %}<li><a href="#year-{{ period.name }}">{{ label }} {{ total }}</a></li>{% endcapture %}
   {% assign nav = nav | append: item %}
-  <section id="year-{{ period.name }}" class="directory-section">
-    <h2>{{ label }}</h2>
+  <section id="year-{{ period.name }}" data-toc-label="{{ label }}" class="directory-section">
+    <h2>{{ label }} {{ total }}</h2>
+    {% if year_num == 2020 %}
+      <div class="early-totals">
+        {% for year in years %}
+          {% assign y = year.name | plus: 0 %}
+          {% if y <= 2020 %}<a href="#year-{{ year.name }}">{{ year.name }} <span>{{ year.items.size }}{% if page.locale == 'zh' %} 篇{% elsif year.items.size == 1 %} paper{% else %} papers{% endif %}</span></a>{% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
     <ol class="bibliography">
       {% for entry in period.items %}
         {% assign kind = '' %}
-        {% if journals.entries contains entry %}{% assign kind = 'journal' %}
-        {% elsif conferences.entries contains entry %}{% assign kind = 'conference' %}{% endif %}
+        {% assign short = '' %}
+        {% if conferences.entries contains entry %}
+          {% assign kind = 'conference' %}
+          {% if entry.venue contains 'VLSI' %}{% assign short = 'VLSI' %}
+          {% elsif entry.venue contains 'Design Automation Conference' %}{% assign short = 'DAC' %}
+          {% elsif entry.venue contains '(' %}{% assign short = entry.venue | split: '(' | last | split: ')' | first %}
+          {% endif %}
+        {% elsif journals.entries contains entry %}
+          {% assign kind = 'journal' %}
+          {% assign venue = entry.venue %}
+          {% if venue contains 'Journal of Solid-State Circuits' %}{% assign short = 'JSSC' %}
+          {% elsif venue contains 'Very Large Scale Integration' %}{% assign short = 'TVLSI' %}
+          {% elsif venue contains 'Circuits and Systems II' %}{% assign short = 'TCAS-II' %}
+          {% elsif venue contains 'Circuits and Systems I' %}{% assign short = 'TCAS-I' %}
+          {% elsif venue contains 'Solid-State Circuits Letters' %}{% assign short = 'SSCL' %}
+          {% elsif venue contains 'Electron Device Letters' %}{% assign short = 'EDL' %}
+          {% elsif venue == 'Advanced Science' %}{% assign short = 'Adv. Sci.' %}
+          {% elsif venue == 'Nature Electronics' %}{% assign short = 'Nat. Electron.' %}
+          {% elsif venue == 'IEEE Access' %}{% assign short = 'IEEE Access' %}
+          {% endif %}
+        {% endif %}
         <li id="{{ entry.anchor | escape }}">
           {% if entry.year < 2020 and entry.year != previous_pub_year %}<span id="year-{{ entry.year }}"></span>{% endif %}
           {% assign previous_pub_year = entry.year %}
-          <p class="citation" lang="en">{% include lab-citation.html kind=kind %}</p>
+          <p class="citation" lang="en">{% if short != '' %}<span class="venue-{{ kind }}" title="{{ entry.venue | escape_once }}">{{ short }}</span> {% endif %}{% include lab-citation.html %}</p>
           {% if entry.link %}<a class="reference-link" href="{{ entry.link | escape }}">{{ t.record_link }} ↗</a>{% endif %}
         </li>
       {% endfor %}
@@ -37,5 +67,26 @@
   </section>
 {% endfor %}
 {% endcapture %}
-<ul class="category-index publication-years" aria-label="{% if page.locale == 'zh' %}按年份浏览{% else %}Browse by year{% endif %}">{{ nav }}</ul>
+<ul class="category-index publication-years" aria-label="{% if page.locale == 'zh' %}按年份浏览{% else %}Browse by year{% endif %}">{{ nav }}
+  {% if books.entries.size > 0 %}<li><a href="#books">{{ books.label[page.locale] }}</a></li>{% endif %}
+  {% if patents.entries.size > 0 %}<li><a href="#patents">{% if page.locale == 'zh' %}专利{% else %}Patents{% endif %}</a></li>{% endif %}
+</ul>
 {{ listings }}
+{% assign extras = "books,patents" | split: "," %}
+{% for id in extras %}
+  {% assign group = site.data.publications | where: "id", id | first %}
+  {% if group.entries.size > 0 %}
+    <section id="{{ id }}" class="directory-section">
+      <h2>{% if id == 'patents' %}{% if page.locale == 'zh' %}专利与专利申请{% else %}Patents and patent applications{% endif %}{% else %}{{ group.label[page.locale] }}{% endif %}</h2>
+      <ol class="bibliography">
+        {% for entry in group.entries %}
+          <li id="{{ entry.anchor | escape }}">
+            {% if entry.previous_anchor %}<span id="{{ entry.previous_anchor | escape }}"></span>{% endif %}
+            <p class="citation" lang="en">{% include lab-citation.html %}</p>
+            {% if entry.link %}<a class="reference-link" href="{{ entry.link | escape }}">{{ t.record_link }} ↗</a>{% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endif %}
+{% endfor %}

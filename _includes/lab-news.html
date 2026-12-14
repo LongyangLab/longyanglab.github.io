@@ -12,6 +12,7 @@
     <details class="news-item" id="story-{{ story.id }}">
       <summary{% if story.previous_id %} id="story-{{ story.previous_id }}"{% endif %}><time datetime="{{ story.date }}">{{ story.date }}</time><strong>{{ story.title[page.locale] | escape }}</strong></summary>
       <article>
+        {% if story.paper_url and story.source %}<p><a href="{{ story.source | escape }}">{% if page.locale == 'zh' %}阅读微信公众号全文{% else %}Full article on WeChat (Chinese){% endif %} ↗</a></p>{% endif %}
         {% if story.original_date %}<p class="journal">{{ t.published }} <time datetime="{{ story.original_date }}">{{ story.original_date }}</time></p>{% endif %}
         {% for block in story.blocks %}
           {% if block.image %}<figure><img src="{{ page.root }}{{ block.image | escape }}" loading="lazy" alt="{{ block.alt[page.locale] | escape }}">
@@ -20,7 +21,7 @@
         {% endfor %}
         {% if story.paper_url %}
           <p><a href="{{ story.paper_url | escape }}">{% if page.locale == 'zh' %}论文原文{% else %}Read the paper{% endif %} ↗</a>
-          · <a href="{{ story.source | escape }}">{% if page.locale == 'zh' %}相关报道{% else %}Media coverage{% endif %} ↗</a></p>
+          {% if story.coverage %}· <a href="{{ story.coverage | escape }}">{% if page.locale == 'zh' %}相关报道{% else %}Media coverage{% endif %} ↗</a>{% endif %}</p>
         {% endif %}
       </article>
     </details>
