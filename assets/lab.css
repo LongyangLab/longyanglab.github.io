@@ -271,7 +271,12 @@ body { font-size: 18px; line-height: 1.75; }
 }
 .venue-journal { background: #dcf5ea; color: #075945; }
 .venue-conference { background: #e5efff; color: #224f9c; }
-.publication-years a { min-height: 36px; padding: .25rem .75rem; font-size: 1rem; font-weight: 600; }
+.publication-years { gap: .4rem; }
+@media (min-width: 1200px) {
+  body[data-page="publications"] .page-toc ul { max-height: min(60vh, calc(100vh - 16rem)); }
+}
+.slide-caption .topic-name { white-space: nowrap; }
+.publication-years a { min-height: 36px; padding: .25rem .65rem; font-size: 1rem; font-weight: 600; }
 .publication-years a:is(:hover, :focus-visible) { color: white; background: var(--ink); }
 .bibliography span[id] { scroll-margin-top: 130px; }
 @media (max-width: 830px) { .publication-years a { min-height: 44px; } }
@@ -283,7 +288,6 @@ body { font-size: 18px; line-height: 1.75; }
 }
 .directory-section h2 .paper-total { margin-left: .2rem; vertical-align: middle; min-width: 2rem; height: 1.7rem; font-size: 1rem; }
 @media (max-width: 530px) {
-  .publication-years { gap: .4rem; }
   .publication-years a { padding-inline: .58rem; gap: .3rem; }
 }
 .news-item figure img + img { margin-top: 1.2rem; }
