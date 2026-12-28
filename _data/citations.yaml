@@ -1,18 +1,40 @@
+# DO NOT EDIT, GENERATED AUTOMATICALLY
+
 - id: doi:10.1109/JSSC.2024.3353386
   title: Concurrent Body-Coupled Powering and Communication ICs With a Single Electrode
-  authors: [J. Li, Y. Dong, L. Lin, J. S. Y. Tan, J. Y. Fong, J. Yoo]
+  authors:
+  - Jiamin Li
+  - Yilong Dong
+  - Longyang Lin
+  - Joanne Si Ying Tan
+  - Jia Yi Fong
+  - Jerald Yoo
   publisher: IEEE Journal of Solid-State Circuits
   date: '2024-04-01'
-  link: https://doi.org/10.1109/JSSC.2024.3353386
+  link: https://doi.org/hcv7jm
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1109/JSSC.2021.3092759
-  title: ±CIM SRAM for Signed In-Memory Broad-Purpose Computing From DSP to Neural Processing
-  authors: [S. Jain, L. Lin, M. Alioto]
+  title: "\xB1CIM SRAM for Signed In-Memory Broad-Purpose Computing From DSP to Neural\
+    \ Processing"
+  authors:
+  - Saurabh Jain
+  - Longyang Lin
+  - Massimo Alioto
   publisher: IEEE Journal of Solid-State Circuits
   date: '2021-10-01'
-  link: https://doi.org/10.1109/JSSC.2021.3092759
+  link: https://doi.org/hcv7jn
+  plugin: sources.py
+  file: sources.yaml
 - id: doi:10.1109/JSSC.2020.3038115
-  title: Sub-nW Microcontroller with Dual-mode Standard Cells and Self-startup for Battery-Indifferent Sensor Nodes
-  authors: [L. Lin, S. Jain, M. Alioto]
+  title: Sub-nW Microcontroller With Dual-Mode Logic and Self-Startup for Battery-Indifferent
+    Sensor Nodes
+  authors:
+  - Longyang Lin
+  - Saurabh Jain
+  - Massimo Alioto
   publisher: IEEE Journal of Solid-State Circuits
   date: '2021-05-01'
-  link: https://doi.org/10.1109/JSSC.2020.3038115
+  link: https://doi.org/hcv7jp
+  plugin: sources.py
+  file: sources.yaml
