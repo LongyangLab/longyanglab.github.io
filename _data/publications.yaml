@@ -1,3 +1,4 @@
+# Recent additions verified against publisher records, A-SSCC oral sessions and US patent grants.
 # Sources: Longyang Lin’s SUSTech faculty site and Google Scholar profile hCgyjCoAAAAJ.
 - id: books
   label:
@@ -25,6 +26,31 @@
     en: International Journals
   entries:
   - authors:
+    - name: Biyi Jiang
+      equal: true
+    - name: Pei-Yu Huang
+      equal: true
+    - name: Jun Lan
+    - name: Liang Ran
+    - name: Longyang Lin
+      pi: true
+    - name: Cheng-Yan Xu
+    - name: Jing-Kai Qin
+      corresponding: true
+    - name: Feichi Zhou
+      corresponding: true
+    title: "Bio-inspired multilevel visual filter for multidimensional and multi-object perception"
+    venue: "Nature Communications"
+    detail: "Article 21014, 2026"
+    year: 2026
+    link: "https://doi.org/10.1038/s41467-026-80331-z"
+    anchor: "nat-commun-2026-21014"
+    selected: true
+    update_order: 1
+    role_source: "https://www.nature.com/articles/s41467-026-80331-z"
+    featured: true
+    feature_order: 1
+  - authors:
     - name: Zhengke Yang
     - name: Xiao Liu
     - name: Haofeng Yu
@@ -48,6 +74,7 @@
     anchor: scholar-olpn-zPbct0C
     scholar_rank: 1
     featured: true
+    feature_order: 2
     role_source: https://ieeexplore.ieee.org/ielx8/4/11767984/11722536.pdf
   - authors:
     - name: Ruijie Peng
@@ -69,7 +96,6 @@
     link: https://doi.org/10.1109/tvlsi.2026.3722648
     anchor: scholar-XiVPGOgt02cC
     scholar_rank: 5
-    featured: true
     role_source: https://ieeexplore.ieee.org/ielx8/92/11751636/11670253.pdf
   - authors:
     - name: Zhen Wang
@@ -1256,6 +1282,139 @@
     en: International Conferences
   entries:
   - authors:
+    - name: Xuye Wang
+    - name: Xihui Qian
+    - name: Zhen Kong
+    - name: Zhengke Yang
+    - name: Humiao Li
+    - name: Jian Zhao
+    - name: Guoxing Wang
+    - name: Longyang Lin
+      pi: true
+    - name: Jiamin Li
+    title: "A 7.3×10⁷ Dynamic Range Power Converter with 93% Peak Efficiency and 20 mV Fine-Grained DVFS in 22 nm FDSOI for Energy-Efficient SoCs"
+    venue: "2026 IEEE Asian Solid-State Circuits Conference (A-SSCC)"
+    detail: "Paper S29-1, 2026"
+    year: 2026
+    link: "https://www.a-sscc2026.org/oral-sessions#:~:text=S29-1"
+    anchor: "asscc-2026-s29-1"
+    selected: true
+    update_order: 2
+    featured: true
+    feature_order: 3
+  - authors:
+    - name: Yiqing Lan
+    - name: Conghao Gao
+    - name: Liang Zhang
+    - name: Chenyuan Zhang
+    - name: Yufeng Gao
+    - name: Yongquan Wu
+    - name: Yipeng Lu
+    - name: Longyang Lin
+      pi: true
+    - name: Zefeng Wang
+    - name: Jiamin Li
+    title: "An Ultrasound-Powered Adiabatic Stimulator with Direct Supply Generation and Inter-Pulse Adaptation Achieving 88.6% Peak Efficiency and <45 µA Ripple"
+    venue: "2026 IEEE Asian Solid-State Circuits Conference (A-SSCC)"
+    detail: "Paper S29-2, 2026"
+    year: 2026
+    link: "https://www.a-sscc2026.org/oral-sessions#:~:text=S29-2"
+    anchor: "asscc-2026-s29-2"
+    selected: true
+    update_order: 3
+  - authors:
+    - name: Benhao Huang
+    - name: Yang Bo
+    - name: Yuchi Zou
+    - name: Jing Zhang
+    - name: Longyang Lin
+      pi: true
+    - name: Rui Feng
+    - name: Jian Zhao
+    title: "A 0.4-µg/√Hz Resolution, 0.13-µg Bias-Instability Silicon Oscillating Accelerometers with Gain-Stable Two-Stage TIA and Multi-Phase Noise-Shaping FDC"
+    venue: "2026 IEEE Asian Solid-State Circuits Conference (A-SSCC)"
+    detail: "Paper S24-1, 2026"
+    year: 2026
+    link: "https://www.a-sscc2026.org/oral-sessions#:~:text=S24-1"
+    anchor: "asscc-2026-s24-1"
+    selected: true
+    update_order: 4
+  - authors:
+    - name: Shiheng Li
+    - name: Humiao Li
+    - name: Longyang Lin
+      pi: true
+    title: "An STT-MRAM-Based Nonvolatile CAM for Exact Hamming Distance Computation"
+    venue: "2026 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)"
+    detail: "pp. 12–13, 2026"
+    year: 2026
+    link: "https://doi.org/10.1109/icta70310.2026.11809970"
+    anchor: "ieee-11809970"
+    selected: true
+    update_order: 5
+  - authors:
+    - name: Kai Zhou
+    - name: Weirong Dong
+    - name: Humiao Li
+    - name: Yuxuan Zhou
+    - name: Longyang Lin
+      pi: true
+    - name: Yida Li
+    title: "MemrisGraph: A ReRAM in-Memory Computing Accelerator for Graph Recurrent Neural Network"
+    venue: "2026 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)"
+    detail: "pp. 280–281, 2026"
+    year: 2026
+    link: "https://doi.org/10.1109/icta70310.2026.11810118"
+    anchor: "ieee-11810118"
+    selected: true
+    update_order: 6
+  - authors:
+    - name: Haolong Li
+    - name: Jin Wang
+    - name: Xun Zhang
+    - name: Longyang Lin
+      pi: true
+    title: "A Hardware-Software Co-Design of Dynamic Activation Quantization for Edge Vision-Language-Action Models"
+    venue: "2026 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)"
+    detail: "pp. 337–338, 2026"
+    year: 2026
+    link: "https://doi.org/10.1109/icta70310.2026.11810011"
+    anchor: "ieee-11810011"
+    selected: true
+    update_order: 7
+  - authors:
+    - name: Kaitian Yang
+    - name: Shuo Tian
+    - name: Longyang Lin
+      pi: true
+    - name: Xiaolong Liu
+    title: "A 90-96-GHz Frequency Synthesizer with a Harmonic-Mixing-Based Frequency Quintupler in 65nm CMOS"
+    venue: "2026 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)"
+    detail: "pp. 425–426, 2026"
+    year: 2026
+    link: "https://doi.org/10.1109/icta70310.2026.11809968"
+    anchor: "ieee-11809968"
+    selected: true
+    update_order: 8
+  - authors:
+    - name: Liang Zhang
+    - name: Zhenghao Li
+    - name: Yang Wang
+    - name: Xinke Shen
+    - name: Qingzhu Zhang
+    - name: Quanying Liu
+    - name: Longyang Lin
+      pi: true
+    - name: Jiamin Li
+    title: "A 510 μW DAEST-Lite Processor for Cross-Subject EEG-Based Emotion Recognition"
+    venue: "2026 IEEE Biomedical Circuits and Systems Conference (BioCAS)"
+    detail: "pp. 1–5, 2026"
+    year: 2026
+    link: "https://doi.org/10.1109/biocas72595.2026.11835750"
+    anchor: "ieee-11835750"
+    selected: true
+    update_order: 9
+  - authors:
     - name: Yanling Jiang
     - name: Junyi Wang
     - name: Xihui Qian
@@ -1270,7 +1429,6 @@
     link: https://doi.org/10.1109/aicas69579.2026.11762005
     anchor: scholar-WA5NYHcadZ8C
     scholar_rank: 2
-    featured: true
   - authors:
     - name: Weirong Dong
     - name: Kai Zhou
@@ -2588,6 +2746,18 @@
     zh: 专利
     en: Patents
   entries:
+  - authors:
+    - name: Karim Ali Ahmed
+    - name: Longyang Lin
+      pi: true
+    - name: Praveenakumar Shivappa Salamani
+    - name: Massimo Alioto
+    title: "Imager with dynamic LSB adaptation and ratiometric readout for low-bit depth 5-μW peak power in purely-harvested systems"
+    venue: ""
+    detail: "US Patent 12,841,398, granted December 22, 2026, assigned to the National University of Singapore"
+    year: 2026
+    link: "https://patents.justia.com/patent/12841398"
+    anchor: "us-12841398"
   - authors:
     - name: H Zhang
     - name: Q Fang
