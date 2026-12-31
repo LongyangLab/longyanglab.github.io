@@ -10,7 +10,9 @@
 {% assign years = recent_papers | group_by: "year" | sort: "name" | reverse %}
 {% assign chronological = "" | split: "," %}
 {% for year in years %}
-  {% assign ordered = year.items | sort: 'scholar_rank', 'last' %}
+  {% assign additions = year.items | where: 'selected', true | sort: 'update_order' %}
+  {% assign ordered = year.items | where_exp: 'paper', 'paper.selected != true' | sort: 'scholar_rank', 'last' %}
+  {% assign chronological = chronological | concat: additions %}
   {% assign chronological = chronological | concat: ordered %}
 {% endfor %}
 {% assign periods = chronological | group_by_exp: "paper", "paper.year | at_least: 2020" %}
@@ -52,6 +54,7 @@
           {% elsif venue contains 'Solid-State Circuits Letters' %}{% assign short = 'SSCL' %}
           {% elsif venue contains 'Electron Device Letters' %}{% assign short = 'EDL' %}
           {% elsif venue == 'Advanced Science' %}{% assign short = 'Adv. Sci.' %}
+          {% elsif venue == 'Nature Communications' %}{% assign short = 'Nat. Commun.' %}
           {% elsif venue == 'Nature Electronics' %}{% assign short = 'Nat. Electron.' %}
           {% elsif venue == 'IEEE Access' %}{% assign short = 'IEEE Access' %}
           {% endif %}
