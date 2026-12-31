@@ -23,13 +23,13 @@
     {% assign corresponding = pi.corresponding %}
     {% if group.id == 'conferences' %}
       {% assign documented = entry.authors | where: 'corresponding', true %}
-      {% if documented.size == 0 %}
+      {% if documented.size == 0 and entry.selected != true %}
         {% assign inferred_entries = inferred_entries | push: entry %}
         {% if entry.authors.last.pi %}{% assign corresponding = true %}{% endif %}
       {% endif %}
     {% endif %}
     {% assign leading = entry.authors | slice: 0, 2 | where: 'pi', true %}
-    {% if corresponding or leading.size > 0 %}
+    {% if corresponding or leading.size > 0 or entry.selected %}
       {% assign visible_entries = visible_entries | push: entry %}
       {% assign recent_papers = recent_papers | push: entry %}
     {% endif %}
@@ -175,7 +175,7 @@
     <section class="wrap section" id="publications">
       <div><h2>{{ t.works }}</h2><a class="external" href="publications/index.html">{{ t.all_works }} →</a></div>
       <ul class="works">
-        {% assign featured = recent_papers | where: 'featured', true | sort: 'scholar_rank' %}
+        {% assign featured = recent_papers | where: 'featured', true | sort: 'feature_order' %}
         {% for entry in featured limit:3 %}
           <li><p class="citation" lang="en">{% include lab-citation.html %}</p>
             {% if entry.link %}<a class="reference-link" href="{{ entry.link | escape }}">{{ t.record_link }} ↗</a>{% endif %}
